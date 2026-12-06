@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "vector-unification",
+  "title": "向量统一模型",
+  "subtitle": "从点、线、距离到数量积与约束最值",
+  "stage": "senior",
+  "domains": [
+    "vectors",
+    "plane_geometry",
+    "solid_geometry",
+    "analytic_geometry"
+  ],
+  "topic_ids": [
+    "SEN-G11-S1-C08-003",
+    "SUP-SEN-015",
+    "SUP-SEN-047",
+    "SUP-SEN-034",
+    "SUP-SEN-105"
+  ],
+  "core": "将几何关系表达为向量等式、点积或投影；将动点最值转化为自由度与可行集合之间的距离问题。",
+  "canonical": "PQ·QR = (PR²−PQ²−QR²)/2 = PR²/4−QH²（H 是 PR 中点）",
+  "recognition": [
+    "出现数量积、夹角、垂直、点到直线的距离或动点最值。",
+    "先问哪些点自由、哪些被固定、允许在直线、线段、圆盘还是棱上运动。",
+    "目标是线性泛函时优先投影；目标是三点连续向量点积时优先中点恒等式。"
+  ],
+  "submodels": [
+    {
+      "id": "V1",
+      "title": "三点数量积恒等式",
+      "formula": "PQ·QR=(PR²−PQ²−QR²)/2",
+      "derivation": "PR=PQ+QR；两边取模平方再展开。",
+      "boundary": "方向必须是 PQ、QR，改成 QP、QR 整式符号反转。下界须检查 P、R 互异条件。",
+      "counterexample": "不能将 PQ·QR 的上界直接写作 PQ·QR≤PR²/2 并宣称可达。"
+    },
+    {
+      "id": "V2",
+      "title": "中点平方差与可行域",
+      "formula": "PQ·QR=PR²/4−|Q−H|²",
+      "derivation": "设 H=(P+R)/2，令 w=Q−H、v=(R−P)/2；PQ=w+v、QR=v−w，点积=|v|²−|w|²。",
+      "boundary": "若 P、R 固定，且 Q 在非空集合 S，最大值仅在最近点存在时取到；若 P、R 也动，则须再优化外层。",
+      "counterexample": "正方体体对角线中点不在棱上，不能仅凭最长线段宣布上界可达。"
+    },
+    {
+      "id": "V3",
+      "title": "正交投影与线性目标",
+      "formula": "minₜ|c−tu|=√(|c|²−(c·u)²/|u|²)，u≠0；max_{|x|≤r} a·x=r|a|",
+      "derivation": "将 c 分解为平行、垂直于 u 的分量；柯西不等式给线性目标上界，并沿 a 方向取等。",
+      "boundary": "t∈R；若 t 限于线段区间，先把投影参数截断到允许区间。a=0 时任意点均取等。",
+      "counterexample": "线段 [0,1] 上距离坐标2最近的是1，而不是其在无限直线上的投影2。"
+    }
+  ],
+  "workflow": [
+    "选基点与方向",
+    "写向量关系",
+    "识别目标属于点积、距离或投影",
+    "分离固定量与自由度",
+    "求理论界",
+    "验证可达性并构造取值点"
+  ],
+  "links": [
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P01-Q12",
+      "submodel_id": "V3",
+      "relation": "direct",
+      "mapping": "单位圆盘上线性泛函的最大值，绝对值拆成 max 后分别求支撑值。",
+      "condition": "必须给同一可行点的见证。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q12",
+      "submodel_id": "V3",
+      "relation": "direct",
+      "mapping": "先对 t 作无限直线投影，再对圆轨迹上的 c 求最远点。",
+      "condition": "两层优化不可混为一步。"
+    },
+    {
+      "target_type": "source_case",
+      "target_id": "SH-SPRINT-P06-Q11",
+      "submodel_id": "V1",
+      "relation": "direct",
+      "mapping": "三点点积同时具有平方距离形式与中点形式；可用 V2 求上界。",
+      "condition": "P、Q、R 互异使−1不可达。"
+    }
+  ],
+  "related_models": [
+    "quadratic-unification"
+  ],
+  "lab": "vector",
+  "practice": {
+    "problem": "P=(−2,0)，R=(2,0)，Q 在直线 y=1 上移动。求 PQ·QR 的最大值。若 Q 改在 {(x,1):x>1} 上，结果如何？",
+    "hints": [
+      "H=(0,0)，PR=4，目标=4−(x²+1)。",
+      "第一问 x=0 可取；第二问 x>1，最近距离的下确界为√2，但不取到。"
+    ],
+    "answer": "第一问最大值3；第二问上确界2，无最大值。",
+    "check": "代回 PQ=(x+2,1)、QR=(2−x,−1)，点积=3−x²。"
+  },
+  "review_status": "draft"
+}

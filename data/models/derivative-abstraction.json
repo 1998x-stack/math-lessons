@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "derivative-abstraction",
+  "title": "导数抽象统一模型",
+  "subtitle": "从同点同斜率，到符号、量词和参数临界",
+  "stage": "senior",
+  "domains": [
+    "calculus",
+    "functions",
+    "algebra"
+  ],
+  "topic_ids": [
+    "SUP-SEN-003",
+    "SUP-SEN-007",
+    "SUP-SEN-010",
+    "SUP-SEN-011",
+    "SUP-SEN-064",
+    "SUP-SEN-095"
+  ],
+  "core": "把不同题目的叙述转换为同一个辅助函数 H 的值、导数符号、零点或全局上／下确界；先识别量词，后求导。",
+  "canonical": "H=f−g；S 点 ⇔ H(x₀)=H′(x₀)=0；∀x∈D,H(x)≥0 ⇔ inf_D H≥0（D 非空）",
+  "recognition": [
+    "出现相切、同点同斜率、恒成立、参数存在性或抽象函数性质。",
+    "将两个函数合成差函数，或者把始终为正的因子剥离。",
+    "先处理定义域，再决定使用导数符号、驻点、端点、极限还是构造。"
+  ],
+  "submodels": [
+    {
+      "id": "D1",
+      "title": "差函数与双重零条件",
+      "formula": "f(x₀)=g(x₀), f′(x₀)=g′(x₀) ⇔ H(x₀)=H′(x₀)=0",
+      "derivation": "取 H=f−g，线性求导得到 H′=f′−g′，两条件逐项等价。",
+      "boundary": "x₀ 必须属于共同定义域且两函数可导；H′=0 不代表 H=0，也不保证局部极值。",
+      "counterexample": "H=x³ 在0同时满足 H=H′=0，却穿过横轴，不能据此断言相切处同侧。"
+    },
+    {
+      "id": "D2",
+      "title": "正因子剥离与符号表",
+      "formula": "F′(x)=p(x)g(x)，p(x)>0 ⇒ sign F′=sign g",
+      "derivation": "正因子不改变乘积符号；通过 g 的零点和断点分区，推断 F 的单调性。",
+      "boundary": "p=0 或符号改变时必须单独分类；极值须变号或另行证明。若讨论 F′ 的极值，应求 F″，不能直接套 F′ 的符号。",
+      "counterexample": "F=x³，F′(0)=0，但0不是极值点。"
+    },
+    {
+      "id": "D3",
+      "title": "量词、参数分离与最值",
+      "formula": "∀x∈D,a≥g(x) ⇔ a≥sup_D g(x)；∃x∈D,a≥g(x) 需检查 inf 的可达性",
+      "derivation": "恒成立要求 a 为整个值域的上界；存在性只需要一个可行见证。若参数在分母或域中，必须另行分析。",
+      "boundary": "严格不等式与开区间要区分上确界是否达到；闭区间还须比较端点。",
+      "counterexample": "在(0,1)上 a>x 恒成立，a=1 允许，不能机械要求 a>1。"
+    }
+  ],
+  "workflow": [
+    "明确全称或存在量词",
+    "锁定共同定义域",
+    "构造差函数或剥离正因子",
+    "参数分离",
+    "以符号表或极值确定临界",
+    "必要性与充分性回代"
+  ],
+  "links": [
+    {
+      "target_type": "source_case",
+      "target_id": "SH-SPRINT-P03-Q21-2",
+      "submodel_id": "D1",
+      "relation": "direct",
+      "mapping": "S 点变成 H=H′=0，先从导数消去 a，再回代函数值。",
+      "condition": "x>0，两个方程必须同时满足。"
+    },
+    {
+      "target_type": "source_case",
+      "target_id": "SH-SPRINT-P07-Q21-2A",
+      "submodel_id": "D3",
+      "relation": "direct",
+      "mapping": "eˣ 为正因子，h=1+m(ln x+1/x)，转为辅助函数最小值。",
+      "condition": "m>0 时 min h=1+m；x=1 可达。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P06-Q15",
+      "submodel_id": "D2",
+      "relation": "analogy",
+      "mapping": "Sₙ−Sₙ₋₁=aₙ 的符号决定累计增减，类比连续导数符号。",
+      "condition": "离散差分不等于导数，不可直接用连续极值定理。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q15",
+      "submodel_id": "D2",
+      "relation": "analogy",
+      "mapping": "a₆=0 产生 S₅=S₆ 平台，类比变化率为零与极值的区别。",
+      "condition": "整数点零差分表示相邻累计相等。"
+    }
+  ],
+  "related_models": [
+    "quadratic-unification"
+  ],
+  "lab": "derivative",
+  "practice": {
+    "problem": "求 a 的范围，使 x²−2x+a≥0 对所有 x>1 恒成立。若改成严格大于0，a 的范围改变吗？",
+    "hints": [
+      "H=(x−1)²+a−1，定义域开端点1不含在内。",
+      "下确界 a−1 不可达；a<1 时取足够接近1的 x 会违反。"
+    ],
+    "answer": "两问均为 [1,+∞)。a=1 时 x>1 保证 H>0。",
+    "check": "取 x=1+ε，ε>0，H=ε²+a−1；当 a<1，取 0<ε<√(1−a) 即反例。"
+  },
+  "review_status": "draft"
+}

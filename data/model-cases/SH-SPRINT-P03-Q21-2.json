@@ -1,0 +1,24 @@
+{
+  "id": "SH-SPRINT-P03-Q21-2",
+  "title": "S 点：两曲线同点同斜率",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 3,
+    "question": "21(2)",
+    "exam": "交大附中高三三模（定义见 PDF 第2页）"
+  },
+  "problem": "若存在 x₀ 使 f(x₀)=g(x₀) 且 f′(x₀)=g′(x₀)，称 x₀ 为二者的 S 点。若 y=ax²−1 与 y=ln x 存在 S 点，求 a。",
+  "answer": "a=e/2",
+  "solution": [
+    "定义域交集 x>0。令 H(x)=ax²−1−ln x，S 点等价于 H=H′=0。",
+    "由 H′=2ax−1/x=0 得 ax²=1/2。代入 H=0 得 ln x=−1/2，故 x=e^(−1/2)，a=e/2。",
+    "将 a=e/2、x=e^(−1/2) 代回，二者函数值均为−1/2，斜率均为√e。"
+  ],
+  "check": "必要条件和充分性均验证；x>0 保证除法有效。",
+  "topic_ids": [
+    "SUP-SEN-003",
+    "SUP-SEN-011",
+    "SUP-SEN-004"
+  ],
+  "status": "draft"
+}

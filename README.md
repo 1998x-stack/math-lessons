@@ -2,7 +2,21 @@
 
 > 先证明，再可视化；先理解，再迁移。面向小学、初中、高中、奥数、A-Level 与跨学段探索的离线交互课件库。
 
-[课件入口](index.html) · [知识点浏览](topics.html) · [题库](data/exercises/) · [知识目录](data/topics/) · [专项](data/collections/) · [开发规范](AGENTS.md)
+[网站首页](index.html) · [数学思想与模型](models/index.html) · [知识点浏览](topics.html) · [题库](data/exercises/) · [知识目录](data/topics/) · [专项](data/collections/) · [开发规范](AGENTS.md)
+
+## V0.2 数学思想与解题模型
+
+| 专题 | 子模型 | 案例关联 |
+| --- | ---: | ---: |
+| [向量统一模型](models/vector-unification/index.html) | 3 | 3 |
+| [二次型统一模型](models/quadratic-unification/index.html) | 3 | 5 |
+| [导数抽象统一模型](models/derivative-abstraction/index.html) | 3 | 4 |
+
+跨教材知识点、不同试卷题目通过有理由的 direct / analogy / contrast 关联；各专题包含推导、适用边界、反例、参数实验和迁移练习。4 个新原卷小题摘录不计入已有10道课件。参见 [模型架构](docs/model-architecture.md)。
+
+## GitHub Pages
+
+目标地址：https://1998x-stack.github.io/math-lessons/ （尚待仓库启用并验证）。在 [Settings → Pages](https://github.com/1998x-stack/math-lessons/settings/pages) 选择 GitHub Actions；首次启用后运行 Pages workflow。部署状态须以实际 Actions 及 HTTP 结果为准。
 
 ## 首批交付
 
@@ -55,6 +69,7 @@ math-lessons/
 
 ```bash
 python tools/build_catalog.py --check
+python tools/build_models.py --check
 python tools/validate.py
 node tools/check_storyboard.cjs lessons/senior/SH-SPRINT-P01-Q11/storyboard.json lessons/senior/SH-SPRINT-P01-Q11/lesson.html --new-deck
 python -m http.server 8000

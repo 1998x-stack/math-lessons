@@ -14,3 +14,6 @@ Only write this repository. Never modify upstream math-notes or math-html-lesson
 
 ## IDs
 Source exercise ID immutable. Store topic ids as foreign keys. One source exercise may have multiple future lesson variants via a versioned manifest; v1 default path is one Chinese classroom lesson. Collection membership references IDs only.
+
+## Mathematical models
+Read docs/model-architecture.md. Each model must include derivation, conditions, counterexample, recognition signatures, structured links with evidence and an independently solved transfer exercise. Do not treat analogy as equivalence. Preserve topic and exercise IDs; new source excerpts must be visibly distinct from full lesson artifacts. Rebuild with python tools/build_models.py, validate with --check. Draft until independent math and runtime/visual checks complete. Model lab numerical output is a conjecture aid, never proof.

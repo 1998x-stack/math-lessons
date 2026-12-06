@@ -1,0 +1,32 @@
+[
+  {
+    "id": "vector-unification",
+    "title": "向量统一模型",
+    "subtitle": "从点、线、距离到数量积与约束最值",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 3,
+    "path": "models/vector-unification/index.html",
+    "status": "draft"
+  },
+  {
+    "id": "quadratic-unification",
+    "title": "二次型统一模型",
+    "subtitle": "配方、平方差、轨迹与连续／离散极值",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 5,
+    "path": "models/quadratic-unification/index.html",
+    "status": "draft"
+  },
+  {
+    "id": "derivative-abstraction",
+    "title": "导数抽象统一模型",
+    "subtitle": "从同点同斜率，到符号、量词和参数临界",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 4,
+    "path": "models/derivative-abstraction/index.html",
+    "status": "draft"
+  }
+]
