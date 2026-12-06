@@ -1,0 +1,38 @@
+{
+  "exercise_id": "SH-SPRINT-P02-Q12",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "ba76017216cd1955d119048b2825f0d50717192462391c1d9654fd5c94d4c8a0",
+  "current_sha256": "cdc23ce0afdfbbc6375ec7ebda9ade1f6cbc47f87fab66a3d1c37bbd105620ca",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 16,
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "周期4的偶函数图像",
+      "坐标轴",
+      "递增采样点"
+    ],
+    "relations": [
+      "已知区间[−2,0]上的f(x)=2x+1",
+      "总绝对差2023",
+      "0≤x₁<…<xₙ"
+    ],
+    "target": "n+xₙ最小值",
+    "reason": "题设对象及关系先于结论；虚线为由偶性和周期可作出的读题辅助图，未标注极值或最优采样。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 34,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}
