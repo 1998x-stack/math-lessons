@@ -1,10 +1,5 @@
 name: V2.9 individual lesson refactor
 on:
-  push:
-    branches: [main]
-    paths:
-      - tools/refactor_v29.py
-      - .github/workflows/refactor-v29.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,6 +15,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Refuse completed one-time migration
+        run: test ! -f data/refactor/v29-report.json
       - uses: actions/checkout@v4
         with:
           repository: 1998x-stack/math-html-lesson

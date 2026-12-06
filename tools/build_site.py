@@ -5,7 +5,7 @@ import shutil
 r=Path(__file__).resolve().parents[1]; out=r/'_site'
 if out.exists(): shutil.rmtree(out)
 out.mkdir()
-for name in ('index.html','topics.html','exercises.html','.nojekyll'):
+for name in ('index.html','topics.html','exercises.html','classrooms.html','.nojekyll'):
  shutil.copy2(r/name,out/name)
 for name in ('assets','data','lessons','models','docs','schemas'):
  shutil.copytree(r/name,out/name)

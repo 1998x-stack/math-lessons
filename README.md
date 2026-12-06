@@ -4,7 +4,28 @@
 
 [网站首页](index.html) · [数学思想与模型](models/index.html) · [知识点浏览](topics.html) · [题库](data/exercises/) · [知识目录](data/topics/) · [专项](data/collections/) · [开发规范](AGENTS.md)
 
-## V0.4 · 首屏数学情境与课件分类
+## V0.4.1 · V2.9 全量课件重构
+
+**1,138 知识点 · 19 份原题与综合课件 · 10 个数学思想阅读专题 · 10 个逐页课堂版 · 29 个独立修订提交。**
+
+[统一课堂资源库](classrooms.html) · [逐课件提交清单](data/refactor/v29-report.json) · [Skill 版本锁](.pi/skills/skill-lock.json) · [升级与 Reflexion 文档](docs/skill-upgrade-v29.md) · [迁移 CI](https://github.com/1998x-stack/math-lessons/actions/runs/47615686692)
+
+最新上游 V2.9 的 84 个文件已完整固定在 `.pi/skills/math-html-lesson/`。十个旧静态课件加入题目专属首屏、显式 MathML 公式跨度、共享 Ink 与键盘路由；八个已升级的教师版及30页空间向量专题保留原有渲染器和实验，逐一回归。模型采用双形态：原有阅读实验页 + 新增逐页课堂版。所有课件仍为 draft，未作独立数学审稿及人工逐页视觉验收；自动化门禁不代表教学认证。
+
+| 数学思想 | 阅读与实验 | 逐页课堂 |
+| --- | --- | --- |
+| 向量统一模型 | [阅读版](models/vector-unification/index.html) | [课堂版](models/vector-unification/classroom.html) |
+| 二次型统一模型 | [阅读版](models/quadratic-unification/index.html) | [课堂版](models/quadratic-unification/classroom.html) |
+| 导数抽象统一模型 | [阅读版](models/derivative-abstraction/index.html) | [课堂版](models/derivative-abstraction/classroom.html) |
+| 对称性与不变量 | [阅读版](models/symmetry-invariance/index.html) | [课堂版](models/symmetry-invariance/classroom.html) |
+| 等价转化与消元 | [阅读版](models/equivalence-elimination/index.html) | [课堂版](models/equivalence-elimination/classroom.html) |
+| 参数分离与临界状态 | [阅读版](models/parameter-critical/index.html) | [课堂版](models/parameter-critical/classroom.html) |
+| 离散差分与递推 | [阅读版](models/discrete-recurrence/index.html) | [课堂版](models/discrete-recurrence/classroom.html) |
+| 构造法与反证法 | [阅读版](models/construction-contradiction/index.html) | [课堂版](models/construction-contradiction/classroom.html) |
+| 数形结合与可行域 | [阅读版](models/graph-feasible-region/index.html) | [课堂版](models/graph-feasible-region/classroom.html) |
+| 极端原理与边界分析 | [阅读版](models/extremal-boundary/index.html) | [课堂版](models/extremal-boundary/classroom.html) |
+
+## V0.4 · 首屏数学情境与课件分类（历史记录）
 
 新增教师版 PDF 8 道填空题 / 67 页，总计18份习题课件。每题均为独立离线 HTML，首页呈现完整原题对象与约束、已知与所求，不提前泄露答案，保留 MathML、逐页 Ink 批注、统一快捷键与最后一页迁移练习。 [课件库](exercises.html) · [教师版专项数据](data/collections/shanghai-teacher-sprint-fill.json) · [分类体系](docs/lesson-classification-v04.md) · [本轮 QA](docs/v0.4-opening-qa.md)。
 
@@ -42,7 +63,7 @@
 
 ## GitHub Pages
 
-目标地址：https://1998x-stack.github.io/math-lessons/ （尚待仓库启用并验证）。在 [Settings → Pages](https://github.com/1998x-stack/math-lessons/settings/pages) 选择 GitHub Actions；首次启用后运行 [Pages workflow](https://github.com/1998x-stack/math-lessons/actions/workflows/pages.yml)。[部署与验收说明](docs/pages-setup.md)。部署状态须以实际 Actions 及 HTTP 结果为准。
+目标地址：https://1998x-stack.github.io/math-lessons/ （仓库 Pages 已启用；最新发布版本以 Actions 实际部署为准）。在 [Settings → Pages](https://github.com/1998x-stack/math-lessons/settings/pages) 选择 GitHub Actions；首次启用后运行 [Pages workflow](https://github.com/1998x-stack/math-lessons/actions/workflows/pages.yml)。[部署与验收说明](docs/pages-setup.md)。部署状态须以实际 Actions 及 HTTP 结果为准。
 
 ## 首批交付
 
@@ -73,11 +94,19 @@ math-lessons/
 │   ├── collections/<collection-id>.json
 │   ├── lessons.json                 # 可重建索引
 │   └── upstream-snapshot.json
+├── .pi/skills/math-html-lesson/     # 固定上游 V2.9 完整 Skill
+├── data/classroom-index.json         # 可重建课堂资源索引
+├── models/<model-id>/
+│   ├── index.html                    # 阅读与实验
+│   ├── classroom.html                # 逐页课堂
+│   ├── classroom-storyboard.json
+│   └── classroom-qa.json
 ├── schemas/                         # topic、exercise、storyboard
 ├── lessons/<stage>/<exercise-id>/
 │   ├── storyboard.json
 │   ├── lesson.html                  # 离线单文件
-│   └── qa.json
+│   ├── qa.json
+│   └── revision-v29.json             # 修订记录与 SHA-256
 ├── templates/deck.html              # 固定上游模板的适配版
 ├── tools/                           # 数据与课件检查
 ├── docs/
@@ -89,19 +118,20 @@ math-lessons/
 
 原始来源 [math-notes @ 69c60d2](https://github.com/1998x-stack/math-notes/tree/69c60d2ce406d56aac4946983912cec02ac977e2)；全部 22 个 topic JSONL 分片，共 1,138 条。保留原始字段与 ID，不复制历史 PNG、笔记成品或独立公式库。上游知识状态不代表课件状态。习题可关联多知识点，专项仅按 ID 引用，不重复复制题目。来源页与题号不可改写，题干有歧义则阻塞。
 
-课件遵循 [math-html-lesson 固定版本](https://github.com/1998x-stack/math-html-lesson/tree/48832ee9fcc6d0cac97c2a336075f82bbb86e866) 的历史静态模板与分镜契约；新教师版课件采用 [V2.9](https://github.com/1998x-stack/math-html-lesson/tree/29c8e94e39f04544618faf95b5a2ccb79002c175) 首屏规范；末页 practice 为硬约束。未完成完整 QA 的作品不标记 published。直接打开 HTML 文件无需 CDN。首页可用于 GitHub Pages；仓库设置是否启用 Pages 须另行核实。
+历史模板来自 [V2.5.1](https://github.com/1998x-stack/math-html-lesson/tree/48832ee9fcc6d0cac97c2a336075f82bbb86e866)；当前课件统一使用固定 [V2.9](https://github.com/1998x-stack/math-html-lesson/tree/29c8e94e39f04544618faf95b5a2ccb79002c175) 首屏规范；末页 practice 为硬约束。未完成完整 QA 的作品不标记 published。直接打开 HTML 文件无需 CDN。首页可用于 GitHub Pages；仓库设置是否启用 Pages 须另行核实。
 
 ## 本地开发
 
 ```bash
 python tools/build_catalog.py --check
 python tools/build_models.py --check
+python tools/build_classroom_catalog.py --check
 python tools/build_site.py
 python tools/validate.py
 node tools/check_storyboard.cjs lessons/senior/SH-SPRINT-P01-Q11/storyboard.json lessons/senior/SH-SPRINT-P01-Q11/lesson.html --new-deck
 python -m http.server 8000
 ```
 
-新增课件后执行 `python tools/build_catalog.py` 重建索引。知识点浏览需要 HTTP 服务，单题 HTML 可离线打开。
+新增课件后执行 `python tools/build_catalog.py` 与 `python tools/build_classroom_catalog.py` 重建索引。知识点浏览需要 HTTP 服务，单题 HTML 可离线打开。
 
 新增课件：原题锁定 → 数学账本 → topic IDs → 分镜 → HTML → 四层 QA → 重建目录；不为缺少作品的知识点批量生成空课件。详情见 AGENTS.md。
