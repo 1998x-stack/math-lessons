@@ -1,0 +1,37 @@
+{
+  "exercise_id": "SH-SPRINT-P06-Q15",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "54e06184318a4935cc26eafce4c9c1f3e0783ad7150bf2612b9da67a9b34dcd0",
+  "current_sha256": "d01efc2111abc61724cdf5a4da02a76a183e943716c40fdea8330e1e86462c6f",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 3,
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "正整数项的位置",
+      "通项aₙ",
+      "累计Sₙ"
+    ],
+    "relations": [
+      "aₙ=n(8−n)",
+      "n为正整数"
+    ],
+    "target": "两种数列是否有最大项或最小项",
+    "reason": "题设对象及关系先于结论；后续项继续延伸，不标出最大值或位置。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 32,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}

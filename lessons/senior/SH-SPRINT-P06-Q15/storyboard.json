@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "通项最值与前缀和最值",
   "exercise_id": "SH-SPRINT-P06-Q15",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "正整数项的位置；通项aₙ；累计Sₙ",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -146,5 +146,21 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "正整数项的位置",
+      "通项aₙ",
+      "累计Sₙ"
+    ],
+    "relations": [
+      "aₙ=n(8−n)",
+      "n为正整数"
+    ],
+    "target": "两种数列是否有最大项或最小项",
+    "reason": "题设对象及关系先于结论；后续项继续延伸，不标出最大值或位置。",
+    "answerHidden": true
+  }
 }
