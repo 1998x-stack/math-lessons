@@ -1,0 +1,239 @@
+{
+  "version": "2.9",
+  "title": "等价转化与消元",
+  "exercise_id": "MODEL-equivalence-elimination",
+  "opening": {
+    "visualRequired": false,
+    "mode": "none",
+    "objects": [],
+    "relations": [],
+    "target": "判断三个命题的真伪",
+    "reason": "题设对象及关系先于结论；直接画已化简解集会提前暴露范围与对称性的答案。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "m1",
+      "title": "先读一题",
+      "goal": "原题要求什么？哪些约束决定方法？",
+      "entry": "首屏情境",
+      "question": "原题要求什么？哪些约束决定方法？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "先用自己的话复述已知与所求。",
+        "寻找可保留的结构；不要先套结论。"
+      ],
+      "exit": "寻找可保留的结构；不要先套结论。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "m2",
+      "title": "抽取核心结构",
+      "goal": "怎样用一个数学对象统一题面？",
+      "entry": "前页的数学结论",
+      "question": "怎样用一个数学对象统一题面？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "每步变形记录逻辑方向及保留条件；消元后必须能恢复原变量。",
+        "A⇔B 等于双向蕴含；A⇒B 仅提供候选。"
+      ],
+      "exit": "A⇔B 等于双向蕴含；A⇒B 仅提供候选。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m3",
+      "title": "定义域与单射",
+      "goal": "何时可以使用 E1，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 E1，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "log_b u=log_b v ⇔ u=v（u,v>0，b>0，b≠1）",
+        "在合法域上对数单射；用逆指数恢复。",
+        "边界：平方通常仅给必要条件；对数真数条件不可丢。",
+        "反例：√(x+2)=x 平方得−1与2，−1为增根。"
+      ],
+      "exit": "反例：√(x+2)=x 平方得−1与2，−1为增根。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m4",
+      "title": "绝对值分支",
+      "goal": "何时可以使用 E2，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 E2，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "|u|=v ⇔ v≥0 且 u=±v；|u|=max(u,−u)",
+        "按 u 的符号分类，两个分支覆盖原域；max形式适合求上界。",
+        "边界：边界去重；不能任意交换 min 与 max。",
+        "反例：在[-1,1]上 min max(x,−x)=0，但 max(min x,min −x)=−1。"
+      ],
+      "exit": "反例：在[-1,1]上 min max(x,−x)=0，但 max(min x,min −x)=−1。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m5",
+      "title": "结构消元",
+      "goal": "何时可以使用 E3，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 E3，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "xy=x+y ⇔ (x−1)(y−1)=1",
+        "移项配乘积，x≠1 后恢复 y=1+1/(x−1)。",
+        "边界：除法前证明非零，筛查原约束。",
+        "反例：x=y=0 满足代数式却不在对数定义域。"
+      ],
+      "exit": "反例：x=y=0 满足代数式却不在对数定义域。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m6",
+      "title": "解题决策链",
+      "goal": "在陌生题里怎样选择方法？",
+      "entry": "前页的数学结论",
+      "question": "在陌生题里怎样选择方法？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "锁定原题与定义域",
+        "识别结构并选择子模型",
+        "写出合法变换与推理",
+        "完整处理临界、退化和反例",
+        "构造或回代验证",
+        "迁移到新题"
+      ],
+      "exit": "迁移到新题",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m7",
+      "title": "迁移 · E1 · 对数方程的真实值域",
+      "goal": "本案例如何对应 E1 的条件？（SH-SPRINT-P04-Q11）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 E1 的条件？（SH-SPRINT-P04-Q11）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "对数单射化乘积，再确定真实值域。",
+        "保留条件：x,y>0。"
+      ],
+      "exit": "保留条件：x,y>0。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m8",
+      "title": "迁移 · E2 · 偶函数与绝对值不等式",
+      "goal": "本案例如何对应 E2 的条件？（SH-SPRINT-P02-Q15）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 E2 的条件？（SH-SPRINT-P02-Q15）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "换元 t=|x| 后解 t(1−t)>0。",
+        "保留条件：t≥0，严格排除端点。"
+      ],
+      "exit": "保留条件：t≥0，严格排除端点。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m7"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m9",
+      "title": "迁移 · E2 · 圆盘上的绝对值最值",
+      "goal": "本案例如何对应 E2 的条件？（SH-SPRINT-P01-Q12）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 E2 的条件？（SH-SPRINT-P01-Q12）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "将绝对值拆为两个线性目标的 max。",
+        "保留条件：求最小值仍需同一可行点。"
+      ],
+      "exit": "保留条件：求最小值仍需同一可行点。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m8"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m10",
+      "title": "迁移 · E3 · 三角形整数正切",
+      "goal": "本案例如何对应 E3 的条件？（SH-SPRINT-P01-Q11）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 E3 的条件？（SH-SPRINT-P01-Q11）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "三角关系转成(b−1)(c−1)=2。",
+        "保留条件：角域与充分性另证。"
+      ],
+      "exit": "保留条件：角域与充分性另证。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m9"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m11",
+      "title": "独立迁移练习",
+      "goal": "解 √(x+6)=x，并解释增根。",
+      "entry": "前页的数学结论",
+      "question": "解 √(x+6)=x，并解释增根。",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "原式要求 x≥0。",
+        "平方得 x²−x−6=0。",
+        "答案：唯一解 x=3。",
+        "验算：√9=3；−2不满足右侧非负。"
+      ],
+      "exit": "验算：√9=3；−2不满足右侧非负。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m10"
+      ],
+      "role": "practice"
+    }
+  ]
+}
