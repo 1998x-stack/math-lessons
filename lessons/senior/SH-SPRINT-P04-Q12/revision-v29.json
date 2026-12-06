@@ -1,0 +1,39 @@
+{
+  "exercise_id": "SH-SPRINT-P04-Q12",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "be3c629a1f3da4d100c6f9416355ada911c097b16341e77468a80440f60e8335",
+  "current_sha256": "e34ead886ee9ce82f694846d82bb1b63f14ede9328478a3a8e8b94806f5be62f",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 24,
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "单位向量e₁,e₂",
+      "向量差e₁−e₂",
+      "c与te₁",
+      "连接向量"
+    ],
+    "relations": [
+      "|e₁|=|e₂|=|e₁−e₂|=1",
+      "原二次约束",
+      "t∈R"
+    ],
+    "target": "内部距离最小值M的最大值",
+    "reason": "题设对象及关系先于结论；c为满足原约束的一般示例；t取任意实数。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 32,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}

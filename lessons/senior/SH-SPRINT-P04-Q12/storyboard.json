@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "向量圆轨迹与正交投影",
   "exercise_id": "SH-SPRINT-P04-Q12",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "单位向量e₁,e₂；向量差e₁−e₂；c与te₁；连接向量",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -18,7 +18,7 @@
       "dependencies": [],
       "misconception": "混淆两个优化变量；将到无限直线的距离当作到某个固定点的距离。",
       "successCriterion": "先说出约束及目标量；不急于代公式。",
-      "visualMode": "schematic",
+      "visualMode": "exact",
       "evidence": [],
       "role": "lesson"
     },
@@ -146,5 +146,23 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "单位向量e₁,e₂",
+      "向量差e₁−e₂",
+      "c与te₁",
+      "连接向量"
+    ],
+    "relations": [
+      "|e₁|=|e₂|=|e₁−e₂|=1",
+      "原二次约束",
+      "t∈R"
+    ],
+    "target": "内部距离最小值M的最大值",
+    "reason": "题设对象及关系先于结论；c为满足原约束的一般示例；t取任意实数。",
+    "answerHidden": true
+  }
 }
