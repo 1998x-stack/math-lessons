@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "id": "SH-TEACHER-SPRINT-P28-Q12",
+  "title": "相关变化率：从匀速到变速",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "calculus",
+  "topic_ids": [
+    "SUP-SEN-001",
+    "SUP-SEN-002",
+    "SUP-SEN-054",
+    "SEN-G11-S2-C12-007"
+  ],
+  "topic_link_status": "proposed",
+  "method_ids": [
+    "derivative-abstraction",
+    "equivalence-elimination"
+  ],
+  "method_link_status": "proposed",
+  "collection_id": "shanghai-teacher-sprint-fill",
+  "source": {
+    "document": "003_数学冲刺_教师版.pdf",
+    "page": 28,
+    "question_number": 12,
+    "exam": "2022学年第一学期质量调研 · 第12题",
+    "page_span": "28–29",
+    "transcription": "保留V2.8题面；本轮没有重新逐字校勘PDF。"
+  },
+  "problem": "抛物线 x²=3y，动点 A 自原点沿 y 轴正方向匀速运动，速度 v。过 A 作 y 轴的垂线交抛物线于 B，再过 B 作 x 轴的垂线交 x 轴于 C。当 A 到 (0,100) 时，求 C 的瞬时速度大小。",
+  "answer": "√3 v/20",
+  "insight": "高度越大，x 越大，dx/dt 的大小越小。 速度与高度的平方根成反比，并非与高度成反比。",
+  "misconception": "把位置比例误作瞬时速度比例。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "建立三个点的联动",
+      "result": "不妨取右支；A=(0,y)，B=(x,y)，C=(x,0)。",
+      "reason": "A 向上移动，B 和 C 怎样运动？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "建立三个点的联动",
+      "result": "另一支 C 向左运动，速度大小相同。",
+      "reason": "A 向上移动，B 和 C 怎样运动？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "位置关系与速度不是一回事",
+      "result": "x=√(3y)，y=vt。",
+      "reason": "已知 x²=3y，能否直接说 C 与 A 的速度之比是 x/y？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "位置关系与速度不是一回事",
+      "result": "位置比例不等于瞬时速度比例；后者是局部变化率。",
+      "reason": "已知 x²=3y，能否直接说 C 与 A 的速度之比是 x/y？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "从两次微小变化理解链式法则",
+      "result": "Δx/Δt=(Δx/Δy)(Δy/Δt)。",
+      "reason": "当 A 的高度增加 Δy，C 的位置如何变化？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "从两次微小变化理解链式法则",
+      "result": "令 Δt→0（t>0），得 dx/dt=(dx/dy)(dy/dt)。",
+      "reason": "当 A 的高度增加 Δy，C 的位置如何变化？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "隐式求导更简洁",
+      "result": "2x·dx/dt=3·dy/dt=3v。",
+      "reason": "对 x²=3y 两边关于时间求导。"
+    },
+    {
+      "id": "S4.2",
+      "operation": "隐式求导更简洁",
+      "result": "右支 x>0，dx/dt=3v/(2x)。",
+      "reason": "对 x²=3y 两边关于时间求导。"
+    },
+    {
+      "id": "S5.1",
+      "operation": "在指定时刻代入",
+      "result": "x=√300=10√3。",
+      "reason": "y=100 时，x 与速度分别是多少？"
+    },
+    {
+      "id": "S5.2",
+      "operation": "在指定时刻代入",
+      "result": "|dx/dt|=3v/(20√3)=√3 v/20。",
+      "reason": "y=100 时，x 与速度分别是多少？"
+    },
+    {
+      "id": "S6.1",
+      "operation": "用显式函数独立验算",
+      "result": "x(t)=√(3vt)，x′(t)=3v/(2√(3vt))。",
+      "reason": "换一种求导方式能得到相同结果吗？"
+    },
+    {
+      "id": "S6.2",
+      "operation": "用显式函数独立验算",
+      "result": "t=100/v（v>0）时得到 √3 v/20。",
+      "reason": "换一种求导方式能得到相同结果吗？"
+    },
+    {
+      "id": "S6.3",
+      "operation": "用显式函数独立验算",
+      "result": "t=0 的理想模型不具有限瞬时水平速度；本题只问 y=100。",
+      "reason": "换一种求导方式能得到相同结果吗？"
+    },
+    {
+      "id": "S7.1",
+      "operation": "互动：为什么越往上越慢？",
+      "result": "高度越大，x 越大，dx/dt 的大小越小。",
+      "reason": "改变 A 的高度，比较 C 的相对速度 |vC|/v。"
+    },
+    {
+      "id": "S7.2",
+      "operation": "互动：为什么越往上越慢？",
+      "result": "速度与高度的平方根成反比，并非与高度成反比。",
+      "reason": "改变 A 的高度，比较 C 的相对速度 |vC|/v。"
+    }
+  ],
+  "verification": "教师版 √3 v/20；沿用原课件独立验算与存在性记录，本轮首页图示修改未改变数学数据。",
+  "practice": {
+    "problem": "将抛物线改为 x²=8y，当 A 到 (0,50) 时，求 C 的瞬时速度大小。",
+    "solution": [
+      "2x dx/dt=8v。",
+      "|x|=√(8×50)=20。",
+      "速度大小 8v/(2×20)=v/5。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

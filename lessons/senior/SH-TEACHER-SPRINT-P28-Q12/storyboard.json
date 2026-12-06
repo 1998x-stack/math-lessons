@@ -1,0 +1,178 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P28-Q12",
+  "title": "相关变化率：从匀速到变速",
+  "version": "2.9",
+  "renderer": "math-sprint-v29",
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "抛物线",
+      "坐标轴",
+      "A/B/C联动点",
+      "运动方向"
+    ],
+    "relations": [
+      "A沿y轴匀速上行",
+      "AB水平、BC竖直",
+      "A=(0,100)"
+    ],
+    "target": "C的瞬时速度大小",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "title": "建立三个点的联动",
+      "goal": "A 向上移动，B 和 C 怎样运动？",
+      "entry": "原题条件",
+      "question": "A 向上移动，B 和 C 怎样运动？",
+      "visual": "抛物线；坐标轴；A/B/C联动点；运动方向",
+      "visualMode": "exact",
+      "reveal": [
+        "不妨取右支；A=(0,y)，B=(x,y)，C=(x,0)。",
+        "另一支 C 向左运动，速度大小相同。"
+      ],
+      "exit": "另一支 C 向左运动，速度大小相同。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "s2",
+      "title": "位置关系与速度不是一回事",
+      "goal": "已知 x²=3y，能否直接说 C 与 A 的速度之比是 x/y？",
+      "entry": "另一支 C 向左运动，速度大小相同。",
+      "question": "已知 x²=3y，能否直接说 C 与 A 的速度之比是 x/y？",
+      "visual": "motion",
+      "visualMode": "schematic",
+      "reveal": [
+        "x=√(3y)，y=vt。",
+        "位置比例不等于瞬时速度比例；后者是局部变化率。"
+      ],
+      "exit": "位置比例不等于瞬时速度比例；后者是局部变化率。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s3",
+      "title": "从两次微小变化理解链式法则",
+      "goal": "当 A 的高度增加 Δy，C 的位置如何变化？",
+      "entry": "位置比例不等于瞬时速度比例；后者是局部变化率。",
+      "question": "当 A 的高度增加 Δy，C 的位置如何变化？",
+      "visual": "motionDelta",
+      "visualMode": "schematic",
+      "reveal": [
+        "Δx/Δt=(Δx/Δy)(Δy/Δt)。",
+        "令 Δt→0（t>0），得 dx/dt=(dx/dy)(dy/dt)。"
+      ],
+      "exit": "令 Δt→0（t>0），得 dx/dt=(dx/dy)(dy/dt)。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s4",
+      "title": "隐式求导更简洁",
+      "goal": "对 x²=3y 两边关于时间求导。",
+      "entry": "令 Δt→0（t>0），得 dx/dt=(dx/dy)(dy/dt)。",
+      "question": "对 x²=3y 两边关于时间求导。",
+      "visual": "motion",
+      "visualMode": "schematic",
+      "reveal": [
+        "2x·dx/dt=3·dy/dt=3v。",
+        "右支 x>0，dx/dt=3v/(2x)。"
+      ],
+      "exit": "右支 x>0，dx/dt=3v/(2x)。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s5",
+      "title": "在指定时刻代入",
+      "goal": "y=100 时，x 与速度分别是多少？",
+      "entry": "右支 x>0，dx/dt=3v/(2x)。",
+      "question": "y=100 时，x 与速度分别是多少？",
+      "visual": "motionFinal",
+      "visualMode": "schematic",
+      "reveal": [
+        "x=√300=10√3。",
+        "|dx/dt|=3v/(20√3)=√3 v/20。"
+      ],
+      "exit": "|dx/dt|=3v/(20√3)=√3 v/20。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s6",
+      "title": "用显式函数独立验算",
+      "goal": "换一种求导方式能得到相同结果吗？",
+      "entry": "|dx/dt|=3v/(20√3)=√3 v/20。",
+      "question": "换一种求导方式能得到相同结果吗？",
+      "visual": "speedgraph",
+      "visualMode": "schematic",
+      "reveal": [
+        "x(t)=√(3vt)，x′(t)=3v/(2√(3vt))。",
+        "t=100/v（v>0）时得到 √3 v/20。",
+        "t=0 的理想模型不具有限瞬时水平速度；本题只问 y=100。"
+      ],
+      "exit": "t=0 的理想模型不具有限瞬时水平速度；本题只问 y=100。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s7",
+      "title": "互动：为什么越往上越慢？",
+      "goal": "改变 A 的高度，比较 C 的相对速度 |vC|/v。",
+      "entry": "t=0 的理想模型不具有限瞬时水平速度；本题只问 y=100。",
+      "question": "改变 A 的高度，比较 C 的相对速度 |vC|/v。",
+      "visual": "motionSim",
+      "visualMode": "schematic",
+      "reveal": [
+        "高度越大，x 越大，dx/dt 的大小越小。",
+        "速度与高度的平方根成反比，并非与高度成反比。"
+      ],
+      "exit": "速度与高度的平方根成反比，并非与高度成反比。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s8",
+      "title": "迁移练习",
+      "goal": "将抛物线改为 x²=8y，当 A 到 (0,50) 时，求 C 的瞬时速度大小。",
+      "entry": "速度与高度的平方根成反比，并非与高度成反比。",
+      "question": "将抛物线改为 x²=8y，当 A 到 (0,50) 时，求 C 的瞬时速度大小。",
+      "visual": "practice",
+      "visualMode": "schematic",
+      "reveal": [
+        "2x dx/dt=8v。",
+        "|x|=√(8×50)=20。",
+        "速度大小 8v/(2×20)=v/5。"
+      ],
+      "exit": "速度大小 8v/(2×20)=v/5。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s7"
+      ],
+      "role": "practice"
+    }
+  ]
+}

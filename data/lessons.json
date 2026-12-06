@@ -325,5 +325,30 @@
       "vector-unification",
       "equivalence-elimination"
     ]
+  },
+  {
+    "id": "SH-TEACHER-SPRINT-P28-Q12",
+    "title": "相关变化率：从匀速到变速",
+    "domain": "calculus",
+    "stage": "senior",
+    "topic_ids": [
+      "SUP-SEN-001",
+      "SUP-SEN-002",
+      "SUP-SEN-054",
+      "SEN-G11-S2-C12-007"
+    ],
+    "lesson": "lessons/senior/SH-TEACHER-SPRINT-P28-Q12/lesson.html",
+    "exercise": "data/exercises/senior/SH-TEACHER-SPRINT-P28-Q12.json",
+    "status": "draft",
+    "source_page": 28,
+    "question_number": 12,
+    "slides": 8,
+    "collection_id": "shanghai-teacher-sprint-fill",
+    "source_document": "003_数学冲刺_教师版.pdf",
+    "exam": "2022学年第一学期质量调研 · 第12题",
+    "method_ids": [
+      "derivative-abstraction",
+      "equivalence-elimination"
+    ]
   }
 ]

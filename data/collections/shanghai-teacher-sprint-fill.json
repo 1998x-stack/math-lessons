@@ -10,7 +10,8 @@
     "SH-TEACHER-SPRINT-P11-Q12",
     "SH-TEACHER-SPRINT-P19-Q11",
     "SH-TEACHER-SPRINT-P19-Q12",
-    "SH-TEACHER-SPRINT-P28-Q11"
+    "SH-TEACHER-SPRINT-P28-Q11",
+    "SH-TEACHER-SPRINT-P28-Q12"
   ],
   "sections": [
     {
@@ -48,6 +49,13 @@
       "exercise_ids": [
         "SH-TEACHER-SPRINT-P19-Q11",
         "SH-TEACHER-SPRINT-P28-Q11"
+      ]
+    },
+    {
+      "domain": "calculus",
+      "title": "微积分",
+      "exercise_ids": [
+        "SH-TEACHER-SPRINT-P28-Q12"
       ]
     }
   ]
