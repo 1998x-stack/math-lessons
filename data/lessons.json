@@ -206,5 +206,29 @@
       "extremal-boundary",
       "quadratic-unification"
     ]
+  },
+  {
+    "id": "SH-TEACHER-SPRINT-P10-Q11",
+    "title": "分段函数：射线倾角与取值范围",
+    "domain": "functions",
+    "stage": "senior",
+    "topic_ids": [
+      "SUP-SEN-041",
+      "SUP-SEN-007",
+      "SEN-G10-S2-C06-002"
+    ],
+    "lesson": "lessons/senior/SH-TEACHER-SPRINT-P10-Q11/lesson.html",
+    "exercise": "data/exercises/senior/SH-TEACHER-SPRINT-P10-Q11.json",
+    "status": "draft",
+    "source_page": 10,
+    "question_number": 11,
+    "slides": 9,
+    "collection_id": "shanghai-teacher-sprint-fill",
+    "source_document": "003_数学冲刺_教师版.pdf",
+    "exam": "华师大一附中 · 第11题",
+    "method_ids": [
+      "graph-feasible-region",
+      "extremal-boundary"
+    ]
   }
 ]

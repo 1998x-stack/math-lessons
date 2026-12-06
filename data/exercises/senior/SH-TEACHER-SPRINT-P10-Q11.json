@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "id": "SH-TEACHER-SPRINT-P10-Q11",
+  "title": "分段函数：射线倾角与取值范围",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "functions",
+  "topic_ids": [
+    "SUP-SEN-041",
+    "SUP-SEN-007",
+    "SEN-G10-S2-C06-002"
+  ],
+  "topic_link_status": "proposed",
+  "method_ids": [
+    "graph-feasible-region",
+    "extremal-boundary"
+  ],
+  "method_link_status": "proposed",
+  "collection_id": "shanghai-teacher-sprint-fill",
+  "source": {
+    "document": "003_数学冲刺_教师版.pdf",
+    "page": 10,
+    "question_number": 11,
+    "exam": "华师大一附中 · 第11题",
+    "page_span": "10–11",
+    "transcription": "保留V2.8题面；本轮没有重新逐字校勘PDF。"
+  },
+  "problem": "f(x)=xe^(x−1)+1（x≥0）；f(x)=√(1+x²)（x<0）。M、N 是函数图像上不同的两个点，O 为坐标原点，求 tan∠MON 的取值范围。",
+  "answer": "[0,3)",
+  "insight": "射线重合时角为0；最远方向只可逼近。 不能用“不同点”替代“不同射线”。",
+  "misconception": "不同点不等于不同射线，不能遗漏零角。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "把两点问题转为方向问题",
+      "result": "设 OP 的倾角为 θ，所有图像点 y>0。",
+      "reason": "决定 ∠MON 的是两点距离，还是两条射线的方向？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "把两点问题转为方向问题",
+      "result": "∠MON=|θₘ−θₙ|。先求所有射线倾角的范围。",
+      "reason": "决定 ∠MON 的是两点距离，还是两条射线的方向？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "右半支：过原点的斜率",
+      "result": "k(x)=f(x)/x=e^(x−1)+1/x。",
+      "reason": "当 x>0，如何求 OP 的最小斜率？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "右半支：过原点的斜率",
+      "result": "k′(x)=e^(x−1)−1/x²=(x²e^(x−1)−1)/x²。",
+      "reason": "当 x>0，如何求 OP 的最小斜率？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "找最小倾角",
+      "result": "其导数为 x(x+2)e^(x−1)>0，且 x=1 时等于1。",
+      "reason": "x²e^(x−1) 在正半轴上怎样变化？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "找最小倾角",
+      "result": "k 先减后增，最小值 k(1)=2。",
+      "reason": "x²e^(x−1) 在正半轴上怎样变化？"
+    },
+    {
+      "id": "S3.3",
+      "operation": "找最小倾角",
+      "result": "右支倾角范围 [arctan2,90°)，x=0 补上90°。",
+      "reason": "x²e^(x−1) 在正半轴上怎样变化？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "左半支：渐近线给出上界",
+      "result": "x<0 时 y=√(1+x²)>−x。",
+      "reason": "第二象限的射线最远能转到哪里？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "左半支：渐近线给出上界",
+      "result": "倾角 θ∈(90°,135°)，x→−∞ 时 θ→135°，但不能达到。",
+      "reason": "第二象限的射线最远能转到哪里？"
+    },
+    {
+      "id": "S5.1",
+      "operation": "合并角度区间",
+      "result": "θ∈[α,135°)，其中 α=arctan2。",
+      "reason": "所有射线的方向区间是什么？"
+    },
+    {
+      "id": "S5.2",
+      "operation": "合并角度区间",
+      "result": "0≤|θₘ−θₙ|<135°−α<90°。",
+      "reason": "所有射线的方向区间是什么？"
+    },
+    {
+      "id": "S6.1",
+      "operation": "教师版的关键陷阱",
+      "result": "不保证。取射线 y=3x：k(x) 在(0,1)和(1,∞)分别连续且从∞降到2、从2升到∞。",
+      "reason": "M≠N 是否保证两条射线方向不同？"
+    },
+    {
+      "id": "S6.2",
+      "operation": "教师版的关键陷阱",
+      "result": "所以各有一个不同的交点 M、N，二者同向，∠MON=0。",
+      "reason": "M≠N 是否保证两条射线方向不同？"
+    },
+    {
+      "id": "S6.3",
+      "operation": "教师版的关键陷阱",
+      "result": "因此原题下界0可取；教师版写 (0,3) 漏掉此情形。 若教材另约定 ∠MON 必须为非退化角，则采用 (0,3)；原文字面没有该限制。",
+      "reason": "M≠N 是否保证两条射线方向不同？"
+    },
+    {
+      "id": "S7.1",
+      "operation": "上界为什么是3？",
+      "result": "tan(135°−α)=(−1−2)/(1−2)=3。",
+      "reason": "用正切差角公式计算极限。"
+    },
+    {
+      "id": "S7.2",
+      "operation": "上界为什么是3？",
+      "result": "135°不可取；固定 M=(1,2)，N 取左支可得到从90°−α到135°−α之间的角；右支方向连续补齐更小角。",
+      "reason": "用正切差角公式计算极限。"
+    },
+    {
+      "id": "S7.3",
+      "operation": "上界为什么是3？",
+      "result": "最终范围 [0,3)。",
+      "reason": "用正切差角公式计算极限。"
+    },
+    {
+      "id": "S8.1",
+      "operation": "互动：观察同向与极限",
+      "result": "射线重合时角为0；最远方向只可逼近。",
+      "reason": "移动两个不同点，观察方向与夹角。"
+    },
+    {
+      "id": "S8.2",
+      "operation": "互动：观察同向与极限",
+      "result": "不能用“不同点”替代“不同射线”。",
+      "reason": "移动两个不同点，观察方向与夹角。"
+    }
+  ],
+  "verification": "教师版 (0,3)；独立核验发现 0 可取，修正为 [0,3)。；沿用原课件独立验算与存在性记录，本轮首页图示修改未改变数学数据。",
+  "practice": {
+    "problem": "若额外要求 M、N、O 不共线，求原题范围。",
+    "solution": [
+      "提示：只改变下界是否可取。",
+      "0 对应同向共线，现被排除；上界仍不可达。",
+      "答案 (0,3)，恰为教师版原答案。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

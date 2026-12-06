@@ -1,0 +1,199 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P10-Q11",
+  "title": "分段函数：射线倾角与取值范围",
+  "version": "2.9",
+  "renderer": "math-sprint-v29",
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "两段函数图像",
+      "坐标原点O",
+      "M/N",
+      "射线OM/ON",
+      "夹角"
+    ],
+    "relations": [
+      "M、N是不同图像点",
+      "左右分支定义域"
+    ],
+    "target": "tan∠MON取值范围",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "title": "把两点问题转为方向问题",
+      "goal": "决定 ∠MON 的是两点距离，还是两条射线的方向？",
+      "entry": "原题条件",
+      "question": "决定 ∠MON 的是两点距离，还是两条射线的方向？",
+      "visual": "两段函数图像；坐标原点O；M/N；射线OM/ON；夹角",
+      "visualMode": "exact",
+      "reveal": [
+        "设 OP 的倾角为 θ，所有图像点 y>0。",
+        "∠MON=|θₘ−θₙ|。先求所有射线倾角的范围。"
+      ],
+      "exit": "∠MON=|θₘ−θₙ|。先求所有射线倾角的范围。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "s2",
+      "title": "右半支：过原点的斜率",
+      "goal": "当 x>0，如何求 OP 的最小斜率？",
+      "entry": "∠MON=|θₘ−θₙ|。先求所有射线倾角的范围。",
+      "question": "当 x>0，如何求 OP 的最小斜率？",
+      "visual": "slope",
+      "visualMode": "schematic",
+      "reveal": [
+        "k(x)=f(x)/x=e^(x−1)+1/x。",
+        "k′(x)=e^(x−1)−1/x²=(x²e^(x−1)−1)/x²。"
+      ],
+      "exit": "k′(x)=e^(x−1)−1/x²=(x²e^(x−1)−1)/x²。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s3",
+      "title": "找最小倾角",
+      "goal": "x²e^(x−1) 在正半轴上怎样变化？",
+      "entry": "k′(x)=e^(x−1)−1/x²=(x²e^(x−1)−1)/x²。",
+      "question": "x²e^(x−1) 在正半轴上怎样变化？",
+      "visual": "slope",
+      "visualMode": "schematic",
+      "reveal": [
+        "其导数为 x(x+2)e^(x−1)>0，且 x=1 时等于1。",
+        "k 先减后增，最小值 k(1)=2。",
+        "右支倾角范围 [arctan2,90°)，x=0 补上90°。"
+      ],
+      "exit": "右支倾角范围 [arctan2,90°)，x=0 补上90°。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s4",
+      "title": "左半支：渐近线给出上界",
+      "goal": "第二象限的射线最远能转到哪里？",
+      "entry": "右支倾角范围 [arctan2,90°)，x=0 补上90°。",
+      "question": "第二象限的射线最远能转到哪里？",
+      "visual": "leftbranch",
+      "visualMode": "schematic",
+      "reveal": [
+        "x<0 时 y=√(1+x²)>−x。",
+        "倾角 θ∈(90°,135°)，x→−∞ 时 θ→135°，但不能达到。"
+      ],
+      "exit": "倾角 θ∈(90°,135°)，x→−∞ 时 θ→135°，但不能达到。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s5",
+      "title": "合并角度区间",
+      "goal": "所有射线的方向区间是什么？",
+      "entry": "倾角 θ∈(90°,135°)，x→−∞ 时 θ→135°，但不能达到。",
+      "question": "所有射线的方向区间是什么？",
+      "visual": "angleRange",
+      "visualMode": "schematic",
+      "reveal": [
+        "θ∈[α,135°)，其中 α=arctan2。",
+        "0≤|θₘ−θₙ|<135°−α<90°。"
+      ],
+      "exit": "0≤|θₘ−θₙ|<135°−α<90°。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s6",
+      "title": "教师版的关键陷阱",
+      "goal": "M≠N 是否保证两条射线方向不同？",
+      "entry": "0≤|θₘ−θₙ|<135°−α<90°。",
+      "question": "M≠N 是否保证两条射线方向不同？",
+      "visual": "sameRay",
+      "visualMode": "schematic",
+      "reveal": [
+        "不保证。取射线 y=3x：k(x) 在(0,1)和(1,∞)分别连续且从∞降到2、从2升到∞。",
+        "所以各有一个不同的交点 M、N，二者同向，∠MON=0。",
+        "因此原题下界0可取；教师版写 (0,3) 漏掉此情形。 若教材另约定 ∠MON 必须为非退化角，则采用 (0,3)；原文字面没有该限制。"
+      ],
+      "exit": "因此原题下界0可取；教师版写 (0,3) 漏掉此情形。 若教材另约定 ∠MON 必须为非退化角，则采用 (0,3)；原文字面没有该限制。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s7",
+      "title": "上界为什么是3？",
+      "goal": "用正切差角公式计算极限。",
+      "entry": "因此原题下界0可取；教师版写 (0,3) 漏掉此情形。 若教材另约定 ∠MON 必须为非退化角，则采用 (0,3)；原文字面没有该限制。",
+      "question": "用正切差角公式计算极限。",
+      "visual": "angleRange",
+      "visualMode": "schematic",
+      "reveal": [
+        "tan(135°−α)=(−1−2)/(1−2)=3。",
+        "135°不可取；固定 M=(1,2)，N 取左支可得到从90°−α到135°−α之间的角；右支方向连续补齐更小角。",
+        "最终范围 [0,3)。"
+      ],
+      "exit": "最终范围 [0,3)。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s8",
+      "title": "互动：观察同向与极限",
+      "goal": "移动两个不同点，观察方向与夹角。",
+      "entry": "最终范围 [0,3)。",
+      "question": "移动两个不同点，观察方向与夹角。",
+      "visual": "raySim",
+      "visualMode": "schematic",
+      "reveal": [
+        "射线重合时角为0；最远方向只可逼近。",
+        "不能用“不同点”替代“不同射线”。"
+      ],
+      "exit": "不能用“不同点”替代“不同射线”。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s7"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s9",
+      "title": "迁移练习",
+      "goal": "若额外要求 M、N、O 不共线，求原题范围。",
+      "entry": "不能用“不同点”替代“不同射线”。",
+      "question": "若额外要求 M、N、O 不共线，求原题范围。",
+      "visual": "practice",
+      "visualMode": "schematic",
+      "reveal": [
+        "提示：只改变下界是否可取。",
+        "0 对应同向共线，现被排除；上界仍不可达。",
+        "答案 (0,3)，恰为教师版原答案。"
+      ],
+      "exit": "答案 (0,3)，恰为教师版原答案。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s8"
+      ],
+      "role": "practice"
+    }
+  ]
+}
