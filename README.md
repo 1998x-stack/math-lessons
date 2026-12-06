@@ -4,15 +4,24 @@
 
 [网站首页](index.html) · [数学思想与模型](models/index.html) · [知识点浏览](topics.html) · [题库](data/exercises/) · [知识目录](data/topics/) · [专项](data/collections/) · [开发规范](AGENTS.md)
 
-## V0.2 数学思想与解题模型
+## V0.3 数学思想与解题模型
+
+**10 个专题 · 30 个子模型 · 39 条模型—案例关联 · 10 个交互实验 · 10 道原创迁移练习。**
 
 | 专题 | 子模型 | 案例关联 |
 | --- | ---: | ---: |
 | [向量统一模型](models/vector-unification/index.html) | 3 | 3 |
 | [二次型统一模型](models/quadratic-unification/index.html) | 3 | 5 |
 | [导数抽象统一模型](models/derivative-abstraction/index.html) | 3 | 4 |
+| [对称性与不变量](models/symmetry-invariance/index.html) | 3 | 4 |
+| [等价转化与消元](models/equivalence-elimination/index.html) | 3 | 4 |
+| [参数分离与临界状态](models/parameter-critical/index.html) | 3 | 3 |
+| [离散差分与递推](models/discrete-recurrence/index.html) | 3 | 3 |
+| [构造法与反证法](models/construction-contradiction/index.html) | 3 | 4 |
+| [数形结合与可行域](models/graph-feasible-region/index.html) | 3 | 4 |
+| [极端原理与边界分析](models/extremal-boundary/index.html) | 3 | 5 |
 
-跨教材知识点、不同试卷题目通过有理由的 direct / analogy / contrast 关联；各专题包含推导、适用边界、反例、参数实验和迁移练习。4 个新原卷小题摘录不计入已有10道课件。参见 [模型架构](docs/model-architecture.md)。
+跨教材知识点、不同试卷通过有理由的 direct / analogy / contrast 关联；每个专题含推导、识别信号、反例边界、参数实验与末尾练习。39 条是关联边，不是39道独立试题。本轮七专题复用已有试卷习题，不虚构来源。所有模型仍为 draft。[扩展报告](docs/model-expansion-v03.md) · [模型架构](docs/model-architecture.md)。
 
 ## GitHub Pages
 
