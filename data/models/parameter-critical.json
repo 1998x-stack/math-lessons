@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "parameter-critical",
+  "title": "参数分离与临界状态",
+  "subtitle": "水平线、交点数与参数临界值",
+  "stage": "senior",
+  "domains": [
+    "functions",
+    "calculus",
+    "analytic_geometry"
+  ],
+  "topic_ids": [
+    "SUP-SEN-011",
+    "SUP-SEN-012",
+    "SUP-SEN-064",
+    "SEN-G11-S2-C12-002"
+  ],
+  "core": "分离参数并研究候选结构改变的位置；临界点单独核验。",
+  "canonical": "F(x,a)=0 ⇔ a=g(x)（分离合法时）；∀x∈D,a≥g(x) ⇔ a≥sup_D g",
+  "recognition": [
+    "识别存在或全称量词",
+    "寻找根合并、端点穿越与退化",
+    "分区分析并回代临界值"
+  ],
+  "submodels": [
+    {
+      "id": "P1",
+      "title": "参数分离与值域",
+      "formula": "a=g(x) 有解 ⇔ a∈g(D)",
+      "derivation": "水平线 y=a 与 g 图像的交点对应合法解。",
+      "boundary": "除以含变量的量前处理其零点；采样不作证明。",
+      "counterexample": "ax=x 的 x=0 对任何 a 成立，除以 x 会漏解。"
+    },
+    {
+      "id": "P2",
+      "title": "临界值与根数",
+      "formula": "(x−h)²=a；a<0无根，a=0一候选，a>0两候选",
+      "derivation": "平方非负，求平方根后检查候选所在区间。",
+      "boundary": "重根算一个；开闭端点分别处理。",
+      "counterexample": "在(0,2]上 (x−1)²=1 仅有根2。"
+    },
+    {
+      "id": "P3",
+      "title": "严格量词与上确界",
+      "formula": "a>g(x) 对所有 x 成立 ⇔ a>sup 或 a=sup 且上确界未达到（有限 sup）",
+      "derivation": "若等号可达，则 a=sup 违反严格不等式；否则合法。",
+      "boundary": "D非空；定义域随 a 变化时另行分析。",
+      "counterexample": "a>x 对所有0<x<1成立，a=1允许。"
+    }
+  ],
+  "workflow": [
+    "锁定原题与定义域",
+    "识别结构并选择子模型",
+    "写出合法变换与推理",
+    "完整处理临界、退化和反例",
+    "构造或回代验证",
+    "迁移到新题"
+  ],
+  "links": [
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q11",
+      "submodel_id": "P2",
+      "relation": "direct",
+      "mapping": "动圆过顶点或相切时交点数变化。",
+      "condition": "射线限制及顶点去重。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q11",
+      "submodel_id": "P1",
+      "relation": "analogy",
+      "mapping": "解出 y=1+1/(x−1) 并分析值域。",
+      "condition": "原题无待分离参数。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q15",
+      "submodel_id": "P1",
+      "relation": "analogy",
+      "mapping": "全域偶性先确定参数，再解不等式。",
+      "condition": "属于恒等约束而非水平线求交。"
+    }
+  ],
+  "related_models": [
+    "derivative-abstraction",
+    "graph-feasible-region",
+    "extremal-boundary"
+  ],
+  "lab": "critical",
+  "practice": {
+    "problem": "求 (x−2)²=a 在(1,3]内不同实根数。",
+    "hints": [
+      "a<0无根，a=0根2。",
+      "a>0候选2±√a，检查端点。"
+    ],
+    "answer": "a<0或a>1：0；a=0或1：1；0<a<1：2。",
+    "check": "a=1仅根3合法；各区间由两候选位置穷尽。"
+  },
+  "review_status": "draft"
+}

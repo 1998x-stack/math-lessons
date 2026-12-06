@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "discrete-recurrence",
+  "title": "离散差分与递推",
+  "subtitle": "相邻变化、累加累乘与初值",
+  "stage": "senior",
+  "domains": [
+    "functions",
+    "algebra"
+  ],
+  "topic_ids": [
+    "SEN-G11-S1-C07-001",
+    "SEN-G11-S1-C07-004",
+    "SUP-SEN-033",
+    "SUP-SEN-080",
+    "SUP-SEN-081"
+  ],
+  "core": "用差分描述局部变化，用累加累乘恢复整体，初值与归纳负责唯一性。",
+  "canonical": "Sₙ−Sₙ₋₁=aₙ；aₙ=a₁+ΣΔa_k（k=1,…,n−1）",
+  "recognition": [
+    "区分通项、累计与差分",
+    "寻找望远镜消去或乘法递推",
+    "检查零项、平台及初值"
+  ],
+  "submodels": [
+    {
+      "id": "R1",
+      "title": "差分符号与累计极值",
+      "formula": "Sₙ−Sₙ₋₁=aₙ",
+      "derivation": "aₙ正则累计上升，负则下降，零则相邻相等。",
+      "boundary": "n≥2；若定义 S₀=0 可用于 n=1。全局极值须完整符号分析。",
+      "counterexample": "aₙ=n(8−n) 单项最大在4，累计最大在7、8。"
+    },
+    {
+      "id": "R2",
+      "title": "累加消去",
+      "formula": "aₙ=a₁+Σ_{k=1}^{n−1}(a_{k+1}−a_k)",
+      "derivation": "相邻项望远镜消去，初值确定常数。",
+      "boundary": "下标及空和正确；n=1符合初值。",
+      "counterexample": "差分恒为2无法区分2n和2n+5。"
+    },
+    {
+      "id": "R3",
+      "title": "累乘与递推",
+      "formula": "a_{n+1}=rₙaₙ ⇒ aₙ=a₁∏_{k=1}^{n−1}r_k",
+      "derivation": "逐次代入或归纳；不变量可由初始状态确定。",
+      "boundary": "用比值推导前检查分母非零。",
+      "counterexample": "a₁=0、a_{n+1}=2aₙ，全列0，不能除以 aₙ。"
+    }
+  ],
+  "workflow": [
+    "锁定原题与定义域",
+    "识别结构并选择子模型",
+    "写出合法变换与推理",
+    "完整处理临界、退化和反例",
+    "构造或回代验证",
+    "迁移到新题"
+  ],
+  "links": [
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q15",
+      "submodel_id": "R1",
+      "relation": "direct",
+      "mapping": "S₇−S₄消去前4项，a₆=0产生平台。",
+      "condition": "n为正整数。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P06-Q15",
+      "submodel_id": "R1",
+      "relation": "direct",
+      "mapping": "按 aₙ 符号确定 Sₙ 增减。",
+      "condition": "通项顶点不等于累计顶点。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q12",
+      "submodel_id": "R2",
+      "relation": "analogy",
+      "mapping": "相邻绝对变化求和，再用时间跨度估计。",
+      "condition": "绝对差不是有符号望远镜和。"
+    }
+  ],
+  "related_models": [
+    "derivative-abstraction",
+    "quadratic-unification",
+    "symmetry-invariance"
+  ],
+  "lab": "difference",
+  "practice": {
+    "problem": "a₁=2，a_{n+1}−aₙ=2n，求通项。",
+    "hints": [
+      "累加 k=1,…,n−1 的2k。",
+      "保留初值2。"
+    ],
+    "answer": "aₙ=n(n−1)+2。",
+    "check": "a₁=2，差分=2n，递推唯一。"
+  },
+  "review_status": "draft"
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "equivalence-elimination",
+  "title": "等价转化与消元",
+  "subtitle": "保持解集，消去变量，防止增根与漏根",
+  "stage": "senior",
+  "domains": [
+    "algebra",
+    "logic",
+    "functions"
+  ],
+  "topic_ids": [
+    "SEN-G10-S2-C04-004",
+    "SEN-G10-S1-C02-004",
+    "SUP-SEN-039"
+  ],
+  "core": "每步变形记录逻辑方向及保留条件；消元后必须能恢复原变量。",
+  "canonical": "A⇔B 等于双向蕴含；A⇒B 仅提供候选。",
+  "recognition": [
+    "先写原始定义域",
+    "检查平方、约分及未知符号",
+    "回代并证明无遗漏"
+  ],
+  "submodels": [
+    {
+      "id": "E1",
+      "title": "定义域与单射",
+      "formula": "log_b u=log_b v ⇔ u=v（u,v>0，b>0，b≠1）",
+      "derivation": "在合法域上对数单射；用逆指数恢复。",
+      "boundary": "平方通常仅给必要条件；对数真数条件不可丢。",
+      "counterexample": "√(x+2)=x 平方得−1与2，−1为增根。"
+    },
+    {
+      "id": "E2",
+      "title": "绝对值分支",
+      "formula": "|u|=v ⇔ v≥0 且 u=±v；|u|=max(u,−u)",
+      "derivation": "按 u 的符号分类，两个分支覆盖原域；max形式适合求上界。",
+      "boundary": "边界去重；不能任意交换 min 与 max。",
+      "counterexample": "在[-1,1]上 min max(x,−x)=0，但 max(min x,min −x)=−1。"
+    },
+    {
+      "id": "E3",
+      "title": "结构消元",
+      "formula": "xy=x+y ⇔ (x−1)(y−1)=1",
+      "derivation": "移项配乘积，x≠1 后恢复 y=1+1/(x−1)。",
+      "boundary": "除法前证明非零，筛查原约束。",
+      "counterexample": "x=y=0 满足代数式却不在对数定义域。"
+    }
+  ],
+  "workflow": [
+    "锁定原题与定义域",
+    "识别结构并选择子模型",
+    "写出合法变换与推理",
+    "完整处理临界、退化和反例",
+    "构造或回代验证",
+    "迁移到新题"
+  ],
+  "links": [
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q11",
+      "submodel_id": "E1",
+      "relation": "direct",
+      "mapping": "对数单射化乘积，再确定真实值域。",
+      "condition": "x,y>0。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q15",
+      "submodel_id": "E2",
+      "relation": "direct",
+      "mapping": "换元 t=|x| 后解 t(1−t)>0。",
+      "condition": "t≥0，严格排除端点。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P01-Q12",
+      "submodel_id": "E2",
+      "relation": "direct",
+      "mapping": "将绝对值拆为两个线性目标的 max。",
+      "condition": "求最小值仍需同一可行点。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P01-Q11",
+      "submodel_id": "E3",
+      "relation": "direct",
+      "mapping": "三角关系转成(b−1)(c−1)=2。",
+      "condition": "角域与充分性另证。"
+    }
+  ],
+  "related_models": [
+    "symmetry-invariance",
+    "quadratic-unification",
+    "construction-contradiction"
+  ],
+  "lab": "equivalence",
+  "practice": {
+    "problem": "解 √(x+6)=x，并解释增根。",
+    "hints": [
+      "原式要求 x≥0。",
+      "平方得 x²−x−6=0。"
+    ],
+    "answer": "唯一解 x=3。",
+    "check": "√9=3；−2不满足右侧非负。"
+  },
+  "review_status": "draft"
+}

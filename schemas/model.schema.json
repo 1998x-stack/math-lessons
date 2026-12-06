@@ -176,7 +176,14 @@
         "vector",
         "quadratic",
         "derivative",
-        "none"
+        "none",
+        "symmetry",
+        "equivalence",
+        "critical",
+        "difference",
+        "construction",
+        "feasible",
+        "boundary"
       ]
     },
     "practice": {

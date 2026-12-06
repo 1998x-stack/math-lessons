@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "construction-contradiction",
+  "title": "构造法与反证法",
+  "subtitle": "必要条件、可达构造与穷尽证明",
+  "stage": "senior",
+  "domains": [
+    "logic",
+    "algebra",
+    "number_theory"
+  ],
+  "topic_ids": [
+    "SEN-G10-S2-C05-004",
+    "SUP-SEN-034",
+    "SUP-SEN-064"
+  ],
+  "core": "排除不可能与展示可能是不同任务；界、存在性和分类都须有逻辑证据。",
+  "canonical": "¬P⇒矛盾，则 P；存在性用满足全部条件的见证证明。",
+  "recognition": [
+    "区分必要和充分条件",
+    "先有限化再枚举",
+    "构造合法等号点并复核"
+  ],
+  "submodels": [
+    {
+      "id": "C1",
+      "title": "反证与矛盾",
+      "formula": "¬P ⇒ (Q∧¬Q) ⇒ P",
+      "derivation": "假设否定命题，从已知推出明确冲突。",
+      "boundary": "正确否定量词，不可循环论证。",
+      "counterexample": "否定‘所有 x 满足’是‘存在 x 不满足’。"
+    },
+    {
+      "id": "C2",
+      "title": "整数有限化",
+      "formula": "uv=N，u,v∈N* ⇒ u|N，v=N/u",
+      "derivation": "先证明候选为正因数，再穷尽因数并回代。",
+      "boundary": "N>0且整数性与正性已证。",
+      "counterexample": "试 u=1,…,100 不能证明无限域无其他解。"
+    },
+    {
+      "id": "C3",
+      "title": "可达性构造",
+      "formula": "g(x)≤M 且存在合法 x₀:g(x₀)=M ⇒ max g=M",
+      "derivation": "全局上界与等号见证缺一不可。",
+      "boundary": "多个等号条件须同时满足。",
+      "counterexample": "x<1 且 x≤1 不代表最大值1。"
+    }
+  ],
+  "workflow": [
+    "锁定原题与定义域",
+    "识别结构并选择子模型",
+    "写出合法变换与推理",
+    "完整处理临界、退化和反例",
+    "构造或回代验证",
+    "迁移到新题"
+  ],
+  "links": [
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P01-Q11",
+      "submodel_id": "C1",
+      "relation": "direct",
+      "mapping": "钝角假设导致两锐角至少45°，角和矛盾。",
+      "condition": "先排除直角。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P01-Q11",
+      "submodel_id": "C2",
+      "relation": "direct",
+      "mapping": "(b−1)(c−1)=2，穷尽正因数对。",
+      "condition": "必须验证角和充分性。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q12",
+      "submodel_id": "C3",
+      "relation": "direct",
+      "mapping": "构造同一组点实现 n 与 xₙ 下界。",
+      "condition": "两个下界须同时达到。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P01-Q12",
+      "submodel_id": "C3",
+      "relation": "direct",
+      "mapping": "柯西上界与圆盘内见证。",
+      "condition": "两项不能独立取最优。"
+    }
+  ],
+  "related_models": [
+    "equivalence-elimination",
+    "extremal-boundary"
+  ],
+  "lab": "construction",
+  "practice": {
+    "problem": "求 uv=12 且 u<v 的正整数有序对。",
+    "hints": [
+      "u整除12，且u²<12。",
+      "检查1、2、3。"
+    ],
+    "answer": "(1,12)、(2,6)、(3,4)。",
+    "check": "三组回代，u≥4违反u²<12。"
+  },
+  "review_status": "draft"
+}

@@ -28,5 +28,75 @@
     "links": 4,
     "path": "models/derivative-abstraction/index.html",
     "status": "draft"
+  },
+  {
+    "id": "symmetry-invariance",
+    "title": "对称性与不变量",
+    "subtitle": "从对称轨道、固定点到周期折叠",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 4,
+    "path": "models/symmetry-invariance/index.html",
+    "status": "draft"
+  },
+  {
+    "id": "equivalence-elimination",
+    "title": "等价转化与消元",
+    "subtitle": "保持解集，消去变量，防止增根与漏根",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 4,
+    "path": "models/equivalence-elimination/index.html",
+    "status": "draft"
+  },
+  {
+    "id": "parameter-critical",
+    "title": "参数分离与临界状态",
+    "subtitle": "水平线、交点数与参数临界值",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 3,
+    "path": "models/parameter-critical/index.html",
+    "status": "draft"
+  },
+  {
+    "id": "discrete-recurrence",
+    "title": "离散差分与递推",
+    "subtitle": "相邻变化、累加累乘与初值",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 3,
+    "path": "models/discrete-recurrence/index.html",
+    "status": "draft"
+  },
+  {
+    "id": "construction-contradiction",
+    "title": "构造法与反证法",
+    "subtitle": "必要条件、可达构造与穷尽证明",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 4,
+    "path": "models/construction-contradiction/index.html",
+    "status": "draft"
+  },
+  {
+    "id": "graph-feasible-region",
+    "title": "数形结合与可行域",
+    "subtitle": "约束交集、轨迹与支撑线",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 4,
+    "path": "models/graph-feasible-region/index.html",
+    "status": "draft"
+  },
+  {
+    "id": "extremal-boundary",
+    "title": "极端原理与边界分析",
+    "subtitle": "极端对象、全局界与可达性",
+    "stage": "senior",
+    "submodels": 3,
+    "links": 5,
+    "path": "models/extremal-boundary/index.html",
+    "status": "draft"
   }
 ]

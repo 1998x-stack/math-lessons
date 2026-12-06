@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "extremal-boundary",
+  "title": "极端原理与边界分析",
+  "subtitle": "极端对象、全局界与可达性",
+  "stage": "senior",
+  "domains": [
+    "logic",
+    "functions",
+    "vectors",
+    "calculus"
+  ],
+  "topic_ids": [
+    "SUP-SEN-034",
+    "SUP-SEN-035",
+    "SUP-SEN-064",
+    "SUP-SEN-095",
+    "SUP-SEN-050"
+  ],
+  "core": "先寻找决定全局行为的极端对象，再证明存在性、完整候选与等号可达性。",
+  "canonical": "非空有限集合有最值；连续函数在非空紧集上取最值；sup 不一定是 max。",
+  "recognition": [
+    "检查有限、闭合、有界条件",
+    "比较端点、驻点及不可导点",
+    "用取等见证或逼近序列验证"
+  ],
+  "submodels": [
+    {
+      "id": "B1",
+      "title": "有限极端对象",
+      "formula": "非空有限 X⊂R ⇒ 存在 min X、max X",
+      "derivation": "排序有限集合即可取得极端对象；无限域须先证明可有限化或整数良序性。",
+      "boundary": "有界仅保证有限上/下确界，不保证可达。",
+      "counterexample": "正整数无最大元；(0,1)无最小元。"
+    },
+    {
+      "id": "B2",
+      "title": "约束损失与等号",
+      "formula": "PQ·QR=PR²/4−QH²≤PR²/4",
+      "derivation": "平方非负给界；Q=H才达理论界，若不可行则求最近距离。",
+      "boundary": "P、R也变化时联合优化；最近点未必存在。",
+      "counterexample": "P=(-2,0),R=(2,0)，Q在y=1上，理论界4但最大3。"
+    },
+    {
+      "id": "B3",
+      "title": "闭区间与开端点",
+      "formula": "连续 f 在[l,r]取最值；内部可导极值 ⇒ f′=0",
+      "derivation": "比较闭端点、内部驻点及不可导点；开端点用极限与可达性。",
+      "boundary": "驻点不充分；非闭域不保证取到界。",
+      "counterexample": "x³在0导数为0却无极值；x在(0,1)无最大值。"
+    }
+  ],
+  "workflow": [
+    "锁定原题与定义域",
+    "识别结构并选择子模型",
+    "写出合法变换与推理",
+    "完整处理临界、退化和反例",
+    "构造或回代验证",
+    "迁移到新题"
+  ],
+  "links": [
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P01-Q11",
+      "submodel_id": "B1",
+      "relation": "direct",
+      "mapping": "最小整数正切不可能≥2，先锁定极端对象。",
+      "condition": "先证明三锐角。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q15",
+      "submodel_id": "B1",
+      "relation": "direct",
+      "mapping": "顶点5.5对应两个最近合法整数5、6。",
+      "condition": "证明其余整数更远。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q12",
+      "submodel_id": "B2",
+      "relation": "direct",
+      "mapping": "投影消去 t 后求圆上最大绝对高度。",
+      "condition": "区分两层优化。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q12",
+      "submodel_id": "B2",
+      "relation": "analogy",
+      "mapping": "双重下界同时可达才得最小值。",
+      "condition": "这里为下界构造，不是中点恒等式。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P06-Q15",
+      "submodel_id": "B3",
+      "relation": "analogy",
+      "mapping": "离散差分符号确定全局平台。",
+      "condition": "不可套连续费马定理。"
+    }
+  ],
+  "related_models": [
+    "vector-unification",
+    "derivative-abstraction",
+    "construction-contradiction"
+  ],
+  "lab": "boundary",
+  "practice": {
+    "problem": "f(x)=(x−1)² 在(1,3]上是否有最大最小值？求上下确界。",
+    "hints": [
+      "x−1∈(0,2]。",
+      "左端不在域内。"
+    ],
+    "answer": "最大值及上确界4；下确界0，无最小值。",
+    "check": "x=1+1/n 时 f=1/n²→0，合法点 f>0。"
+  },
+  "review_status": "draft"
+}

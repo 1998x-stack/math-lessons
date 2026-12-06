@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "graph-feasible-region",
+  "title": "数形结合与可行域",
+  "subtitle": "约束交集、轨迹与支撑线",
+  "stage": "senior",
+  "domains": [
+    "functions",
+    "analytic_geometry",
+    "vectors"
+  ],
+  "topic_ids": [
+    "SEN-G11-S2-C12-002",
+    "SEN-G11-S2-C12-005",
+    "SUP-SEN-047",
+    "SEN-G10-S1-C02-004"
+  ],
+  "core": "把条件变成点集，目标变成等值线或交点；图形辅助猜想，解析证明负责结论。",
+  "canonical": "D=∩Dᵢ；求 max_{x∈D}F(x)；合法交点与方程组解对应。",
+  "recognition": [
+    "先画约束而非答案",
+    "区分直线与射线、圆周与圆盘",
+    "求交点或等值线后核验合法性"
+  ],
+  "submodels": [
+    {
+      "id": "G1",
+      "title": "约束交集",
+      "formula": "D=D₁∩…∩Dₖ",
+      "derivation": "每条条件定义一个点集，合法点须同时属于各集合。",
+      "boundary": "严格不等式边界不取；空集无最值。",
+      "counterexample": "|y|=x+2要求x≥−2，不能画成两条完整直线。"
+    },
+    {
+      "id": "G2",
+      "title": "交点与相切",
+      "formula": "x²+y²=r²，y=k ⇒ x²=r²−k²",
+      "derivation": "|k|<r两点，等于r一点，大于r无点。",
+      "boundary": "r>0；额外线段、射线限制须再筛。",
+      "counterexample": "圆与直线两交点不保证圆与线段也两交点。"
+    },
+    {
+      "id": "G3",
+      "title": "等值线与支撑值",
+      "formula": "max_{|x|≤r} a·x=r|a|",
+      "derivation": "柯西给界，a≠0时 x=ra/|a| 达界；a=0为常值。",
+      "boundary": "额外约束可能排除切点。",
+      "counterexample": "单位圆盘加 x≤0 后，横坐标最大0而非1。"
+    }
+  ],
+  "workflow": [
+    "锁定原题与定义域",
+    "识别结构并选择子模型",
+    "写出合法变换与推理",
+    "完整处理临界、退化和反例",
+    "构造或回代验证",
+    "迁移到新题"
+  ],
+  "links": [
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q11",
+      "submodel_id": "G1",
+      "relation": "direct",
+      "mapping": "V形两射线构成可行轨迹。",
+      "condition": "顶点只计一次。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q11",
+      "submodel_id": "G2",
+      "relation": "direct",
+      "mapping": "动圆相切时交点数改变。",
+      "condition": "垂足必须在射线上。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P01-Q12",
+      "submodel_id": "G3",
+      "relation": "direct",
+      "mapping": "线性目标在圆盘上由支撑值计算。",
+      "condition": "等号点在原圆盘。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q12",
+      "submodel_id": "G3",
+      "relation": "analogy",
+      "mapping": "投影后在圆周上最大化纵坐标绝对值。",
+      "condition": "圆周与圆盘不同，线性目标在此极值相同。"
+    }
+  ],
+  "related_models": [
+    "vector-unification",
+    "parameter-critical",
+    "extremal-boundary"
+  ],
+  "lab": "feasible",
+  "practice": {
+    "problem": "单位圆与 y=3/5 的交点？加 x≥0 后剩几个？",
+    "hints": [
+      "x²=16/25。",
+      "附加条件筛去负根。"
+    ],
+    "answer": "(±4/5,3/5)；附加条件后仅(4/5,3/5)。",
+    "check": "平方和为1，正根满足额外约束。"
+  },
+  "review_status": "draft"
+}

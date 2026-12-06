@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "symmetry-invariance",
+  "title": "对称性与不变量",
+  "subtitle": "从对称轨道、固定点到周期折叠",
+  "stage": "senior",
+  "domains": [
+    "functions",
+    "trigonometry",
+    "combinatorics"
+  ],
+  "topic_ids": [
+    "SEN-G10-S1-C03-005",
+    "SEN-G10-S2-C05-003",
+    "SUP-SEN-051"
+  ],
+  "core": "对称是变换后关系保持，而不是图形看起来相似。",
+  "canonical": "T²=id；有限集合轨道数=(|X|+|Fix(T)|)/2",
+  "recognition": [
+    "寻找 x→−x、k→n−k、周期平移",
+    "证明定义域封闭及关系保持",
+    "检查固定点、去重和是否还有其他重复"
+  ],
+  "submodels": [
+    {
+      "id": "S1",
+      "title": "对称配对与固定点",
+      "formula": "N=(|X|+|Fix(T)|)/2",
+      "derivation": "非固定点两两配对，固定点各自一个轨道。",
+      "boundary": "T 必须是集合上的对合；不同轨道取值互异时才等于不同值数。",
+      "counterexample": "常函数在所有轨道上取值相同，轨道数不等于不同值数。"
+    },
+    {
+      "id": "S2",
+      "title": "偶性与折点",
+      "formula": "|x+c|=|−x+c| 对所有 x ⇔ c=0",
+      "derivation": "取 x=1，两侧平方得4c=0；反向代入即成立。",
+      "boundary": "原定义域须关于原点对称，有限点通常不能证明偶性。",
+      "counterexample": "x² 在[0,1]上不是偶函数。"
+    },
+    {
+      "id": "S3",
+      "title": "周期折叠",
+      "formula": "f(x+T)=f(x)；偶性 f(−x)=f(x)",
+      "derivation": "先周期平移到基本区间，再利用偶性折回半区间。",
+      "boundary": "最小正周期另证；累计变化不能忽略实际走过的周期。",
+      "counterexample": "周期函数一个周期的总变差不等于任意长区间的总变差。"
+    }
+  ],
+  "workflow": [
+    "锁定原题与定义域",
+    "识别结构并选择子模型",
+    "写出合法变换与推理",
+    "完整处理临界、退化和反例",
+    "构造或回代验证",
+    "迁移到新题"
+  ],
+  "links": [
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q16",
+      "submodel_id": "S1",
+      "relation": "direct",
+      "mapping": "k 与 n−k 成对；半区间严格递增保证没有额外重复。",
+      "condition": "n 偶数时才有中点固定元。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q15",
+      "submodel_id": "S2",
+      "relation": "direct",
+      "mapping": "消去 ax² 后用绝对值折点确定参数。",
+      "condition": "必须验证所有 x。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P02-Q12",
+      "submodel_id": "S3",
+      "relation": "direct",
+      "mapping": "偶性与周期4恢复完整折线。",
+      "condition": "累计时保留时间次序。"
+    },
+    {
+      "target_type": "exercise",
+      "target_id": "SH-SPRINT-P04-Q11",
+      "submodel_id": "S1",
+      "relation": "analogy",
+      "mapping": "交换 x、y 保持方程与正值条件。",
+      "condition": "解集对称不是有限轨道计数。"
+    }
+  ],
+  "related_models": [
+    "quadratic-unification",
+    "equivalence-elimination"
+  ],
+  "lab": "symmetry",
+  "practice": {
+    "problem": "A={sin(kπ/8):k=0,…,8}，求互异元素和子集数。",
+    "hints": [
+      "k 与8−k配对，k=4固定。",
+      "前半区间正弦严格递增。"
+    ],
+    "answer": "5个元素，32个子集。",
+    "check": "4对加1固定点；2⁵=32。"
+  },
+  "review_status": "draft"
+}
