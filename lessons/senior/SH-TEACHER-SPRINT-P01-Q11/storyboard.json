@@ -1,0 +1,199 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P01-Q11",
+  "title": "双曲线的中点与对称轴",
+  "version": "2.9",
+  "renderer": "math-sprint-v29",
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "双曲线左右两支",
+      "坐标轴及 O",
+      "A/B/M/N",
+      "弦 AB",
+      "对称轴 l"
+    ],
+    "relations": [
+      "A、B在曲线上",
+      "AB与l垂直",
+      "M为AB中点",
+      "xₙ=4xₘ"
+    ],
+    "target": "b",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "title": "从对称图形出发",
+      "goal": "题目给了哪些点和哪些关系？",
+      "entry": "原题条件",
+      "question": "题目给了哪些点和哪些关系？",
+      "visual": "双曲线左右两支；坐标轴及 O；A/B/M/N；弦 AB；对称轴 l",
+      "visualMode": "exact",
+      "reveal": [
+        "M 是 AB 的中点，也在对称轴 l 上。",
+        "l 垂直 AB；N、M 在 l 上。"
+      ],
+      "exit": "l 垂直 AB；N、M 在 l 上。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "s2",
+      "title": "先处理特殊方向",
+      "goal": "能否直接使用所有直线的斜率？",
+      "entry": "l 垂直 AB；N、M 在 l 上。",
+      "question": "能否直接使用所有直线的斜率？",
+      "visual": "hyper0",
+      "visualMode": "schematic",
+      "reveal": [
+        "xₘ=xₙ/4≠0，且 xₙ≠xₘ，所以 l 不竖直。",
+        "若 yₘ=0，l 就是 x 轴，与题意矛盾。因此 yₘ≠0，l 斜率存在且非零。"
+      ],
+      "exit": "若 yₘ=0，l 就是 x 轴，与题意矛盾。因此 yₘ≠0，l 斜率存在且非零。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s3",
+      "title": "点差法：不求交点",
+      "goal": "把两点的双曲线方程相减，会出现什么？",
+      "entry": "若 yₘ=0，l 就是 x 轴，与题意矛盾。因此 yₘ≠0，l 斜率存在且非零。",
+      "question": "把两点的双曲线方程相减，会出现什么？",
+      "visual": "hyper1",
+      "visualMode": "schematic",
+      "reveal": [
+        "x₁²−x₂²=(y₁²−y₂²)/b²。",
+        "(x₁−x₂)·2xₘ=(y₁−y₂)·2yₘ/b²。"
+      ],
+      "exit": "(x₁−x₂)·2xₘ=(y₁−y₂)·2yₘ/b²。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s4",
+      "title": "把差与和变成斜率",
+      "goal": "点差公式为什么能连接中点与弦？",
+      "entry": "(x₁−x₂)·2xₘ=(y₁−y₂)·2yₘ/b²。",
+      "question": "点差公式为什么能连接中点与弦？",
+      "visual": "hyper1",
+      "visualMode": "schematic",
+      "reveal": [
+        "AB 垂直于非水平、非竖直的 l，故 AB 斜率也存在且非零。",
+        "k_AB·k_OM=b²。"
+      ],
+      "exit": "k_AB·k_OM=b²。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s5",
+      "title": "利用垂直关系",
+      "goal": "如何把两个斜率合成一个关于 b 的关系？",
+      "entry": "k_AB·k_OM=b²。",
+      "question": "如何把两个斜率合成一个关于 b 的关系？",
+      "visual": "hyper2",
+      "visualMode": "schematic",
+      "reveal": [
+        "k_AB·k_l=−1，因此 k_OM=−b²k_l。",
+        "yₘ/xₘ=−b²·yₘ/(xₘ−xₙ)。"
+      ],
+      "exit": "yₘ/xₘ=−b²·yₘ/(xₘ−xₙ)。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s6",
+      "title": "消去无关坐标",
+      "goal": "为什么能约去 yₘ？",
+      "entry": "yₘ/xₘ=−b²·yₘ/(xₘ−xₙ)。",
+      "question": "为什么能约去 yₘ？",
+      "visual": "ratio",
+      "visualMode": "schematic",
+      "reveal": [
+        "yₘ≠0，xₘ≠0。",
+        "b²=(xₙ−xₘ)/xₘ=4−1=3。"
+      ],
+      "exit": "b²=(xₙ−xₘ)/xₘ=4−1=3。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s7",
+      "title": "答案与存在性",
+      "goal": "推出来的 b 真能构造出符合题意的弦吗？",
+      "entry": "b²=(xₙ−xₘ)/xₘ=4−1=3。",
+      "question": "推出来的 b 真能构造出符合题意的弦吗？",
+      "visual": "hyper3",
+      "visualMode": "schematic",
+      "reveal": [
+        "b=√3（取正根）。",
+        "例 M=(2,1)、N=(8,0)，AB 方向(1,6)。令 A、B=M±t(1,6)，代入得 t²=8/33>0。",
+        "所以确有两个不同点，且关于 MN 对称。"
+      ],
+      "exit": "所以确有两个不同点，且关于 MN 对称。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s8",
+      "title": "把点差法变成通用工具",
+      "goal": "本题为什么不用联立求 A、B？",
+      "entry": "所以确有两个不同点，且关于 MN 对称。",
+      "question": "本题为什么不用联立求 A、B？",
+      "visual": "flow",
+      "visualMode": "schematic",
+      "reveal": [
+        "两点同曲线 → 相减 → 中点与方向 → 垂直 → 消参。",
+        "若 xₙ=kxₘ，则同样推出 b²=k−1，须 k>1。"
+      ],
+      "exit": "若 xₙ=kxₘ，则同样推出 b²=k−1，须 k>1。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s7"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s9",
+      "title": "迁移练习",
+      "goal": "同样条件下，将 xₙ=4xₘ 改为 xₙ=5xₘ，求 b。",
+      "entry": "若 xₙ=kxₘ，则同样推出 b²=k−1，须 k>1。",
+      "question": "同样条件下，将 xₙ=4xₘ 改为 xₙ=5xₘ，求 b。",
+      "visual": "practice",
+      "visualMode": "schematic",
+      "reveal": [
+        "提示：保持点差与垂直关系。",
+        "b²=5−1=4。",
+        "答案：2。可取 M=(2,1)、N=(10,0)，方向(1,8)，代入有 t²=11/60>0。"
+      ],
+      "exit": "答案：2。可取 M=(2,1)、N=(10,0)，方向(1,8)，代入有 t²=11/60>0。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s8"
+      ],
+      "role": "practice"
+    }
+  ]
+}

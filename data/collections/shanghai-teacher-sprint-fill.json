@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "shanghai-teacher-sprint-fill",
+  "title": "上海高三数学冲刺 · 教师版填空题",
+  "stage": "senior",
+  "exercise_ids": [
+    "SH-TEACHER-SPRINT-P01-Q11"
+  ],
+  "sections": [
+    {
+      "domain": "analytic_geometry",
+      "title": "解析几何",
+      "exercise_ids": [
+        "SH-TEACHER-SPRINT-P01-Q11"
+      ]
+    }
+  ]
+}

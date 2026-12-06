@@ -159,5 +159,29 @@
     "source_page": 6,
     "question_number": 15,
     "slides": 6
+  },
+  {
+    "id": "SH-TEACHER-SPRINT-P01-Q11",
+    "title": "双曲线的中点与对称轴",
+    "domain": "analytic_geometry",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G11-S2-C12-005",
+      "SEN-G11-S2-C12-006",
+      "SEN-G11-S1-C08-003"
+    ],
+    "lesson": "lessons/senior/SH-TEACHER-SPRINT-P01-Q11/lesson.html",
+    "exercise": "data/exercises/senior/SH-TEACHER-SPRINT-P01-Q11.json",
+    "status": "draft",
+    "source_page": 1,
+    "question_number": 11,
+    "slides": 9,
+    "collection_id": "shanghai-teacher-sprint-fill",
+    "source_document": "003_数学冲刺_教师版.pdf",
+    "exam": "七宝中学 · 第11题",
+    "method_ids": [
+      "equivalence-elimination",
+      "symmetry-invariance"
+    ]
   }
 ]

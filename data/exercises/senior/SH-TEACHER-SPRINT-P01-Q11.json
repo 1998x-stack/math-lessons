@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "id": "SH-TEACHER-SPRINT-P01-Q11",
+  "title": "双曲线的中点与对称轴",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "analytic_geometry",
+  "topic_ids": [
+    "SEN-G11-S2-C12-005",
+    "SEN-G11-S2-C12-006",
+    "SEN-G11-S1-C08-003"
+  ],
+  "topic_link_status": "proposed",
+  "method_ids": [
+    "equivalence-elimination",
+    "symmetry-invariance"
+  ],
+  "method_link_status": "proposed",
+  "collection_id": "shanghai-teacher-sprint-fill",
+  "source": {
+    "document": "003_数学冲刺_教师版.pdf",
+    "page": 1,
+    "question_number": 11,
+    "exam": "七宝中学 · 第11题",
+    "page_span": "1",
+    "transcription": "保留V2.8题面；本轮没有重新逐字校勘PDF。"
+  },
+  "problem": "不与 x 轴重合的直线 l 经过 N(xₙ,0)，xₙ≠0。双曲线 C：x²−y²/b²=1（b>0）上存在两点 A、B 关于 l 对称，AB 中点 M 的横坐标为 xₘ。若 xₙ=4xₘ，求 b。",
+  "answer": "√3",
+  "insight": "两点同曲线 → 相减 → 中点与方向 → 垂直 → 消参。 若 xₙ=kxₘ，则同样推出 b²=k−1，须 k>1。",
+  "misconception": "漏掉曲线约束、斜率存在性。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "从对称图形出发",
+      "result": "M 是 AB 的中点，也在对称轴 l 上。",
+      "reason": "题目给了哪些点和哪些关系？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "从对称图形出发",
+      "result": "l 垂直 AB；N、M 在 l 上。",
+      "reason": "题目给了哪些点和哪些关系？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "先处理特殊方向",
+      "result": "xₘ=xₙ/4≠0，且 xₙ≠xₘ，所以 l 不竖直。",
+      "reason": "能否直接使用所有直线的斜率？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "先处理特殊方向",
+      "result": "若 yₘ=0，l 就是 x 轴，与题意矛盾。因此 yₘ≠0，l 斜率存在且非零。",
+      "reason": "能否直接使用所有直线的斜率？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "点差法：不求交点",
+      "result": "x₁²−x₂²=(y₁²−y₂²)/b²。",
+      "reason": "把两点的双曲线方程相减，会出现什么？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "点差法：不求交点",
+      "result": "(x₁−x₂)·2xₘ=(y₁−y₂)·2yₘ/b²。",
+      "reason": "把两点的双曲线方程相减，会出现什么？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "把差与和变成斜率",
+      "result": "AB 垂直于非水平、非竖直的 l，故 AB 斜率也存在且非零。",
+      "reason": "点差公式为什么能连接中点与弦？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "把差与和变成斜率",
+      "result": "k_AB·k_OM=b²。",
+      "reason": "点差公式为什么能连接中点与弦？"
+    },
+    {
+      "id": "S5.1",
+      "operation": "利用垂直关系",
+      "result": "k_AB·k_l=−1，因此 k_OM=−b²k_l。",
+      "reason": "如何把两个斜率合成一个关于 b 的关系？"
+    },
+    {
+      "id": "S5.2",
+      "operation": "利用垂直关系",
+      "result": "yₘ/xₘ=−b²·yₘ/(xₘ−xₙ)。",
+      "reason": "如何把两个斜率合成一个关于 b 的关系？"
+    },
+    {
+      "id": "S6.1",
+      "operation": "消去无关坐标",
+      "result": "yₘ≠0，xₘ≠0。",
+      "reason": "为什么能约去 yₘ？"
+    },
+    {
+      "id": "S6.2",
+      "operation": "消去无关坐标",
+      "result": "b²=(xₙ−xₘ)/xₘ=4−1=3。",
+      "reason": "为什么能约去 yₘ？"
+    },
+    {
+      "id": "S7.1",
+      "operation": "答案与存在性",
+      "result": "b=√3（取正根）。",
+      "reason": "推出来的 b 真能构造出符合题意的弦吗？"
+    },
+    {
+      "id": "S7.2",
+      "operation": "答案与存在性",
+      "result": "例 M=(2,1)、N=(8,0)，AB 方向(1,6)。令 A、B=M±t(1,6)，代入得 t²=8/33>0。",
+      "reason": "推出来的 b 真能构造出符合题意的弦吗？"
+    },
+    {
+      "id": "S7.3",
+      "operation": "答案与存在性",
+      "result": "所以确有两个不同点，且关于 MN 对称。",
+      "reason": "推出来的 b 真能构造出符合题意的弦吗？"
+    },
+    {
+      "id": "S8.1",
+      "operation": "把点差法变成通用工具",
+      "result": "两点同曲线 → 相减 → 中点与方向 → 垂直 → 消参。",
+      "reason": "本题为什么不用联立求 A、B？"
+    },
+    {
+      "id": "S8.2",
+      "operation": "把点差法变成通用工具",
+      "result": "若 xₙ=kxₘ，则同样推出 b²=k−1，须 k>1。",
+      "reason": "本题为什么不用联立求 A、B？"
+    }
+  ],
+  "verification": "教师版 √3；沿用原课件独立验算与存在性记录，本轮首页图示修改未改变数学数据。",
+  "practice": {
+    "problem": "同样条件下，将 xₙ=4xₘ 改为 xₙ=5xₘ，求 b。",
+    "solution": [
+      "提示：保持点差与垂直关系。",
+      "b²=5−1=4。",
+      "答案：2。可取 M=(2,1)、N=(10,0)，方向(1,8)，代入有 t²=11/60>0。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}
