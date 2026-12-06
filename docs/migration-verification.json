@@ -1,0 +1,99 @@
+{
+  "source": "1998x-stack/math-notes",
+  "source_commit": "69c60d2ce406d56aac4946983912cec02ac977e2",
+  "target_commit": "73ad89767a8aabc3d57804e6144d6ddea0ee571e",
+  "method": "compared upstream and downstream recursive Git tree blob IDs",
+  "verified_identical_files": 25,
+  "topic_shards": [
+    {
+      "path": "data/topics/cross-level/exploration.jsonl",
+      "sha": "7146c6821189a5d1ac6333b0e340a23aacadf35f"
+    },
+    {
+      "path": "data/topics/cross-level/supplement.jsonl",
+      "sha": "763107a6513ab083943d50f28aca63ac72f142da"
+    },
+    {
+      "path": "data/topics/junior/exploration.jsonl",
+      "sha": "3f5a6bd6a8622dc06ee286c0cecfebf96846e6a1"
+    },
+    {
+      "path": "data/topics/junior/g06.jsonl",
+      "sha": "a2f7ece603d936ac3b615825adf63e253cafb904"
+    },
+    {
+      "path": "data/topics/junior/g07.jsonl",
+      "sha": "509b46ec15544d300bd4910fa5c0512a5da750fa"
+    },
+    {
+      "path": "data/topics/junior/g08.jsonl",
+      "sha": "64a8d7a339a03e5c72b4917441dadb19bf12be40"
+    },
+    {
+      "path": "data/topics/junior/g09.jsonl",
+      "sha": "51087256109fef5155588cc0e926d0f7a7cd33f3"
+    },
+    {
+      "path": "data/topics/junior/supplement.jsonl",
+      "sha": "0d9c66dda69040782c265f14f225241b5db0c148"
+    },
+    {
+      "path": "data/topics/primary/g01.jsonl",
+      "sha": "e3512fd39ef896ceb02dd7e6fe6f6ed1c7c730ad"
+    },
+    {
+      "path": "data/topics/primary/g02.jsonl",
+      "sha": "0fada0fbd8100e2ce91159b24084cf90816701f8"
+    },
+    {
+      "path": "data/topics/primary/g03.jsonl",
+      "sha": "b52bf32b67537ce7c5e689b974e595e9be4dcc12"
+    },
+    {
+      "path": "data/topics/primary/g04.jsonl",
+      "sha": "86ca2317337d8ebad71561de67e6937add033143"
+    },
+    {
+      "path": "data/topics/primary/g05.jsonl",
+      "sha": "82934ce8752f5636501beee998ee63d8e853869e"
+    },
+    {
+      "path": "data/topics/primary/g06.jsonl",
+      "sha": "23708b154bed11681bc407fdd576ed594c923c82"
+    },
+    {
+      "path": "data/topics/primary/olympiad.jsonl",
+      "sha": "4dec1f8f58482508bba581f8c637ae7980fea9bb"
+    },
+    {
+      "path": "data/topics/primary/supplement.jsonl",
+      "sha": "35d2aff529ba7f2c4bf92804dcce0ef40b2ae94f"
+    },
+    {
+      "path": "data/topics/senior/a-level.jsonl",
+      "sha": "d2b2c857f36e6eafac10a814611aeec01ea97b08"
+    },
+    {
+      "path": "data/topics/senior/exploration.jsonl",
+      "sha": "85d5a233e7b79f10224bfa891238c57e81d8576c"
+    },
+    {
+      "path": "data/topics/senior/g10.jsonl",
+      "sha": "651c6f267dd3bf5388c5a6f16cdb2c41d7b4ab27"
+    },
+    {
+      "path": "data/topics/senior/g11.jsonl",
+      "sha": "22aaff3ccb7d045990b126059f4f15b4cfcabc55"
+    },
+    {
+      "path": "data/topics/senior/g12.jsonl",
+      "sha": "dfe8f929d01cdfb0400c14442fcc5848789a8925"
+    },
+    {
+      "path": "data/topics/senior/supplement.jsonl",
+      "sha": "0e61ef9f20ad845e395b3edf7efb1aac5a44ad26"
+    }
+  ],
+  "record_count": 1138,
+  "scope": "canonical topics, taxonomy, topic schema and Shanghai curriculum"
+}

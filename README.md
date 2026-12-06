@@ -2,7 +2,7 @@
 
 > 先证明，再可视化；先理解，再迁移。面向小学、初中、高中、奥数、A-Level 与跨学段探索的离线交互课件库。
 
-[课件入口](index.html) · [题库](data/exercises/) · [知识目录](data/topics/) · [专项](data/collections/) · [开发规范](AGENTS.md)
+[课件入口](index.html) · [知识点浏览](topics.html) · [题库](data/exercises/) · [知识目录](data/topics/) · [专项](data/collections/) · [开发规范](AGENTS.md)
 
 ## 首批交付
 
@@ -54,9 +54,12 @@ math-lessons/
 ## 本地开发
 
 ```bash
+python tools/build_catalog.py --check
 python tools/validate.py
 node tools/check_storyboard.cjs lessons/senior/SH-SPRINT-P01-Q11/storyboard.json lessons/senior/SH-SPRINT-P01-Q11/lesson.html --new-deck
 python -m http.server 8000
 ```
+
+新增课件后执行 `python tools/build_catalog.py` 重建索引。知识点浏览需要 HTTP 服务，单题 HTML 可离线打开。
 
 新增课件：原题锁定 → 数学账本 → topic IDs → 分镜 → HTML → 四层 QA → 重建目录；不为缺少作品的知识点批量生成空课件。详情见 AGENTS.md。
