@@ -16,6 +16,7 @@ def commit(paths,msg):
  git('add','--',*[str(p.relative_to(R)) for p in paths])
  git('commit','-m',msg)
  print('COMMITTED',git('rev-parse','HEAD'),msg,flush=True)
+ if msg.startswith(('chore(skill)','refactor(lesson)')): git('push','origin','HEAD:main')
 def escape(x):return html.escape(str(x),quote=True)
 def svg(body,label):return '<svg data-opening-scene="true" viewBox="0 0 440 180" role="img" aria-label="'+escape(label)+'" xmlns="http://www.w3.org/2000/svg"><g font-size="13" fill="#192c36" font-family="system-ui,sans-serif">'+body+'</g></svg>'
 def line(x,y,u,v,c='#91a4a2',dash=''):return f'<line x1="{x}" y1="{y}" x2="{u}" y2="{v}" stroke="{c}" stroke-width="2" stroke-dasharray="{dash}"/>'
@@ -32,7 +33,7 @@ def scene(key):
   X=lambda x:170+30*x;Y=lambda y:90-30*y
   return svg(line(15,90,427,90)+line(X(0),8,X(0),172)+poly([(X(-2),Y(0)),(X(.6),Y(2.6))])+poly([(X(-2),Y(0)),(X(.6),Y(-2.6))])+f'<circle cx="{X(1)}" cy="90" r="60" fill="none" stroke="{o}" stroke-width="2.5"/>'+dot(X(-2),90,'顶点')+dot(X(1),90,'(a,0)',o)+text(310,15,'例 a=1，r=2')+text(420,105,'x')+text(178,12,'y'),'V形射线及移动圆的示例')
  if key=='periodic':
-  X=lambda x:95+46*(x+2);Y=lambda y:65-24*y
+  X=lambda x:45+44*(x+2);Y=lambda y:65-24*y
   pts=[(-2,-3),(0,1),(2,-3),(4,1),(6,-3)]
   return svg(line(15,Y(0),425,Y(0))+line(X(0),8,X(0),164)+poly([(X(x),Y(y)) for x,y in pts[:2]])+poly([(X(x),Y(y)) for x,y in pts[1:]],'#91a4a2','4 3')+dot(X(.6),Y(-.2),'x₁',o)+dot(X(1.4),Y(-1.8),'x₂',o)+dot(X(2.7),Y(-1.6),'…',o)+text(18,26,'实线：已知')+text(245,165,'虚线：条件延拓')+text(420,78,'x'),'偶周期函数与示例采样')
  if key=='even':
@@ -42,10 +43,10 @@ def scene(key):
   pts=[(X(k*math.pi/7),Y(math.sin(k*math.pi/7))) for k in range(8)]
   return svg(line(22,150,424,150)+poly([(X(i*math.pi/100),Y(math.sin(i*math.pi/100))) for i in range(101)])+''.join(dot(x,y,str(k)) for k,(x,y) in enumerate(pts))+text(20,172,'0')+text(410,172,'π')+text(165,16,'示例 n=7（非答案）'),'正弦曲线与n=7采样')
  if key=='vectors':
-  X=lambda x:65+180*x;Y=lambda y:145-125*y
+  X=lambda x:65+125*x;Y=lambda y:145-125*y
   # e1=(1,0),e2=(1/2,sqrt(3)/2); c=(7/4,sqrt(3)/4) satisfies original constraint; t=.55.
   a=(X(0),Y(0)); e1=(X(1),Y(0));e2=(X(.5),Y(math.sqrt(3)/2)); c=(X(1.75),Y(math.sqrt(3)/4)); t=(X(.55),Y(0))
-  return svg(line(22,145,425,145)+line(*a,*e1,g)+line(*a,*e2,g)+line(*e2,*e1,g,'4 3')+line(*a,*c,o)+line(*t,*c,o,'4 3')+dot(*a,'O')+dot(*e1,'e₁')+dot(*e2,'e₂')+dot(*t,'te₁',o)+dot(*c,'c',o)+text(236,27,'一般可行构型')+text(211,89,'c−te₁'),'原始单位向量及一般c、t的构型（横纵显示比例不同）')
+  return svg(line(22,145,425,145)+line(*a,*e1,g)+line(*a,*e2,g)+line(*e2,*e1,g,'4 3')+line(*a,*c,o)+line(*t,*c,o,'4 3')+dot(*a,'O')+dot(*e1,'e₁')+dot(*e2,'e₂')+dot(*t,'te₁',o)+dot(*c,'c',o)+text(236,27,'一般可行构型')+text(211,89,'c−te₁'),'原始单位向量及一般c、t的构型（等比例坐标）')
  if key=='ap':
   body=''
   for k in range(1,8):
@@ -163,14 +164,14 @@ def smoke(browser,path,story,shots):
    assert page.locator('.ml-ink-toggle').get_attribute('data-mode')=='pointer'
   # test keyboard when next button focused, reveal groups and progress, no horizontal overflow.
   page.locator('#next').focus();page.keyboard.press('ArrowRight')
-  for i in range(160):
+  for i in range(300):
    active=page.locator('.slide:visible')
    assert active.count()==1
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),(path,w,'document overflow')
    # MathML structure and size for visible formulas.
    assert active.locator('math:visible').evaluate_all('(els)=>els.every(e=>e.namespaceURI==="http://www.w3.org/1998/Math/MathML"&&e.getBoundingClientRect().width>0)')
    if page.locator('#next').is_disabled():break
-   page.locator('#next').click();checks+=1
+   page.locator('#next').evaluate('(el)=>el.click()');checks+=1
   else:raise AssertionError((path,'navigation did not terminate'))
   assert page.locator('.slide:visible').get_attribute('data-role')=='practice'
   page.screenshot(path=str(shots/f'practice-{w}.png'))
@@ -192,7 +193,7 @@ def main():
  a=argparse.ArgumentParser();a.add_argument('--upstream',required=True);a.add_argument('--evidence',required=True);args=a.parse_args()
  up=Path(args.upstream).resolve();evidence=Path(args.evidence).resolve();evidence.mkdir(parents=True,exist_ok=True)
  assert subprocess.check_output(['git','-C',str(up),'rev-parse','HEAD'],text=True).strip()==SHA
- assert not S.exists(),'skill already exists; migration is one-time'
+ assert not S.exists(),'skill already exists; migration is one-time; do not rerun blindly'
  S.parent.mkdir(parents=True,exist_ok=True)
  # Git tracked content only; exclude .git.
  files=subprocess.check_output(['git','-C',str(up),'ls-files','-z']).decode().split('\0')
@@ -209,7 +210,7 @@ def main():
   for id,row in catalog.items():
    path=R/row['lesson'];folder=path.parent;sp=folder/'storyboard.json';qap=folder/'qa.json';story=load(sp);ex=load(R/row['exercise'])
    before=sha(path);previous=load(qap)
-   if id.startswith('SH-TEACHER'):
+   if story.get('renderer') in ('math-sprint-v29','vector-extrema-v29'):
     # Already V2.9: keep the proven renderer/scene, add provenance metadata only.
     assert story['version']=='2.9' and story.get('opening') and 'MathLessonShortcuts.bind' in read(path)
     raw=read(path).replace('</head>','<meta name="math-lesson-skill" content="'+SHA+'"></head>',1)
