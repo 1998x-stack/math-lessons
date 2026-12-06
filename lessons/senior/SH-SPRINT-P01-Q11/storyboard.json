@@ -1,0 +1,151 @@
+{
+  "version": "2.5",
+  "title": "三角形整数正切",
+  "exercise_id": "SH-SPRINT-P01-Q11",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "把三个正切直接当正整数；只枚举不证明穷尽。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "角域先行",
+      "goal": "三个角一定都是锐角吗？",
+      "entry": "题目",
+      "question": "三个角一定都是锐角吗？",
+      "visual": "锐角：tan>0 / 直角：无定义 / 钝角：tan<0",
+      "reveal": [
+        "直角的正切不存在，排除。",
+        "若一个角为钝角，另两锐角正切为正整数，均≥1，因而均≥45°；角和超过180°。矛盾。"
+      ],
+      "exit": "若一个角为钝角，另两锐角正切为正整数，均≥1，因而均≥45°；角和超过180°。矛盾。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "把三个正切直接当正整数；只枚举不证明穷尽。",
+      "successCriterion": "若一个角为钝角，另两锐角正切为正整数，均≥1，因而均≥45°；角和超过180°。矛盾。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "锁定最小值",
+      "goal": "三个正切能否都≥2？",
+      "entry": "角域先行",
+      "question": "三个正切能否都≥2？",
+      "visual": "45° / 60° / 90°",
+      "reveal": [
+        "tan60°=√3<2；若三者均≥2，每个角>60°，矛盾。",
+        "故可不妨设 tan A=1，即 A=45°。"
+      ],
+      "exit": "故可不妨设 tan A=1，即 A=45°。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "把三个正切直接当正整数；只枚举不证明穷尽。",
+      "successCriterion": "故可不妨设 tan A=1，即 A=45°。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "变成整数因子",
+      "goal": "设 b=tan B、c=tan C，怎样只剩有限候选？",
+      "entry": "锁定最小值",
+      "question": "设 b=tan B、c=tan C，怎样只剩有限候选？",
+      "visual": "1+b+c=bc / (b−1)(c−1)=2",
+      "reveal": [
+        "由 sin(A+B+C)=0 且三个 cos 均非零，得到 1+b+c=bc。",
+        "整理：(b−1)(c−1)=2；b,c≥1，乘积正，故二者≥2。",
+        "正因数对只有(1,2)、(2,1)，所以 {b,c}={2,3}。"
+      ],
+      "exit": "正因数对只有(1,2)、(2,1)，所以 {b,c}={2,3}。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "把三个正切直接当正整数；只枚举不证明穷尽。",
+      "successCriterion": "正因数对只有(1,2)、(2,1)，所以 {b,c}={2,3}。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2",
+        "S3.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "回到三角形",
+      "goal": "这些整数真的对应三角形吗？",
+      "entry": "变成整数因子",
+      "question": "这些整数真的对应三角形吗？",
+      "visual": "45° + B + C / 180°",
+      "reveal": [
+        "arctan2+arctan3 在(0°,180°)，其正切为(2+3)/(1−6)=−1，因此角和135°。",
+        "加45°正好180°，原条件成立；所求 1+2+3=6。"
+      ],
+      "exit": "加45°正好180°，原条件成立；所求 1+2+3=6。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "把三个正切直接当正整数；只枚举不证明穷尽。",
+      "successCriterion": "加45°正好180°，原条件成立；所求 1+2+3=6。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "回到三角形",
+      "question": "锐角三角形中 tan A=1/2，tan B、tan C 为正整数，求三个正切之和。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "用角和公式：1/2+b+c=bc/2。",
+        "(b−2)(c−2)=5，正因数对给 b,c=3,7（次序可交换）；负因数对至少一项为负，不合条件。",
+        "三角形角和验证同原题：B+C 的正切为−1/2，且角和在(0°,180°)。答案 21/2。"
+      ],
+      "exit": "三角形角和验证同原题：B+C 的正切为−1/2，且角和在(0°,180°)。答案 21/2。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "把三个正切直接当正整数；只枚举不证明穷尽。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

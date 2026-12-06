@@ -1,0 +1,151 @@
+{
+  "version": "2.5",
+  "title": "正弦值去重与子集计数",
+  "exercise_id": "SH-SPRINT-P02-Q16",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "把 n+1 个采样点当作 n+1 个不同的集合元素。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "从子集到元素",
+      "goal": "8个子集意味着几个不同元素？",
+      "entry": "题目",
+      "question": "8个子集意味着几个不同元素？",
+      "visual": "选 / 不选 / 2ʳ",
+      "reveal": [
+        "含 r 个元素的集合有2ʳ个子集（每元素选或不选）。",
+        "2ʳ=8，得 r=3。"
+      ],
+      "exit": "2ʳ=8，得 r=3。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "把 n+1 个采样点当作 n+1 个不同的集合元素。",
+      "successCriterion": "2ʳ=8，得 r=3。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "正弦的对称",
+      "goal": "k 与 n−k 对应的值为何相同？",
+      "entry": "从子集到元素",
+      "question": "k 与 n−k 对应的值为何相同？",
+      "visual": "0 / π/2 / π",
+      "reveal": [
+        "sin(kπ/n)=sin(π−kπ/n)=sin((n−k)π/n)。",
+        "把后半区间折回前半区间，不产生新值。"
+      ],
+      "exit": "把后半区间折回前半区间，不产生新值。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "把 n+1 个采样点当作 n+1 个不同的集合元素。",
+      "successCriterion": "把后半区间折回前半区间，不产生新值。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "证明计数无遗漏",
+      "goal": "前半区间究竟有多少互异值？",
+      "entry": "正弦的对称",
+      "question": "前半区间究竟有多少互异值？",
+      "visual": "对称去重 / 严格递增",
+      "reveal": [
+        "sin 在[0,π/2]严格递增，故 k=0,1,…,⌊n/2⌋ 给出全部互异值。",
+        "所以 |A|=⌊n/2⌋+1。"
+      ],
+      "exit": "所以 |A|=⌊n/2⌋+1。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "把 n+1 个采样点当作 n+1 个不同的集合元素。",
+      "successCriterion": "所以 |A|=⌊n/2⌋+1。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "解整数条件",
+      "goal": "⌊n/2⌋+1=3 有哪些解？",
+      "entry": "证明计数无遗漏",
+      "question": "⌊n/2⌋+1=3 有哪些解？",
+      "visual": "4 / 5",
+      "reveal": [
+        "2≤n/2<3，故4≤n<6。",
+        "n=4时值为0,√2/2,1；n=5时为0,sin(π/5),sin(2π/5)。均恰3个。",
+        "故两个 n，选 B。"
+      ],
+      "exit": "故两个 n，选 B。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "把 n+1 个采样点当作 n+1 个不同的集合元素。",
+      "successCriterion": "故两个 n，选 B。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2",
+        "S4.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "解整数条件",
+      "question": "若 A 恰有16个子集，n 有几个可能值？",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "2ʳ=16 得r=4。",
+        "⌊n/2⌋=3，即6≤n<8，n=6或7。",
+        "答案2个。"
+      ],
+      "exit": "答案2个。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "把 n+1 个采样点当作 n+1 个不同的集合元素。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "exercise_id": "SH-SPRINT-P01-Q12",
+  "skill_commit": "48832ee9fcc6d0cac97c2a336075f82bbb86e866",
+  "status": "draft",
+  "math": {
+    "status": "NOT_RUN",
+    "evidence": "manual solution and worked checks written; independent external reviewer not run"
+  },
+  "pedagogy": {
+    "status": "PASS",
+    "evidence": "six slides, unique questions, final practice with answer hidden by template state; structural author check only"
+  },
+  "visual": {
+    "status": "NOT_RUN",
+    "evidence": "SVG and responsive template present, browser screenshots and actual layout not inspected"
+  },
+  "engineering": {
+    "status": "NOT_RUN",
+    "evidence": "author static assertions only; browser, accessibility and device testing not executed"
+  }
+}

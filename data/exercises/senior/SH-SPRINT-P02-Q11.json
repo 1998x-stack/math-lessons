@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "SH-SPRINT-P02-Q11",
+  "title": "V形曲线与动圆交点",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "analytic_geometry",
+  "topic_ids": [
+    "SEN-G11-S2-C12-002",
+    "SEN-G10-S1-C02-004"
+  ],
+  "topic_link_status": "proposed",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 2,
+    "question_number": 11,
+    "exam": "交大附中高三三模",
+    "transcription": "visually checked against supplied PDF; normalized Unicode notation"
+  },
+  "problem": "曲线 C₁：|y|=x+2，与 C₂：(x−a)²+y²=4 恰有两个公共点，求实数 a 的取值范围。",
+  "answer": "(−4,0) ∪ {−2+2√2}",
+  "insight": "利用对称性，仅研究上半支射线；顶点必须去重。",
+  "misconception": "把两条射线当完整直线，或在顶点重复计数。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "射线不是直线",
+      "result": "x≥−2；上支 y=x+2，下支 y=−x−2。",
+      "reason": "|y|=x+2 对 x 有什么限制？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "射线不是直线",
+      "result": "圆关于 x 轴对称，非顶点交点成对出现；顶点只算一次。",
+      "reason": "|y|=x+2 对 x 有什么限制？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "顶点和圆",
+      "result": "圆心(a,0)，半径2；顶点距离 |a+2|。",
+      "reason": "什么时候顶点在圆内？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "顶点和圆",
+      "result": "−4<a<0 时顶点在圆内，每条射线恰好穿出圆一次，所以共2点。",
+      "reason": "什么时候顶点在圆内？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "顶点在外的分支",
+      "result": "a>0 时，两条射线的垂足均在射线上，圆心到任一支距离 (a+2)/√2。",
+      "reason": "圆心在顶点右边且顶点在圆外时，怎样判断交点？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "顶点在外的分支",
+      "result": "0<a<−2+2√2 每支两点；等号每支一个切点；更大则无交点。",
+      "reason": "圆心在顶点右边且顶点在圆外时，怎样判断交点？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "核对临界点",
+      "result": "a=−4：仅顶点1点；a<−4 无交点。a=0：顶点1点、两支各另1点，共3点。",
+      "reason": "为什么 a=−4 或0不能纳入？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "核对临界点",
+      "result": "所以恰2点时 a∈(−4,0)∪{−2+2√2}。",
+      "reason": "为什么 a=−4 或0不能纳入？"
+    }
+  ],
+  "verification": "a=−4：仅顶点1点；a<−4 无交点。a=0：顶点1点、两支各另1点，共3点。 所以恰2点时 a∈(−4,0)∪{−2+2√2}。",
+  "practice": {
+    "problem": "圆半径改为1，其他不变。恰有两个公共点时 a 的范围？",
+    "solution": [
+      "顶点在圆内：|a+2|<1，即−3<a<−1。",
+      "顶点在右侧外部且射线相切：a+2=√2，故 a=−2+√2。",
+      "边界−3为1点，−1为3点，答案(−3,−1)∪{−2+√2}。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

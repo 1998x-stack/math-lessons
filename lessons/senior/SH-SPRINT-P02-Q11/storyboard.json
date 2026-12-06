@@ -1,0 +1,149 @@
+{
+  "version": "2.5",
+  "title": "V形曲线与动圆交点",
+  "exercise_id": "SH-SPRINT-P02-Q11",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "把两条射线当完整直线，或在顶点重复计数。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "射线不是直线",
+      "goal": "|y|=x+2 对 x 有什么限制？",
+      "entry": "题目",
+      "question": "|y|=x+2 对 x 有什么限制？",
+      "visual": "顶点(−2,0) / 上半射线 / 下半射线",
+      "reveal": [
+        "x≥−2；上支 y=x+2，下支 y=−x−2。",
+        "圆关于 x 轴对称，非顶点交点成对出现；顶点只算一次。"
+      ],
+      "exit": "圆关于 x 轴对称，非顶点交点成对出现；顶点只算一次。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "把两条射线当完整直线，或在顶点重复计数。",
+      "successCriterion": "圆关于 x 轴对称，非顶点交点成对出现；顶点只算一次。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "顶点和圆",
+      "goal": "什么时候顶点在圆内？",
+      "entry": "射线不是直线",
+      "question": "什么时候顶点在圆内？",
+      "visual": "|a+2|<2 / 每支1点",
+      "reveal": [
+        "圆心(a,0)，半径2；顶点距离 |a+2|。",
+        "−4<a<0 时顶点在圆内，每条射线恰好穿出圆一次，所以共2点。"
+      ],
+      "exit": "−4<a<0 时顶点在圆内，每条射线恰好穿出圆一次，所以共2点。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "把两条射线当完整直线，或在顶点重复计数。",
+      "successCriterion": "−4<a<0 时顶点在圆内，每条射线恰好穿出圆一次，所以共2点。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "顶点在外的分支",
+      "goal": "圆心在顶点右边且顶点在圆外时，怎样判断交点？",
+      "entry": "顶点和圆",
+      "question": "圆心在顶点右边且顶点在圆外时，怎样判断交点？",
+      "visual": "距离 d=(a+2)/√2 / 比较 d 与2",
+      "reveal": [
+        "a>0 时，两条射线的垂足均在射线上，圆心到任一支距离 (a+2)/√2。",
+        "0<a<−2+2√2 每支两点；等号每支一个切点；更大则无交点。"
+      ],
+      "exit": "0<a<−2+2√2 每支两点；等号每支一个切点；更大则无交点。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "把两条射线当完整直线，或在顶点重复计数。",
+      "successCriterion": "0<a<−2+2√2 每支两点；等号每支一个切点；更大则无交点。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "核对临界点",
+      "goal": "为什么 a=−4 或0不能纳入？",
+      "entry": "顶点在外的分支",
+      "question": "为什么 a=−4 或0不能纳入？",
+      "visual": "顶点只计一次 / 切点各计一次",
+      "reveal": [
+        "a=−4：仅顶点1点；a<−4 无交点。a=0：顶点1点、两支各另1点，共3点。",
+        "所以恰2点时 a∈(−4,0)∪{−2+2√2}。"
+      ],
+      "exit": "所以恰2点时 a∈(−4,0)∪{−2+2√2}。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "把两条射线当完整直线，或在顶点重复计数。",
+      "successCriterion": "所以恰2点时 a∈(−4,0)∪{−2+2√2}。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "核对临界点",
+      "question": "圆半径改为1，其他不变。恰有两个公共点时 a 的范围？",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "顶点在圆内：|a+2|<1，即−3<a<−1。",
+        "顶点在右侧外部且射线相切：a+2=√2，故 a=−2+√2。",
+        "边界−3为1点，−1为3点，答案(−3,−1)∪{−2+√2}。"
+      ],
+      "exit": "边界−3为1点，−1为3点，答案(−3,−1)∪{−2+√2}。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "把两条射线当完整直线，或在顶点重复计数。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

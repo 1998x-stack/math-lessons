@@ -1,0 +1,163 @@
+[
+  {
+    "id": "SH-SPRINT-P01-Q11",
+    "title": "三角形整数正切",
+    "domain": "trigonometry",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G10-S2-C05-004",
+      "SEN-G10-S2-C06-002"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P01-Q11/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P01-Q11.json",
+    "status": "draft",
+    "source_page": 1,
+    "question_number": 11,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P01-Q12",
+    "title": "圆盘上的绝对值最值",
+    "domain": "vectors",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G10-S1-C02-004",
+      "SEN-G11-S1-C08-003"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P01-Q12/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P01-Q12.json",
+    "status": "draft",
+    "source_page": 1,
+    "question_number": 12,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P02-Q11",
+    "title": "V形曲线与动圆交点",
+    "domain": "analytic_geometry",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G11-S2-C12-002",
+      "SEN-G10-S1-C02-004"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P02-Q11/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P02-Q11.json",
+    "status": "draft",
+    "source_page": 2,
+    "question_number": 11,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P02-Q12",
+    "title": "周期偶函数的总变差",
+    "domain": "functions",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G10-S1-C03-005"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P02-Q12/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P02-Q12.json",
+    "status": "draft",
+    "source_page": 2,
+    "question_number": 12,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P02-Q15",
+    "title": "偶函数与绝对值不等式",
+    "domain": "functions",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G10-S1-C03-005",
+      "SEN-G10-S1-C02-004"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P02-Q15/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P02-Q15.json",
+    "status": "draft",
+    "source_page": 2,
+    "question_number": 15,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P02-Q16",
+    "title": "正弦值去重与子集计数",
+    "domain": "combinatorics",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G10-S1-C01-001",
+      "SEN-G10-S1-C01-002",
+      "SEN-G10-S2-C05-003"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P02-Q16/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P02-Q16.json",
+    "status": "draft",
+    "source_page": 2,
+    "question_number": 16,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P04-Q11",
+    "title": "对数方程的真实值域",
+    "domain": "functions",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G10-S2-C04-001",
+      "SEN-G10-S2-C04-004"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P04-Q11/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P04-Q11.json",
+    "status": "draft",
+    "source_page": 4,
+    "question_number": 11,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P04-Q12",
+    "title": "向量圆轨迹与正交投影",
+    "domain": "vectors",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G11-S1-C08-003",
+      "SUP-SEN-047"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P04-Q12/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P04-Q12.json",
+    "status": "draft",
+    "source_page": 4,
+    "question_number": 12,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P04-Q15",
+    "title": "等差数列前n项和的离散最值",
+    "domain": "functions",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G11-S1-C07-002",
+      "SEN-G11-S1-C07-004"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P04-Q15/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P04-Q15.json",
+    "status": "draft",
+    "source_page": 4,
+    "question_number": 15,
+    "slides": 6
+  },
+  {
+    "id": "SH-SPRINT-P06-Q15",
+    "title": "通项最值与前缀和最值",
+    "domain": "functions",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G11-S1-C07-001",
+      "SEN-G11-S1-C07-004",
+      "SUP-SEN-050"
+    ],
+    "lesson": "lessons/senior/SH-SPRINT-P06-Q15/lesson.html",
+    "exercise": "data/exercises/senior/SH-SPRINT-P06-Q15.json",
+    "status": "draft",
+    "source_page": 6,
+    "question_number": 15,
+    "slides": 6
+  }
+]

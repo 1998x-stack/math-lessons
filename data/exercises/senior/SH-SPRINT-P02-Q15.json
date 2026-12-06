@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "SH-SPRINT-P02-Q15",
+  "title": "偶函数与绝对值不等式",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "functions",
+  "topic_ids": [
+    "SEN-G10-S1-C03-005",
+    "SEN-G10-S1-C02-004"
+  ],
+  "topic_link_status": "proposed",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 2,
+    "question_number": 15,
+    "exam": "交大附中高三三模",
+    "transcription": "visually checked against supplied PDF; normalized Unicode notation"
+  },
+  "problem": "已知 f(x)=ax²+|x+a+1| 为偶函数，求 f(x)>0 的解集。A.∅；B.(−1,0)∪(0,1)；C.(−1,1)；D.(−∞,−1)∪(1,+∞)。",
+  "answer": "B：(−1,0)∪(0,1)",
+  "insight": "拆出天然偶函数，通过绝对值折点确定参数，再按 |x| 处理。",
+  "misconception": "把 |x+a+1| 误认为任意参数下都是偶函数。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "分离偶性",
+      "result": "由 f(x)=f(−x)，消去 ax²。",
+      "reason": "ax² 已经是偶函数，剩余部分必须满足什么？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "分离偶性",
+      "result": "|x+a+1|=|−x+a+1| 对所有 x 成立。",
+      "reason": "ax² 已经是偶函数，剩余部分必须满足什么？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "确定参数",
+      "result": "取 x=1，两边平方，(a+2)²=a²，得 a=−1。",
+      "reason": "取什么 x 最容易排除非零平移？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "确定参数",
+      "result": "代回 f(x)=−x²+|x|，确为偶函数。",
+      "reason": "取什么 x 最容易排除非零平移？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "一元化",
+      "result": "令 t=|x|≥0，则 f(x)=t−t²=t(1−t)。",
+      "reason": "怎样统一 x≥0 与 x<0 两个分支？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "一元化",
+      "result": "严格大于0 等价于0<t<1。",
+      "reason": "怎样统一 x≥0 与 x<0 两个分支？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "边界回代",
+      "result": "t=0 或1时函数值为0，不满足严格不等式。",
+      "reason": "为什么 0 和±1 都不能选？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "边界回代",
+      "result": "换回 x，得到(−1,0)∪(0,1)，选 B。",
+      "reason": "为什么 0 和±1 都不能选？"
+    }
+  ],
+  "verification": "t=0 或1时函数值为0，不满足严格不等式。 换回 x，得到(−1,0)∪(0,1)，选 B。",
+  "practice": {
+    "problem": "若 f(x)=ax²+|x+a+2| 是偶函数，求 f(x)>0 的解集。",
+    "solution": [
+      "偶性给 a+2=0，即a=−2。",
+      "令 t=|x|，t(1−2t)>0 ⇔0<t<1/2。",
+      "答案(−1/2,0)∪(0,1/2)，端点不取。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

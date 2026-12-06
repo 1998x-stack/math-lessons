@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "SH-SPRINT-P04-Q11",
+  "title": "对数方程的真实值域",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "functions",
+  "topic_ids": [
+    "SEN-G10-S2-C04-001",
+    "SEN-G10-S2-C04-004"
+  ],
+  "topic_link_status": "proposed",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 4,
+    "question_number": 11,
+    "exam": "2022届上海高三数学二模模拟",
+    "transcription": "visually checked against supplied PDF; normalized Unicode notation"
+  },
+  "problem": "已知 log₂x+log₂y=log₂(x+y)，判断：(1) x、y的取值范围都是(0,+∞)；(2) 对应图像关于 y=x 对称；(3) ∃m>1，对∀x∈(m,+∞)，存在 M∈R，使 y<M。",
+  "answer": "(2)(3)",
+  "insight": "区分对数真数限制与方程实际解集；用等价变形分析双曲线。",
+  "misconception": "认为真数为正就代表方程能取所有正数；忽略量词。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "真数限制",
+      "result": "定义域要求 x>0,y>0，x+y>0。",
+      "reason": "x>0,y>0 是否已经足够？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "真数限制",
+      "result": "但还必须满足原方程，不能将定义域当解的投影。",
+      "reason": "x>0,y>0 是否已经足够？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "变形为双曲线",
+      "result": "由对数运算及单射性，xy=x+y。",
+      "reason": "如何消除对数且保留等价性？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "变形为双曲线",
+      "result": "即(x−1)(y−1)=1；若0<x<1且0<y<1，乘积<1，不可能。",
+      "reason": "如何消除对数且保留等价性？"
+    },
+    {
+      "id": "S2.3",
+      "operation": "变形为双曲线",
+      "result": "因此 x>1,y>1，且 y=1+1/(x−1)。",
+      "reason": "如何消除对数且保留等价性？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "判断对称性",
+      "result": "方程与正值条件均关于交换对称。",
+      "reason": "交换 x、y 后条件是否变？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "判断对称性",
+      "result": "故(1)错误，(2)正确。",
+      "reason": "交换 x、y 后条件是否变？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "量词与上界",
+      "result": "取 m=2；若 x>2，则 y=1+1/(x−1)<2。",
+      "reason": "能否找一个统一的 M，而不仅是逐点的 M？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "量词与上界",
+      "result": "固定 M=2 即满足更强的统一上界，故(3)正确。",
+      "reason": "能否找一个统一的 M，而不仅是逐点的 M？"
+    },
+    {
+      "id": "S4.3",
+      "operation": "量词与上界",
+      "result": "回代 xy=x+y 可验证全部变形，答案(2)(3)。",
+      "reason": "能否找一个统一的 M，而不仅是逐点的 M？"
+    }
+  ],
+  "verification": "取 m=2；若 x>2，则 y=1+1/(x−1)<2。 固定 M=2 即满足更强的统一上界，故(3)正确。 回代 xy=x+y 可验证全部变形，答案(2)(3)。",
+  "practice": {
+    "problem": "将右侧改为 log₂(x+y+1)。求 x 的实际取值范围，并给出 x>3 时统一的 y 上界。",
+    "solution": [
+      "等价于 (x−1)(y−1)=2，x,y>0；两者不能都小于1。",
+      "故 x>1，y=1+2/(x−1)>1；任意 x>1 均可。",
+      "x>3 时 y<2，所以可取上界 M=2。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

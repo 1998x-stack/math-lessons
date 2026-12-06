@@ -1,0 +1,149 @@
+{
+  "version": "2.5",
+  "title": "偶函数与绝对值不等式",
+  "exercise_id": "SH-SPRINT-P02-Q15",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "把 |x+a+1| 误认为任意参数下都是偶函数。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "分离偶性",
+      "goal": "ax² 已经是偶函数，剩余部分必须满足什么？",
+      "entry": "题目",
+      "question": "ax² 已经是偶函数，剩余部分必须满足什么？",
+      "visual": "f(x) / 偶部分 ax² / 折点部分",
+      "reveal": [
+        "由 f(x)=f(−x)，消去 ax²。",
+        "|x+a+1|=|−x+a+1| 对所有 x 成立。"
+      ],
+      "exit": "|x+a+1|=|−x+a+1| 对所有 x 成立。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "把 |x+a+1| 误认为任意参数下都是偶函数。",
+      "successCriterion": "|x+a+1|=|−x+a+1| 对所有 x 成立。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "确定参数",
+      "goal": "取什么 x 最容易排除非零平移？",
+      "entry": "分离偶性",
+      "question": "取什么 x 最容易排除非零平移？",
+      "visual": "对称轴 x=0 / 折点必须位于0",
+      "reveal": [
+        "取 x=1，两边平方，(a+2)²=a²，得 a=−1。",
+        "代回 f(x)=−x²+|x|，确为偶函数。"
+      ],
+      "exit": "代回 f(x)=−x²+|x|，确为偶函数。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "把 |x+a+1| 误认为任意参数下都是偶函数。",
+      "successCriterion": "代回 f(x)=−x²+|x|，确为偶函数。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "一元化",
+      "goal": "怎样统一 x≥0 与 x<0 两个分支？",
+      "entry": "确定参数",
+      "question": "怎样统一 x≥0 与 x<0 两个分支？",
+      "visual": "t≥0 / t(1−t)>0",
+      "reveal": [
+        "令 t=|x|≥0，则 f(x)=t−t²=t(1−t)。",
+        "严格大于0 等价于0<t<1。"
+      ],
+      "exit": "严格大于0 等价于0<t<1。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "把 |x+a+1| 误认为任意参数下都是偶函数。",
+      "successCriterion": "严格大于0 等价于0<t<1。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "边界回代",
+      "goal": "为什么 0 和±1 都不能选？",
+      "entry": "一元化",
+      "question": "为什么 0 和±1 都不能选？",
+      "visual": "−1 / 0 / 1",
+      "reveal": [
+        "t=0 或1时函数值为0，不满足严格不等式。",
+        "换回 x，得到(−1,0)∪(0,1)，选 B。"
+      ],
+      "exit": "换回 x，得到(−1,0)∪(0,1)，选 B。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "把 |x+a+1| 误认为任意参数下都是偶函数。",
+      "successCriterion": "换回 x，得到(−1,0)∪(0,1)，选 B。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "边界回代",
+      "question": "若 f(x)=ax²+|x+a+2| 是偶函数，求 f(x)>0 的解集。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "偶性给 a+2=0，即a=−2。",
+        "令 t=|x|，t(1−2t)>0 ⇔0<t<1/2。",
+        "答案(−1/2,0)∪(0,1/2)，端点不取。"
+      ],
+      "exit": "答案(−1/2,0)∪(0,1/2)，端点不取。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "把 |x+a+1| 误认为任意参数下都是偶函数。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

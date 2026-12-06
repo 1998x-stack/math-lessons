@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "SH-SPRINT-P01-Q12",
+  "title": "圆盘上的绝对值最值",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "vectors",
+  "topic_ids": [
+    "SEN-G10-S1-C02-004",
+    "SEN-G11-S1-C08-003"
+  ],
+  "topic_link_status": "proposed",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 1,
+    "question_number": 12,
+    "exam": "交大附中2023–2024学年第二学期高三阶段测试一",
+    "transcription": "visually checked against supplied PDF; normalized Unicode notation"
+  },
+  "problem": "已知实数 m、n 满足 m²+n²≤1，求 |2m+n−2|+|6−m−3n| 的取值范围。",
+  "answer": "[3,13]",
+  "insight": "先固定一个绝对值的符号，余下写成两个线性式的最大值。",
+  "misconception": "分别取两项最大值后相加；忽略同一点须同时满足条件。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "第二项符号",
+      "result": "由柯西不等式，m+3n≤√10<6。",
+      "reason": "第二个绝对值能否直接去掉？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "第二项符号",
+      "result": "所以 |6−m−3n|=6−m−3n。",
+      "reason": "第二个绝对值能否直接去掉？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "拆成两张平面",
+      "result": "设 F=|2m+n−2|+6−m−3n。",
+      "reason": "绝对值的两种符号如何合并？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "拆成两张平面",
+      "result": "F=max(4+m−2n, 8−3m−4n)。",
+      "reason": "绝对值的两种符号如何合并？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "求上界",
+      "result": "4+m−2n≤4+√5；8−3m−4n≤8+5=13。",
+      "reason": "在同一个圆盘中两个线性式能达到多少？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "求上界",
+      "result": "取(m,n)=(-3/5,-4/5)，后者等号成立，故最大值13。",
+      "reason": "在同一个圆盘中两个线性式能达到多少？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "求下界与完整范围",
+      "result": "F≥8−3m−4n≥8−5=3。",
+      "reason": "怎样保证最低点和中间所有值？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "求下界与完整范围",
+      "result": "取(m,n)=(3/5,4/5)，2m+n=2，原式恰为3。",
+      "reason": "怎样保证最低点和中间所有值？"
+    },
+    {
+      "id": "S4.3",
+      "operation": "求下界与完整范围",
+      "result": "圆盘连通且 F 连续；连接两取值点的线段仍在圆盘内，由介值性得[3,13]。",
+      "reason": "怎样保证最低点和中间所有值？"
+    }
+  ],
+  "verification": "F≥8−3m−4n≥8−5=3。 取(m,n)=(3/5,4/5)，2m+n=2，原式恰为3。 圆盘连通且 F 连续；连接两取值点的线段仍在圆盘内，由介值性得[3,13]。",
+  "practice": {
+    "problem": "条件不变，将第二项改为 |7−m−3n|，求新范围。",
+    "solution": [
+      "7−m−3n>0，原式整体增加1。",
+      "同一对极值点仍可取；由连续性，范围为[4,14]。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

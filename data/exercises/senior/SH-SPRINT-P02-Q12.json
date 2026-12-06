@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "SH-SPRINT-P02-Q12",
+  "title": "周期偶函数的总变差",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "functions",
+  "topic_ids": [
+    "SEN-G10-S1-C03-005"
+  ],
+  "topic_link_status": "proposed",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 2,
+    "question_number": 12,
+    "exam": "交大附中高三三模",
+    "transcription": "visually checked against supplied PDF; normalized Unicode notation"
+  },
+  "problem": "函数 y=f(x) 是最小正周期为4的偶函数，且 x∈[−2,0] 时 f(x)=2x+1。若存在 0≤x₁<x₂<…<xₙ，满足 |f(x₁)−f(x₂)|+…+|f(xₙ₋₁)−f(xₙ)|=2023，求 n+xₙ 的最小值。",
+  "answer": "3037/2（1518.5）",
+  "insight": "同时寻找项数下界与行程下界，并构造同一组点达到二者。",
+  "misconception": "只优化 n 或只优化 xₙ；默认任意上下界可同时实现。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "还原图像",
+      "result": "偶性给 [0,2] 上 f(x)=1−2x。",
+      "reason": "怎样从一段线性式得到整个周期？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "还原图像",
+      "result": "周期4延拓；峰值1，谷值−3，折线每段斜率的绝对值均为2。",
+      "reason": "怎样从一段线性式得到整个周期？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "项数的约束",
+      "result": "值域[−3,1]，每个绝对差≤4。",
+      "reason": "一次相邻差值最多多少？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "项数的约束",
+      "result": "共有 n−1 项，所以4(n−1)≥2023；n≥507。",
+      "reason": "一次相邻差值最多多少？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "时间的约束",
+      "result": "沿折线分段用三角不等式，任意 u<v 有 |f(v)−f(u)|≤2(v−u)。",
+      "reason": "为什么跨过折点也不能突破每单位2？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "时间的约束",
+      "result": "求和得2023≤2(xₙ−x₁)≤2xₙ，因此 xₙ≥1011.5。",
+      "reason": "为什么跨过折点也不能突破每单位2？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "构造达到下界",
+      "result": "令 xᵢ=2(i−1)，i=1,…,506；再取 x₅₀₇=1011.5。",
+      "reason": "怎样用同一组点让两个下界都成立？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "构造达到下界",
+      "result": "前505段各差4，末段差3，总和2020+3=2023。",
+      "reason": "怎样用同一组点让两个下界都成立？"
+    },
+    {
+      "id": "S4.3",
+      "operation": "构造达到下界",
+      "result": "n+xₙ=507+1011.5=1518.5，达到下界。",
+      "reason": "怎样用同一组点让两个下界都成立？"
+    }
+  ],
+  "verification": "令 xᵢ=2(i−1)，i=1,…,506；再取 x₅₀₇=1011.5。 前505段各差4，末段差3，总和2020+3=2023。 n+xₙ=507+1011.5=1518.5，达到下界。",
+  "practice": {
+    "problem": "把总绝对差2023改为19，求 n+xₙ 最小值。",
+    "solution": [
+      "4(n−1)≥19，n≥6；2xₙ≥19，xₙ≥9.5。",
+      "取0,2,4,6,8,9.5，四段差4，最后差3，共19。",
+      "最小值 6+9.5=15.5。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "SH-SPRINT-P04-Q15",
+  "title": "等差数列前n项和的离散最值",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "functions",
+  "topic_ids": [
+    "SEN-G11-S1-C07-002",
+    "SEN-G11-S1-C07-004"
+  ],
+  "topic_link_status": "proposed",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 4,
+    "question_number": 15,
+    "exam": "2022届上海高三数学二模模拟",
+    "transcription": "visually checked against supplied PDF; normalized Unicode notation"
+  },
+  "problem": "已知等差数列{aₙ}的前n项和 Sₙ，a₃=2，S₄=S₇。A. 数列递增；B. 当且仅当n=5时 Sₙ 最大；C. Sₙ>0 的解集为{n∈N*|n≤10}；D. aₙ>0 的解集为R。选择正确项。",
+  "answer": "C",
+  "insight": "前缀和相等转化成中间段和为零，再区分连续顶点与整数最值。",
+  "misconception": "将二次函数顶点5.5四舍五入成唯一最大项。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "差分消元",
+      "result": "S₇−S₄=a₅+a₆+a₇=0。",
+      "reason": "S₄=S₇ 意味着哪三项和为零？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "差分消元",
+      "result": "等差数列的三项中点性质给3a₆=0，所以a₆=0。",
+      "reason": "S₄=S₇ 意味着哪三项和为零？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "求通项",
+      "result": "3d=−2，d=−2/3；aₙ=(12−2n)/3。",
+      "reason": "由a₃=2、a₆=0得到什么？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "求通项",
+      "result": "数列严格递减，A错误。",
+      "reason": "由a₃=2、a₆=0得到什么？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "求和与离散顶点",
+      "result": "Sₙ=n(a₁+aₙ)/2=n(11−n)/3。",
+      "reason": "Sₙ 的抛物线顶点落在哪里？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "求和与离散顶点",
+      "result": "顶点n=11/2；整数5和6关于其对称，S₅=S₆=10，均为最大。B错误。",
+      "reason": "Sₙ 的抛物线顶点落在哪里？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "判断正值区间",
+      "result": "n(11−n)>0 ⇔0<n<11；整数n=1,…,10。C正确。",
+      "reason": "Sₙ>0 对正整数 n 意味着什么？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "判断正值区间",
+      "result": "aₙ>0 ⇔n<6，且n∈N*；D错误。",
+      "reason": "Sₙ>0 对正整数 n 意味着什么？"
+    },
+    {
+      "id": "S4.3",
+      "operation": "判断正值区间",
+      "result": "独立复核：a₆=0，前项为正后项为负，S₅=S₆最大。",
+      "reason": "Sₙ>0 对正整数 n 意味着什么？"
+    }
+  ],
+  "verification": "n(11−n)>0 ⇔0<n<11；整数n=1,…,10。C正确。 aₙ>0 ⇔n<6，且n∈N*；D错误。 独立复核：a₆=0，前项为正后项为负，S₅=S₆最大。",
+  "practice": {
+    "problem": "若 a₃=2、S₃=S₆，求前n项和的最大值在哪些 n 取得。",
+    "solution": [
+      "a₄+a₅+a₆=0，所以a₅=0；d=−1。",
+      "aₙ=5−n，Sₙ=n(9−n)/2。",
+      "最大值在 n=4或5，均为10。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

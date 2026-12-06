@@ -1,3 +1,62 @@
 # Math Lessons · 数学交互式课程库
 
-以 [math-notes](https://github.com/1998x-stack/math-notes) 为知识目录，以 [math-html-lesson](https://github.com/1998x-stack/math-html-lesson) 为教学课件生产规范。知识、习题、分镜、渲染与审核分离；原始 ID 不变。
+> 先证明，再可视化；先理解，再迁移。面向小学、初中、高中、奥数、A-Level 与跨学段探索的离线交互课件库。
+
+[课件入口](index.html) · [题库](data/exercises/) · [知识目录](data/topics/) · [专项](data/collections/) · [开发规范](AGENTS.md)
+
+## 首批交付
+
+从上传的高三冲刺 PDF 中选取 10 道完整小题，每题6页，最后一页为独立变式。题面已按 PDF 原页校对，独立公式推导和答案核对随结构化记录保存。当前标记 draft，未冒充完整视觉与浏览器验收。
+
+| 课件 | 原卷位置 | 领域 |
+| --- | --- | --- |
+| [三角形整数正切](lessons/senior/SH-SPRINT-P01-Q11/lesson.html) | PDF p1 Q11 | 三角学 |
+| [圆盘上的绝对值最值](lessons/senior/SH-SPRINT-P01-Q12/lesson.html) | PDF p1 Q12 | 向量 |
+| [V形曲线与动圆交点](lessons/senior/SH-SPRINT-P02-Q11/lesson.html) | PDF p2 Q11 | 解析几何 |
+| [周期偶函数的总变差](lessons/senior/SH-SPRINT-P02-Q12/lesson.html) | PDF p2 Q12 | 函数与数列 |
+| [偶函数与绝对值不等式](lessons/senior/SH-SPRINT-P02-Q15/lesson.html) | PDF p2 Q15 | 函数与数列 |
+| [正弦值去重与子集计数](lessons/senior/SH-SPRINT-P02-Q16/lesson.html) | PDF p2 Q16 | 组合与计数 |
+| [对数方程的真实值域](lessons/senior/SH-SPRINT-P04-Q11/lesson.html) | PDF p4 Q11 | 函数与数列 |
+| [向量圆轨迹与正交投影](lessons/senior/SH-SPRINT-P04-Q12/lesson.html) | PDF p4 Q12 | 向量 |
+| [等差数列前n项和的离散最值](lessons/senior/SH-SPRINT-P04-Q15/lesson.html) | PDF p4 Q15 | 函数与数列 |
+| [通项最值与前缀和最值](lessons/senior/SH-SPRINT-P06-Q15/lesson.html) | PDF p6 Q15 | 函数与数列 |
+
+## 数据架构
+
+```text
+math-lessons/
+├── data/
+│   ├── topics/<stage>/<track>.jsonl  # 继承 math-notes ID、完整记录
+│   ├── taxonomy.json
+│   ├── curricula/
+│   ├── exercises/<stage>/<exercise-id>.json
+│   ├── collections/<collection-id>.json
+│   ├── lessons.json                 # 可重建索引
+│   └── upstream-snapshot.json
+├── schemas/                         # topic、exercise、storyboard
+├── lessons/<stage>/<exercise-id>/
+│   ├── storyboard.json
+│   ├── lesson.html                  # 离线单文件
+│   └── qa.json
+├── templates/deck.html              # 固定上游模板的适配版
+├── tools/                           # 数据与课件检查
+├── docs/
+├── AGENTS.md
+└── index.html                       # 静态入口
+```
+
+## 知识目录与发布策略
+
+原始来源 [math-notes @ 69c60d2](https://github.com/1998x-stack/math-notes/tree/69c60d2ce406d56aac4946983912cec02ac977e2)；全部 22 个 topic JSONL 分片，共 1,138 条。保留原始字段与 ID，不复制历史 PNG、笔记成品或独立公式库。上游知识状态不代表课件状态。习题可关联多知识点，专项仅按 ID 引用，不重复复制题目。来源页与题号不可改写，题干有歧义则阻塞。
+
+课件遵循 [math-html-lesson 固定版本](https://github.com/1998x-stack/math-html-lesson/tree/48832ee9fcc6d0cac97c2a336075f82bbb86e866) 的静态模板与分镜契约；末页 practice 为硬约束。未完成完整 QA 的作品不标记 published。直接打开 HTML 文件无需 CDN。首页可用于 GitHub Pages；仓库设置是否启用 Pages 须另行核实。
+
+## 本地开发
+
+```bash
+python tools/validate.py
+node tools/check_storyboard.cjs lessons/senior/SH-SPRINT-P01-Q11/storyboard.json lessons/senior/SH-SPRINT-P01-Q11/lesson.html --new-deck
+python -m http.server 8000
+```
+
+新增课件：原题锁定 → 数学账本 → topic IDs → 分镜 → HTML → 四层 QA → 重建目录；不为缺少作品的知识点批量生成空课件。详情见 AGENTS.md。

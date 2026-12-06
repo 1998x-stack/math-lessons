@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "SH-SPRINT-P04-Q12",
+  "title": "向量圆轨迹与正交投影",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "vectors",
+  "topic_ids": [
+    "SEN-G11-S1-C08-003",
+    "SUP-SEN-047"
+  ],
+  "topic_link_status": "proposed",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 4,
+    "question_number": 12,
+    "exam": "2022届上海高三数学二模模拟",
+    "transcription": "visually checked against supplied PDF; normalized Unicode notation"
+  },
+  "problem": "已知平面向量 e₁、e₂、c 满足 |e₁|=|e₂|=|e₁−e₂|=1，c²−(2e₁+e₂)·c+3/2=0。记 t∈R 时 |c−te₁| 的最小值为 M，求 M 的最大值。",
+  "answer": "(√3+2)/4",
+  "insight": "向量二次式配方还原圆；先投影最小化 t，再在圆上最大化距离。",
+  "misconception": "混淆两个优化变量；将到无限直线的距离当作到某个固定点的距离。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "建立坐标",
+      "result": "|e₁−e₂|²=2−2e₁·e₂=1，故数量积1/2，夹角60°。",
+      "reason": "e₁ 与 e₂ 的夹角是什么？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "建立坐标",
+      "result": "取 e₁=(1,0)，e₂=(1/2,√3/2)，记 c=(x,y)。",
+      "reason": "e₁ 与 e₂ 的夹角是什么？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "向量配方",
+      "result": "令 u=(2e₁+e₂)/2=(5/4,√3/4)，|u|²=7/4。",
+      "reason": "二次约束对应什么几何轨迹？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "向量配方",
+      "result": "|c−u|²=7/4−3/2=1/4，故圆心 u、半径1/2。",
+      "reason": "二次约束对应什么几何轨迹？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "先做内部最小化",
+      "result": "|c−te₁|²=(x−t)²+y²；t=x 时最小。",
+      "reason": "t 能在整条实轴上变化，最近点在哪？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "先做内部最小化",
+      "result": "故 M=|y|，即 c 到 e₁ 所在直线的垂直距离。",
+      "reason": "t 能在整条实轴上变化，最近点在哪？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "再做外部最大化",
+      "result": "y∈[√3/4−1/2,√3/4+1/2]。",
+      "reason": "圆上哪个点离水平轴最远？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "再做外部最大化",
+      "result": "圆心纵坐标为正，最大 |y|=√3/4+1/2=(√3+2)/4；上顶点可达。",
+      "reason": "圆上哪个点离水平轴最远？"
+    },
+    {
+      "id": "S4.3",
+      "operation": "再做外部最大化",
+      "result": "将 c=u+(0,1/2) 代回配方，满足原约束。",
+      "reason": "圆上哪个点离水平轴最远？"
+    }
+  ],
+  "verification": "y∈[√3/4−1/2,√3/4+1/2]。 圆心纵坐标为正，最大 |y|=√3/4+1/2=(√3+2)/4；上顶点可达。 将 c=u+(0,1/2) 代回配方，满足原约束。",
+  "practice": {
+    "problem": "将原约束常数3/2改为1，其余不变，求 M 最大值。",
+    "solution": [
+      "圆心不变，半径²=7/4−1=3/4。",
+      "最大 |y|=√3/4+√3/2=3√3/4，由上顶点取得。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

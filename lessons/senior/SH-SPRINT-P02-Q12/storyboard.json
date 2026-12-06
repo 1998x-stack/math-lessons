@@ -1,0 +1,151 @@
+{
+  "version": "2.5",
+  "title": "周期偶函数的总变差",
+  "exercise_id": "SH-SPRINT-P02-Q12",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "只优化 n 或只优化 xₙ；默认任意上下界可同时实现。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "还原图像",
+      "goal": "怎样从一段线性式得到整个周期？",
+      "entry": "题目",
+      "question": "怎样从一段线性式得到整个周期？",
+      "visual": "峰值1 / 谷值−3 / 周期4",
+      "reveal": [
+        "偶性给 [0,2] 上 f(x)=1−2x。",
+        "周期4延拓；峰值1，谷值−3，折线每段斜率的绝对值均为2。"
+      ],
+      "exit": "周期4延拓；峰值1，谷值−3，折线每段斜率的绝对值均为2。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "只优化 n 或只优化 xₙ；默认任意上下界可同时实现。",
+      "successCriterion": "周期4延拓；峰值1，谷值−3，折线每段斜率的绝对值均为2。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "项数的约束",
+      "goal": "一次相邻差值最多多少？",
+      "entry": "还原图像",
+      "question": "一次相邻差值最多多少？",
+      "visual": "每段≤4 / 总量2023",
+      "reveal": [
+        "值域[−3,1]，每个绝对差≤4。",
+        "共有 n−1 项，所以4(n−1)≥2023；n≥507。"
+      ],
+      "exit": "共有 n−1 项，所以4(n−1)≥2023；n≥507。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "只优化 n 或只优化 xₙ；默认任意上下界可同时实现。",
+      "successCriterion": "共有 n−1 项，所以4(n−1)≥2023；n≥507。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "时间的约束",
+      "goal": "为什么跨过折点也不能突破每单位2？",
+      "entry": "项数的约束",
+      "question": "为什么跨过折点也不能突破每单位2？",
+      "visual": "横向距离 / 竖向变化≤2Δx",
+      "reveal": [
+        "沿折线分段用三角不等式，任意 u<v 有 |f(v)−f(u)|≤2(v−u)。",
+        "求和得2023≤2(xₙ−x₁)≤2xₙ，因此 xₙ≥1011.5。"
+      ],
+      "exit": "求和得2023≤2(xₙ−x₁)≤2xₙ，因此 xₙ≥1011.5。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "只优化 n 或只优化 xₙ；默认任意上下界可同时实现。",
+      "successCriterion": "求和得2023≤2(xₙ−x₁)≤2xₙ，因此 xₙ≥1011.5。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "构造达到下界",
+      "goal": "怎样用同一组点让两个下界都成立？",
+      "entry": "时间的约束",
+      "question": "怎样用同一组点让两个下界都成立？",
+      "visual": "0,2,4,…,1010 / 再走1.5",
+      "reveal": [
+        "令 xᵢ=2(i−1)，i=1,…,506；再取 x₅₀₇=1011.5。",
+        "前505段各差4，末段差3，总和2020+3=2023。",
+        "n+xₙ=507+1011.5=1518.5，达到下界。"
+      ],
+      "exit": "n+xₙ=507+1011.5=1518.5，达到下界。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "只优化 n 或只优化 xₙ；默认任意上下界可同时实现。",
+      "successCriterion": "n+xₙ=507+1011.5=1518.5，达到下界。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2",
+        "S4.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "构造达到下界",
+      "question": "把总绝对差2023改为19，求 n+xₙ 最小值。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "4(n−1)≥19，n≥6；2xₙ≥19，xₙ≥9.5。",
+        "取0,2,4,6,8,9.5，四段差4，最后差3，共19。",
+        "最小值 6+9.5=15.5。"
+      ],
+      "exit": "最小值 6+9.5=15.5。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "只优化 n 或只优化 xₙ；默认任意上下界可同时实现。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

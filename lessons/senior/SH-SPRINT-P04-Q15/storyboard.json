@@ -1,0 +1,151 @@
+{
+  "version": "2.5",
+  "title": "等差数列前n项和的离散最值",
+  "exercise_id": "SH-SPRINT-P04-Q15",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "将二次函数顶点5.5四舍五入成唯一最大项。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "差分消元",
+      "goal": "S₄=S₇ 意味着哪三项和为零？",
+      "entry": "题目",
+      "question": "S₄=S₇ 意味着哪三项和为零？",
+      "visual": "S₄ / a₅+a₆+a₇ / S₇",
+      "reveal": [
+        "S₇−S₄=a₅+a₆+a₇=0。",
+        "等差数列的三项中点性质给3a₆=0，所以a₆=0。"
+      ],
+      "exit": "等差数列的三项中点性质给3a₆=0，所以a₆=0。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "将二次函数顶点5.5四舍五入成唯一最大项。",
+      "successCriterion": "等差数列的三项中点性质给3a₆=0，所以a₆=0。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "求通项",
+      "goal": "由a₃=2、a₆=0得到什么？",
+      "entry": "差分消元",
+      "question": "由a₃=2、a₆=0得到什么？",
+      "visual": "a₃=2 / a₆=0",
+      "reveal": [
+        "3d=−2，d=−2/3；aₙ=(12−2n)/3。",
+        "数列严格递减，A错误。"
+      ],
+      "exit": "数列严格递减，A错误。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "将二次函数顶点5.5四舍五入成唯一最大项。",
+      "successCriterion": "数列严格递减，A错误。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "求和与离散顶点",
+      "goal": "Sₙ 的抛物线顶点落在哪里？",
+      "entry": "求通项",
+      "question": "Sₙ 的抛物线顶点落在哪里？",
+      "visual": "n=5 / n=5.5 / n=6",
+      "reveal": [
+        "Sₙ=n(a₁+aₙ)/2=n(11−n)/3。",
+        "顶点n=11/2；整数5和6关于其对称，S₅=S₆=10，均为最大。B错误。"
+      ],
+      "exit": "顶点n=11/2；整数5和6关于其对称，S₅=S₆=10，均为最大。B错误。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "将二次函数顶点5.5四舍五入成唯一最大项。",
+      "successCriterion": "顶点n=11/2；整数5和6关于其对称，S₅=S₆=10，均为最大。B错误。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "判断正值区间",
+      "goal": "Sₙ>0 对正整数 n 意味着什么？",
+      "entry": "求和与离散顶点",
+      "question": "Sₙ>0 对正整数 n 意味着什么？",
+      "visual": "1…10：正 / 11：零 / 12…：负",
+      "reveal": [
+        "n(11−n)>0 ⇔0<n<11；整数n=1,…,10。C正确。",
+        "aₙ>0 ⇔n<6，且n∈N*；D错误。",
+        "独立复核：a₆=0，前项为正后项为负，S₅=S₆最大。"
+      ],
+      "exit": "独立复核：a₆=0，前项为正后项为负，S₅=S₆最大。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "将二次函数顶点5.5四舍五入成唯一最大项。",
+      "successCriterion": "独立复核：a₆=0，前项为正后项为负，S₅=S₆最大。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2",
+        "S4.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "判断正值区间",
+      "question": "若 a₃=2、S₃=S₆，求前n项和的最大值在哪些 n 取得。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "a₄+a₅+a₆=0，所以a₅=0；d=−1。",
+        "aₙ=5−n，Sₙ=n(9−n)/2。",
+        "最大值在 n=4或5，均为10。"
+      ],
+      "exit": "最大值在 n=4或5，均为10。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "将二次函数顶点5.5四舍五入成唯一最大项。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

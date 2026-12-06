@@ -1,0 +1,3 @@
+# Architecture and lifecycle
+
+Topic (upstream stable ID) 1:N ExerciseTopic links N:1 Exercise. Collection N:M Exercise via ordered IDs. Exercise 1:N Lesson variants (v1 single default). Lesson 1:1 Storyboard, HTML, QA. Every variant records source revision, language, audience and review when expanded. Topic publication is independent of exercise/lesson QA. Schema changes additive within v1; breaking changes require new schema_version and migration script. Keep imported upstream record metadata unchanged; inferred mappings use proposed status. The source PDF is not republished as a binary; only selected exercise transcriptions and original teaching explanations are included.

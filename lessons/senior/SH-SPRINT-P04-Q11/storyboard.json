@@ -1,0 +1,153 @@
+{
+  "version": "2.5",
+  "title": "对数方程的真实值域",
+  "exercise_id": "SH-SPRINT-P04-Q11",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "认为真数为正就代表方程能取所有正数；忽略量词。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "真数限制",
+      "goal": "x>0,y>0 是否已经足够？",
+      "entry": "题目",
+      "question": "x>0,y>0 是否已经足够？",
+      "visual": "必要条件 / 方程约束",
+      "reveal": [
+        "定义域要求 x>0,y>0，x+y>0。",
+        "但还必须满足原方程，不能将定义域当解的投影。"
+      ],
+      "exit": "但还必须满足原方程，不能将定义域当解的投影。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "认为真数为正就代表方程能取所有正数；忽略量词。",
+      "successCriterion": "但还必须满足原方程，不能将定义域当解的投影。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "变形为双曲线",
+      "goal": "如何消除对数且保留等价性？",
+      "entry": "真数限制",
+      "question": "如何消除对数且保留等价性？",
+      "visual": "x−1 / y−1 / 积为1",
+      "reveal": [
+        "由对数运算及单射性，xy=x+y。",
+        "即(x−1)(y−1)=1；若0<x<1且0<y<1，乘积<1，不可能。",
+        "因此 x>1,y>1，且 y=1+1/(x−1)。"
+      ],
+      "exit": "因此 x>1,y>1，且 y=1+1/(x−1)。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "认为真数为正就代表方程能取所有正数；忽略量词。",
+      "successCriterion": "因此 x>1,y>1，且 y=1+1/(x−1)。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2",
+        "S2.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "判断对称性",
+      "goal": "交换 x、y 后条件是否变？",
+      "entry": "变形为双曲线",
+      "question": "交换 x、y 后条件是否变？",
+      "visual": "(x,y) / (y,x)",
+      "reveal": [
+        "方程与正值条件均关于交换对称。",
+        "故(1)错误，(2)正确。"
+      ],
+      "exit": "故(1)错误，(2)正确。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "认为真数为正就代表方程能取所有正数；忽略量词。",
+      "successCriterion": "故(1)错误，(2)正确。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "量词与上界",
+      "goal": "能否找一个统一的 M，而不仅是逐点的 M？",
+      "entry": "判断对称性",
+      "question": "能否找一个统一的 M，而不仅是逐点的 M？",
+      "visual": "x>2 / 1<y<2",
+      "reveal": [
+        "取 m=2；若 x>2，则 y=1+1/(x−1)<2。",
+        "固定 M=2 即满足更强的统一上界，故(3)正确。",
+        "回代 xy=x+y 可验证全部变形，答案(2)(3)。"
+      ],
+      "exit": "回代 xy=x+y 可验证全部变形，答案(2)(3)。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "认为真数为正就代表方程能取所有正数；忽略量词。",
+      "successCriterion": "回代 xy=x+y 可验证全部变形，答案(2)(3)。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2",
+        "S4.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "量词与上界",
+      "question": "将右侧改为 log₂(x+y+1)。求 x 的实际取值范围，并给出 x>3 时统一的 y 上界。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "等价于 (x−1)(y−1)=2，x,y>0；两者不能都小于1。",
+        "故 x>1，y=1+2/(x−1)>1；任意 x>1 均可。",
+        "x>3 时 y<2，所以可取上界 M=2。"
+      ],
+      "exit": "x>3 时 y<2，所以可取上界 M=2。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "认为真数为正就代表方程能取所有正数；忽略量词。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

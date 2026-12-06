@@ -1,0 +1,21 @@
+{
+  "repository": "1998x-stack/math-notes",
+  "commit": "69c60d2ce406d56aac4946983912cec02ac977e2",
+  "topic_count": 1138,
+  "topic_shards": 22,
+  "scope": [
+    "data/topics",
+    "data/taxonomy.json",
+    "data/curricula/shanghai-2026.json",
+    "schemas/topic.schema.json"
+  ],
+  "excluded": [
+    "notes rendering assets",
+    "formula registry",
+    "derived views"
+  ],
+  "skill": {
+    "repository": "1998x-stack/math-html-lesson",
+    "commit": "48832ee9fcc6d0cac97c2a336075f82bbb86e866"
+  }
+}

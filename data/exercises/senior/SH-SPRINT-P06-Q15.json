@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "SH-SPRINT-P06-Q15",
+  "title": "通项最值与前缀和最值",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "functions",
+  "topic_ids": [
+    "SEN-G11-S1-C07-001",
+    "SEN-G11-S1-C07-004",
+    "SUP-SEN-050"
+  ],
+  "topic_link_status": "proposed",
+  "source": {
+    "document": "002_数学冲刺_学生版(1).pdf",
+    "page": 6,
+    "question_number": 15,
+    "exam": "2023届高三数学二模暨秋考模拟",
+    "transcription": "visually checked against supplied PDF; normalized Unicode notation"
+  },
+  "problem": "记 Sₙ 为数列{aₙ}的前n项和，aₙ=n(8−n)，n=1,2,…。A. {aₙ}有最大项且{Sₙ}有最大项；B. {aₙ}有最大项且{Sₙ}有最小项；C. {aₙ}有最小项且{Sₙ}有最大项；D. 两者有最小项。",
+  "answer": "A",
+  "insight": "用配方解决通项自身最值，用差分符号解决前缀和走势。",
+  "misconception": "把通项达到最大的位置当成前n项和的最大位置。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "两类最值",
+      "result": "aₙ 是第n项，Sₙ 是到n为止的累计。",
+      "reason": "aₙ 和 Sₙ 分别表示什么？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "两类最值",
+      "result": "Sₙ−Sₙ₋₁=aₙ，累计变化由通项符号而非大小排序决定。",
+      "reason": "aₙ 和 Sₙ 分别表示什么？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "通项配方",
+      "result": "aₙ=16−(n−4)²。",
+      "reason": "第几项最大？有没有最小项？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "通项配方",
+      "result": "n=4 取最大16；n→∞时 aₙ→−∞，无最小项。",
+      "reason": "第几项最大？有没有最小项？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "累计的增减",
+      "result": "n=1,…,7时 aₙ>0；n=8时 aₙ=0；n≥9时 aₙ<0。",
+      "reason": "哪些 n 会让累计增加或减少？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "累计的增减",
+      "result": "所以 Sₙ 先增，S₇=S₈，随后严格减小。",
+      "reason": "哪些 n 会让累计增加或减少？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "验算与比较",
+      "result": "S₇=S₈=7+12+15+16+15+12+7=84。",
+      "reason": "两个最大值出现在同一处吗？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "验算与比较",
+      "result": "Sₙ=n(n+1)(23−2n)/6→−∞，无最小项。",
+      "reason": "两个最大值出现在同一处吗？"
+    },
+    {
+      "id": "S4.3",
+      "operation": "验算与比较",
+      "result": "两者均有最大项，选 A；最大项位置不同。",
+      "reason": "两个最大值出现在同一处吗？"
+    }
+  ],
+  "verification": "S₇=S₈=7+12+15+16+15+12+7=84。 Sₙ=n(n+1)(23−2n)/6→−∞，无最小项。 两者均有最大项，选 A；最大项位置不同。",
+  "practice": {
+    "problem": "若 aₙ=n(6−n)，求通项最大值和 Sₙ 最大值及其下标。",
+    "solution": [
+      "aₙ=9−(n−3)²，a₃=9最大。",
+      "a₁至a₅为正，a₆=0，之后为负；S₅=S₆=5+8+9+8+5=35。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

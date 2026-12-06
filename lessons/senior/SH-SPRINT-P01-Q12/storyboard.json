@@ -1,0 +1,150 @@
+{
+  "version": "2.5",
+  "title": "圆盘上的绝对值最值",
+  "exercise_id": "SH-SPRINT-P01-Q12",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "分别取两项最大值后相加；忽略同一点须同时满足条件。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "第二项符号",
+      "goal": "第二个绝对值能否直接去掉？",
+      "entry": "题目",
+      "question": "第二个绝对值能否直接去掉？",
+      "visual": "单位圆盘 / m+3n≤√10",
+      "reveal": [
+        "由柯西不等式，m+3n≤√10<6。",
+        "所以 |6−m−3n|=6−m−3n。"
+      ],
+      "exit": "所以 |6−m−3n|=6−m−3n。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "分别取两项最大值后相加；忽略同一点须同时满足条件。",
+      "successCriterion": "所以 |6−m−3n|=6−m−3n。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "拆成两张平面",
+      "goal": "绝对值的两种符号如何合并？",
+      "entry": "第二项符号",
+      "question": "绝对值的两种符号如何合并？",
+      "visual": "2m+n≥2 / 2m+n≤2",
+      "reveal": [
+        "设 F=|2m+n−2|+6−m−3n。",
+        "F=max(4+m−2n, 8−3m−4n)。"
+      ],
+      "exit": "F=max(4+m−2n, 8−3m−4n)。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "分别取两项最大值后相加；忽略同一点须同时满足条件。",
+      "successCriterion": "F=max(4+m−2n, 8−3m−4n)。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "求上界",
+      "goal": "在同一个圆盘中两个线性式能达到多少？",
+      "entry": "拆成两张平面",
+      "question": "在同一个圆盘中两个线性式能达到多少？",
+      "visual": "投影长度≤向量模 / 最大值须给见证",
+      "reveal": [
+        "4+m−2n≤4+√5；8−3m−4n≤8+5=13。",
+        "取(m,n)=(-3/5,-4/5)，后者等号成立，故最大值13。"
+      ],
+      "exit": "取(m,n)=(-3/5,-4/5)，后者等号成立，故最大值13。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "分别取两项最大值后相加；忽略同一点须同时满足条件。",
+      "successCriterion": "取(m,n)=(-3/5,-4/5)，后者等号成立，故最大值13。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "求下界与完整范围",
+      "goal": "怎样保证最低点和中间所有值？",
+      "entry": "求上界",
+      "question": "怎样保证最低点和中间所有值？",
+      "visual": "下界 / 可达 / 连续取遍",
+      "reveal": [
+        "F≥8−3m−4n≥8−5=3。",
+        "取(m,n)=(3/5,4/5)，2m+n=2，原式恰为3。",
+        "圆盘连通且 F 连续；连接两取值点的线段仍在圆盘内，由介值性得[3,13]。"
+      ],
+      "exit": "圆盘连通且 F 连续；连接两取值点的线段仍在圆盘内，由介值性得[3,13]。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "分别取两项最大值后相加；忽略同一点须同时满足条件。",
+      "successCriterion": "圆盘连通且 F 连续；连接两取值点的线段仍在圆盘内，由介值性得[3,13]。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2",
+        "S4.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "求下界与完整范围",
+      "question": "条件不变，将第二项改为 |7−m−3n|，求新范围。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "7−m−3n>0，原式整体增加1。",
+        "同一对极值点仍可取；由连续性，范围为[4,14]。"
+      ],
+      "exit": "同一对极值点仍可取；由连续性，范围为[4,14]。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "分别取两项最大值后相加；忽略同一点须同时满足条件。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

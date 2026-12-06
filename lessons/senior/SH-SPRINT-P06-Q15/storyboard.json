@@ -1,0 +1,150 @@
+{
+  "version": "2.5",
+  "title": "通项最值与前缀和最值",
+  "exercise_id": "SH-SPRINT-P06-Q15",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "把通项达到最大的位置当成前n项和的最大位置。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "两类最值",
+      "goal": "aₙ 和 Sₙ 分别表示什么？",
+      "entry": "题目",
+      "question": "aₙ 和 Sₙ 分别表示什么？",
+      "visual": "单项 aₙ / 累计 Sₙ",
+      "reveal": [
+        "aₙ 是第n项，Sₙ 是到n为止的累计。",
+        "Sₙ−Sₙ₋₁=aₙ，累计变化由通项符号而非大小排序决定。"
+      ],
+      "exit": "Sₙ−Sₙ₋₁=aₙ，累计变化由通项符号而非大小排序决定。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "把通项达到最大的位置当成前n项和的最大位置。",
+      "successCriterion": "Sₙ−Sₙ₋₁=aₙ，累计变化由通项符号而非大小排序决定。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "通项配方",
+      "goal": "第几项最大？有没有最小项？",
+      "entry": "两类最值",
+      "question": "第几项最大？有没有最小项？",
+      "visual": "抛物线顶点 / n=4",
+      "reveal": [
+        "aₙ=16−(n−4)²。",
+        "n=4 取最大16；n→∞时 aₙ→−∞，无最小项。"
+      ],
+      "exit": "n=4 取最大16；n→∞时 aₙ→−∞，无最小项。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "把通项达到最大的位置当成前n项和的最大位置。",
+      "successCriterion": "n=4 取最大16；n→∞时 aₙ→−∞，无最小项。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "累计的增减",
+      "goal": "哪些 n 会让累计增加或减少？",
+      "entry": "通项配方",
+      "question": "哪些 n 会让累计增加或减少？",
+      "visual": "1…7：增 / 8：平 / 9…：减",
+      "reveal": [
+        "n=1,…,7时 aₙ>0；n=8时 aₙ=0；n≥9时 aₙ<0。",
+        "所以 Sₙ 先增，S₇=S₈，随后严格减小。"
+      ],
+      "exit": "所以 Sₙ 先增，S₇=S₈，随后严格减小。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "把通项达到最大的位置当成前n项和的最大位置。",
+      "successCriterion": "所以 Sₙ 先增，S₇=S₈，随后严格减小。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "验算与比较",
+      "goal": "两个最大值出现在同一处吗？",
+      "entry": "累计的增减",
+      "question": "两个最大值出现在同一处吗？",
+      "visual": "a₄最大 / S₇=S₈最大",
+      "reveal": [
+        "S₇=S₈=7+12+15+16+15+12+7=84。",
+        "Sₙ=n(n+1)(23−2n)/6→−∞，无最小项。",
+        "两者均有最大项，选 A；最大项位置不同。"
+      ],
+      "exit": "两者均有最大项，选 A；最大项位置不同。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "把通项达到最大的位置当成前n项和的最大位置。",
+      "successCriterion": "两者均有最大项，选 A；最大项位置不同。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2",
+        "S4.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "验算与比较",
+      "question": "若 aₙ=n(6−n)，求通项最大值和 Sₙ 最大值及其下标。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "aₙ=9−(n−3)²，a₃=9最大。",
+        "a₁至a₅为正，a₆=0，之后为负；S₅=S₆=5+8+9+8+5=35。"
+      ],
+      "exit": "a₁至a₅为正，a₆=0，之后为负；S₅=S₆=5+8+9+8+5=35。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "把通项达到最大的位置当成前n项和的最大位置。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}

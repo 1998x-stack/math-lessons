@@ -1,0 +1,150 @@
+{
+  "version": "2.5",
+  "title": "向量圆轨迹与正交投影",
+  "exercise_id": "SH-SPRINT-P04-Q12",
+  "slides": [
+    {
+      "id": "p1",
+      "title": "题目",
+      "goal": "准确复述题意",
+      "entry": "原始题面",
+      "question": "先独立读题，找出已知条件和所求。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "先说出约束及目标量；不急于代公式。"
+      ],
+      "exit": "先说出约束及目标量；不急于代公式。",
+      "teacher": "请学生圈出已知与所求。",
+      "dependencies": [],
+      "misconception": "混淆两个优化变量；将到无限直线的距离当作到某个固定点的距离。",
+      "successCriterion": "先说出约束及目标量；不急于代公式。",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "lesson"
+    },
+    {
+      "id": "p2",
+      "title": "建立坐标",
+      "goal": "e₁ 与 e₂ 的夹角是什么？",
+      "entry": "题目",
+      "question": "e₁ 与 e₂ 的夹角是什么？",
+      "visual": "e₁ 水平 / e₂ 与之60°",
+      "reveal": [
+        "|e₁−e₂|²=2−2e₁·e₂=1，故数量积1/2，夹角60°。",
+        "取 e₁=(1,0)，e₂=(1/2,√3/2)，记 c=(x,y)。"
+      ],
+      "exit": "取 e₁=(1,0)，e₂=(1/2,√3/2)，记 c=(x,y)。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p1"
+      ],
+      "misconception": "混淆两个优化变量；将到无限直线的距离当作到某个固定点的距离。",
+      "successCriterion": "取 e₁=(1,0)，e₂=(1/2,√3/2)，记 c=(x,y)。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S1.1",
+        "S1.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p3",
+      "title": "向量配方",
+      "goal": "二次约束对应什么几何轨迹？",
+      "entry": "建立坐标",
+      "question": "二次约束对应什么几何轨迹？",
+      "visual": "|c−u|²=r² / r=1/2",
+      "reveal": [
+        "令 u=(2e₁+e₂)/2=(5/4,√3/4)，|u|²=7/4。",
+        "|c−u|²=7/4−3/2=1/4，故圆心 u、半径1/2。"
+      ],
+      "exit": "|c−u|²=7/4−3/2=1/4，故圆心 u、半径1/2。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p2"
+      ],
+      "misconception": "混淆两个优化变量；将到无限直线的距离当作到某个固定点的距离。",
+      "successCriterion": "|c−u|²=7/4−3/2=1/4，故圆心 u、半径1/2。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S2.1",
+        "S2.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p4",
+      "title": "先做内部最小化",
+      "goal": "t 能在整条实轴上变化，最近点在哪？",
+      "entry": "向量配方",
+      "question": "t 能在整条实轴上变化，最近点在哪？",
+      "visual": "垂足(x,0) / 距离 |y|",
+      "reveal": [
+        "|c−te₁|²=(x−t)²+y²；t=x 时最小。",
+        "故 M=|y|，即 c 到 e₁ 所在直线的垂直距离。"
+      ],
+      "exit": "故 M=|y|，即 c 到 e₁ 所在直线的垂直距离。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p3"
+      ],
+      "misconception": "混淆两个优化变量；将到无限直线的距离当作到某个固定点的距离。",
+      "successCriterion": "故 M=|y|，即 c 到 e₁ 所在直线的垂直距离。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S3.1",
+        "S3.2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p5",
+      "title": "再做外部最大化",
+      "goal": "圆上哪个点离水平轴最远？",
+      "entry": "先做内部最小化",
+      "question": "圆上哪个点离水平轴最远？",
+      "visual": "圆心高度 / 加半径",
+      "reveal": [
+        "y∈[√3/4−1/2,√3/4+1/2]。",
+        "圆心纵坐标为正，最大 |y|=√3/4+1/2=(√3+2)/4；上顶点可达。",
+        "将 c=u+(0,1/2) 代回配方，满足原约束。"
+      ],
+      "exit": "将 c=u+(0,1/2) 代回配方，满足原约束。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p4"
+      ],
+      "misconception": "混淆两个优化变量；将到无限直线的距离当作到某个固定点的距离。",
+      "successCriterion": "将 c=u+(0,1/2) 代回配方，满足原约束。",
+      "visualMode": "schematic",
+      "evidence": [
+        "S4.1",
+        "S4.2",
+        "S4.3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "p6",
+      "title": "独立迁移练习",
+      "goal": "独立迁移本题方法",
+      "entry": "再做外部最大化",
+      "question": "将原约束常数3/2改为1，其余不变，求 M 最大值。",
+      "visual": "文字题面，不预示答案",
+      "reveal": [
+        "圆心不变，半径²=7/4−1=3/4。",
+        "最大 |y|=√3/4+√3/2=3√3/4，由上顶点取得。"
+      ],
+      "exit": "最大 |y|=√3/4+√3/2=3√3/4，由上顶点取得。",
+      "teacher": "先让学生预测，再逐步揭晓并解释依据。",
+      "dependencies": [
+        "p5"
+      ],
+      "misconception": "混淆两个优化变量；将到无限直线的距离当作到某个固定点的距离。",
+      "successCriterion": "学生独立得出并复核变式答案",
+      "visualMode": "schematic",
+      "evidence": [],
+      "role": "practice"
+    }
+  ]
+}
