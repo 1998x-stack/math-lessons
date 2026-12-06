@@ -26,7 +26,14 @@ function inspect(story, html=null, options={}) {
   }
   if(options.newDeck && story.slides.at(-1)?.role!=="practice")issues.push("new deck must end with role=practice");
   if(html!==null){
-    const titles=[...html.matchAll(/<section\b[^>]*\bdata-title=["']([^"']+)["']/gi)].map(m=>m[1]);
+    let titles=[...html.matchAll(/<section\b[^>]*\bdata-title=["']([^"']+)["']/gi)].map(m=>m[1]);
+    // Math Sprint dynamic decks contain a frozen JSON lesson object and known renderer.
+    if(!titles.length&&story.renderer==="math-sprint-v29"){
+      const match=html.match(/^const lesson=(\{.*\});$/m);
+      try{const d=JSON.parse(match?.[1]||"null");if(!d||!Array.isArray(d.slides)||!html.includes("section.dataset.role=i===lesson.slides.length-1?'practice':'lesson'")||!html.includes("section.dataset.opening=i===0"))throw Error("renderer contract");
+      titles=d.slides.map(s=>s.title);if(d.slides.at(-1)?.visual!=="practice")issues.push("runtime practice manifest missing");
+      }catch(e){issues.push("invalid dynamic manifest: "+e.message)}
+    }
     if(titles.length!==story.slides.length)issues.push("static HTML slide count differs: "+titles.length+" vs "+story.slides.length);
     else titles.forEach((t,i)=>{if(t!==story.slides[i]?.title)issues.push("static HTML title mismatch at slide "+(i+1))});
   }

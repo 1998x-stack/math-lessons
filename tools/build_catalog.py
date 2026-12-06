@@ -23,6 +23,8 @@ def main():
         story=load(folder/'storyboard.json'); qa=load(folder/'qa.json')
         assert story['exercise_id']==qa['exercise_id']==e['id']
         index.append(dict(id=e['id'],title=e['title'],domain=e['domain'],stage=e['stage'],topic_ids=e['topic_ids'],lesson=html.relative_to(ROOT).as_posix(),exercise=p.relative_to(ROOT).as_posix(),status=qa['status'],source_page=e['source']['page'],question_number=e['source']['question_number'],slides=len(story['slides'])))
+        if e.get('collection_id'):
+            index[-1].update(collection_id=e['collection_id'],source_document=e['source']['document'],exam=e['source']['exam'],method_ids=e.get('method_ids',[]))
     index.sort(key=lambda t:t['id'])
     assert len({x['id'] for x in index})==len(index)
     output(ROOT/'data/lessons.json',index,a.check)

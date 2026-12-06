@@ -15,7 +15,7 @@ lessons=load(r/'data/lessons.json'); eids={x['id'] for x in lessons}; assert len
 for x in lessons:
  e=load(r/x['exercise']); assert e['id']==x['id'] and set(e['topic_ids'])<=ids and e['domain'] in domains
  h=r/x['lesson']; s=h.with_name('storyboard.json'); qa=load(h.with_name('qa.json')); assert qa['exercise_id']==e['id']
- text=h.read_text(encoding='utf-8'); assert 'data-role="practice"' in text and not re.search(r"""<(?:script|link)\b[^>]*(?:src|href)=["']https?://""",text,re.I)
+ text=h.read_text(encoding='utf-8'); assert ('data-role="practice"' in text or (load(s).get('renderer')=='math-sprint-v29' and "section.dataset.role=i===lesson.slides.length-1?'practice':'lesson'" in text)) and not re.search(r"""<(?:script|link)\b[^>]*(?:src|href)=["']https?://""",text,re.I)
  subprocess.run(['node',str(r/'tools/check_storyboard.cjs'),str(s),str(h),'--new-deck'],check=True)
 for p in (r/'data/collections').glob('*.json'):
  c=load(p); assert set(c['exercise_ids'])<=eids

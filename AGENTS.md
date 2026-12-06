@@ -17,3 +17,6 @@ Source exercise ID immutable. Store topic ids as foreign keys. One source exerci
 
 ## Mathematical models
 Read docs/model-architecture.md. Each model must include derivation, conditions, counterexample, recognition signatures, structured links with evidence and an independently solved transfer exercise. Do not treat analogy as equivalence. Preserve topic and exercise IDs; new source excerpts must be visibly distinct from full lesson artifacts. Rebuild with python tools/build_models.py, validate with --check. Draft until independent math and runtime/visual checks complete. Model lab numerical output is a conjecture aid, never proof.
+
+## First-frame V2.9 and classification
+Pin math-html-lesson at 29c8e94e39f04544618faf95b5a2ccb79002c175. New decks: complete problem scene visible at first frame, explicit opening contract, native MathML, Ink, unified shortcuts, final practice. Use document-qualified IDs: SH-SPRINT-* reserved for existing student PDF; SH-TEACHER-SPRINT-Pxx-Qxx for 003 teacher PDF. Use existing stage/domain/topic IDs, optional method_ids from data/models, collection_id and source. Do not duplicate HTML across categories. For dynamic decks use renderer=math-sprint-v29, static validator reads frozen source manifest; browser remains required for actual role/visibility. Keep draft until independent full-deck acceptance.
