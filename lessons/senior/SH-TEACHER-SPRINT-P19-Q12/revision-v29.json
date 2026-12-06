@@ -1,0 +1,40 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P19-Q12",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "b107838625aa00fa9e35e1c67d5ee635542d89e3ef9990a5286d2ed924d07f11",
+  "current_sha256": "a4dfadb8dca9c35926469ad0b399e535878fb51ed6871fb2b2e6a1857d2ec5ce",
+  "author_change": "Retained V2.9 renderer and scene; provenance and full navigation smoke added.",
+  "mathml_explicit_replacements": null,
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "余弦段",
+      "二次段",
+      "x轴",
+      "分界x=a",
+      "空心与实心点"
+    ],
+    "relations": [
+      "左段x<a",
+      "右段x≥a",
+      "x>0内恰6个零点"
+    ],
+    "target": "a的范围",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 54,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}
