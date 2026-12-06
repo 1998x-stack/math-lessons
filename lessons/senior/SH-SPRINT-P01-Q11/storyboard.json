@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "三角形整数正切",
   "exercise_id": "SH-SPRINT-P01-Q11",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "三角形ABC；三个内角A、B、C",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -147,5 +147,20 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "三角形ABC",
+      "三个内角A、B、C"
+    ],
+    "relations": [
+      "三个正切均为整数",
+      "内角和180°"
+    ],
+    "target": "tan A+tan B+tan C",
+    "reason": "题设对象及关系先于结论；角度与边长均为示意，不能由图读出正切。",
+    "answerHidden": true
+  }
 }

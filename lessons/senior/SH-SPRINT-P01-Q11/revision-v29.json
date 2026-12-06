@@ -1,0 +1,36 @@
+{
+  "exercise_id": "SH-SPRINT-P01-Q11",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "cd4141267403aeaa54551e2ae3caa126087576c4662365f6707ec6daa1bc780b",
+  "current_sha256": "23be502198180499d55bba553334d15b6c6e3ffd145d7a24c1d6fcde8cacb3c6",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 7,
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "三角形ABC",
+      "三个内角A、B、C"
+    ],
+    "relations": [
+      "三个正切均为整数",
+      "内角和180°"
+    ],
+    "target": "tan A+tan B+tan C",
+    "reason": "题设对象及关系先于结论；角度与边长均为示意，不能由图读出正切。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 34,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}
