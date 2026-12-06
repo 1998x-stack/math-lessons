@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "CHAT-VECTOR-EXTREMA-Q11",
+  "title": "三点数量积与最值：正四面体、正方体与约束优化",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "vectors",
+  "topic_ids": [
+    "SEN-G11-S1-C08-003",
+    "SEN-G11-S1-C08-001"
+  ],
+  "topic_link_status": "proposed",
+  "method_ids": [
+    "vector-unification",
+    "extremal-boundary",
+    "quadratic-unification"
+  ],
+  "source": {
+    "document": "用户提供的独立题图 image(20261205-043806).png",
+    "page": 1,
+    "question_number": 11,
+    "exam": "原试卷名称未核实；非既有 PDF 题号",
+    "transcription": "直接对照本对话题图；page=1 指单页截图，不代表原试卷页码。"
+  },
+  "problem": "若 P、Q、R 是棱长为 1 的正四面体棱上互不相同的三点，则向量 PQ·QR 的取值范围是______。",
+  "answer": "(−1, 1/4]；单位正方体变式：(−3, 1/4]",
+  "insight": "距离恒等式控制下界，中点平方差控制潜在上界，正交分解控制边界约束下的真实上界。",
+  "misconception": "将直径平方的四分之一直接视为可达最大值；以特殊端点构造代替全局证明；只证上下界而遗漏中间值。",
+  "solution": [
+    {
+      "id": "S01",
+      "operation": "直径",
+      "result": "正四面体 D=1，单位正方体 D=√3",
+      "reason": "棱上点是顶点的凸组合，三角不等式将距离上界归结到顶点"
+    },
+    {
+      "id": "S02",
+      "operation": "三点距离式",
+      "result": "F=(PR²−PQ²−QR²)/2>−D²",
+      "reason": "P 与 R 不重合"
+    },
+    {
+      "id": "S03",
+      "operation": "中点配方",
+      "result": "F=PR²/4−QH²",
+      "reason": "令 w=PH=HR,z=HQ，(w+z)·(w−z)=|w|²−|z|²"
+    },
+    {
+      "id": "S04",
+      "operation": "正四面体取值范围",
+      "result": "(−1,1/4]",
+      "reason": "同棱反向构造负值，同棱中间点 t(1−t) 覆盖正值，等边三角形中线垂直构造零"
+    },
+    {
+      "id": "S05",
+      "operation": "正方体固定端点",
+      "result": "体对角线理论界3/4不可达，固定体对角线时最小损失1/2",
+      "reason": "中心到任一棱距离平方1/2"
+    },
+    {
+      "id": "S06",
+      "operation": "全局上界",
+      "result": "F=(t−x₁)(x₂−t)−y₁y₂−z₁z₂≤1/4",
+      "reason": "Q 所在棱为 x 轴；配方与边界坐标非负；最长棱中点实现"
+    },
+    {
+      "id": "S07",
+      "operation": "正方体完整范围",
+      "result": "(−3,1/4]",
+      "reason": "固定对顶 P,Q，R 沿三段棱，F=−(x+y+z) 覆盖负值；垂直邻棱取零，同棱取正"
+    },
+    {
+      "id": "S08",
+      "operation": "自由坐标推广",
+      "result": "k 个自由坐标的贡献上界 k/4",
+      "reason": "单位立方体逐坐标配方；相应面对角线中点可行"
+    },
+    {
+      "id": "S09",
+      "operation": "长方体迁移",
+      "result": "(−29,4]",
+      "reason": "直径平方29，最长棱4；三段棱连续路径及邻棱零点覆盖"
+    }
+  ],
+  "verification": "三点距离式由向量和的模平方独立推导；中点式由中线定理复核；坐标分解证明全局最大。整数格点穷举仅为旁证：300696 个互异三点组合，最大值 9/36，严格大于−3。",
+  "practice": {
+    "problem": "长方体三组棱长分别为 2、3、4。P、Q、R 是其棱上互不相同的三点。求 PQ⃗·QR⃗ 的取值范围。",
+    "solution": [
+      "提示：直径平方为 2²+3²+4²；根据 Q 所在棱方向分别控制正交分量。",
+      "推导：F>−29；沿 Q 所在棱的正贡献≤棱长²/4≤4，其他两项非正。最长棱的两个端点与中点可取等。",
+      "答案 (−29,4]。固定对顶 P、Q，R 沿三段棱连续走向 P，覆盖负数；垂直邻棱构造零；最长棱内移动 Q 覆盖 (0,4]。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}

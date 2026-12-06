@@ -1,0 +1,748 @@
+{
+  "version": "2.9",
+  "exercise_id": "CHAT-VECTOR-EXTREMA-Q11",
+  "title": "三点数量积与最值：正四面体、正方体与约束优化",
+  "renderer": "vector-extrema-v29",
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "单位正四面体及六条棱",
+      "棱上三点 P、Q、R",
+      "有向线段 PQ、QR"
+    ],
+    "relations": [
+      "六棱长度均为 1",
+      "三点两两不同",
+      "各点属于棱的并集"
+    ],
+    "target": "向量 PQ 与 QR 的数量积的完整取值范围",
+    "reason": "合法三维坐标统一投影，非最优示例；不凭屏幕角度或长度推断结论",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "s01",
+      "title": "三点数量积：正四面体原题",
+      "goal": "读懂原题对象、运动约束、所求",
+      "entry": "高中向量加法与数量积",
+      "question": "在六条棱上移动三个互不相同的点，所求数量积会怎样变化？",
+      "visual": "正四面体六条棱、棱上三点 P/Q/R、箭头 PQ 与 QR；三维坐标统一投影",
+      "reveal": [
+        "学习目标：识别两个等价恒等式；区分理论界与可达界；用正交分解处理边界约束。"
+      ],
+      "exit": "学习目标：识别两个等价恒等式；区分理论界与可达界；用正交分解处理边界约束。",
+      "teacher": "先让学生用语言描述“棱上”限制了什么。",
+      "dependencies": [],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "误认为三个点必须位于不同棱，或者把向量 PQ 与 QP 混淆",
+      "successCriterion": "能够指出 P、Q、R 的允许位置与两个有向向量",
+      "evidence": [
+        "S01"
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "原题：正四面体",
+      "goal": "三点可以怎样移动？题目究竟求什么？",
+      "entry": "三点数量积：正四面体原题",
+      "question": "三点可以怎样移动？题目究竟求什么？",
+      "visual": "tetra",
+      "reveal": [
+        "P、Q、R 可在六条棱上运动，允许取顶点；不要求分居三条棱。",
+        "互不相同意味着 PQ、QR、PR 都大于 0；求范围必须检查端点和中间值。"
+      ],
+      "exit": "互不相同意味着 PQ、QR、PR 都大于 0；求范围必须检查端点和中间值。",
+      "teacher": "问：三点能不能在同一条棱上？",
+      "dependencies": [
+        "s01"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "三点可以怎样移动？题目究竟求什么？",
+      "successCriterion": "问：三点能不能在同一条棱上？",
+      "evidence": [
+        "S01"
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "对比题：正方体",
+      "goal": "只改变几何体，原来的结论还能照搬吗？",
+      "entry": "原题：正四面体",
+      "question": "只改变几何体，原来的结论还能照搬吗？",
+      "visual": "cube",
+      "reveal": [
+        "不变量：目标 F = PQ⃗·QR⃗，三点互异。",
+        "变化量：最大距离、棱的方向以及 Q 的可行集合。"
+      ],
+      "exit": "变化量：最大距离、棱的方向以及 Q 的可行集合。",
+      "teacher": "让学生先猜上界是否随最长线段一起增大。",
+      "dependencies": [
+        "s02"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "只改变几何体，原来的结论还能照搬吗？",
+      "successCriterion": "让学生先猜上界是否随最长线段一起增大。",
+      "evidence": [
+        "S01"
+      ]
+    },
+    {
+      "id": "s04",
+      "title": "先看方向：谁是负号的来源？",
+      "goal": "为什么 PQ⃗·QR⃗ 与 QP⃗·QR⃗ 正好相反？",
+      "entry": "对比题：正方体",
+      "question": "为什么 PQ⃗·QR⃗ 与 QP⃗·QR⃗ 正好相反？",
+      "visual": "direction",
+      "reveal": [
+        "PQ⃗ = −QP⃗，所以 F = −PQ·QR·cos∠PQR（非退化角也可用）。",
+        "Q 在 P、R 之间时 F 为正；P、R 在 Q 同侧共线时 F 为负。"
+      ],
+      "exit": "Q 在 P、R 之间时 F 为正；P、R 在 Q 同侧共线时 F 为负。",
+      "teacher": "提醒：不要把夹角 ∠PQR 直接当作两个目标向量的夹角。",
+      "dependencies": [
+        "s03"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "为什么 PQ⃗·QR⃗ 与 QP⃗·QR⃗ 正好相反？",
+      "successCriterion": "提醒：不要把夹角 ∠PQR 直接当作两个目标向量的夹角。",
+      "evidence": [
+        "S01"
+      ]
+    },
+    {
+      "id": "s05",
+      "title": "直径：几何体的全局距离约束",
+      "goal": "几何体中任意两点的距离为什么不会超过最长顶点连线？",
+      "entry": "先看方向：谁是负号的来源？",
+      "question": "几何体中任意两点的距离为什么不会超过最长顶点连线？",
+      "visual": "diam",
+      "reveal": [
+        "若 X=(1−s)A+sB，则 |XY| ≤ (1−s)|AY|+s|BY| ≤ max(|AY|,|BY|)。",
+        "对 Y 再作同样处理，距离上界归结到顶点；正四面体 D=1，单位正方体 D=√3。"
+      ],
+      "exit": "对 Y 再作同样处理，距离上界归结到顶点；正四面体 D=1，单位正方体 D=√3。",
+      "teacher": "问：为什么正方体直径不是面对角线？",
+      "dependencies": [
+        "s04"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "几何体中任意两点的距离为什么不会超过最长顶点连线？",
+      "successCriterion": "问：为什么正方体直径不是面对角线？",
+      "evidence": [
+        "S01"
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "公式一：从向量加法到距离",
+      "goal": "如何消去难控制的夹角？",
+      "entry": "直径：几何体的全局距离约束",
+      "question": "如何消去难控制的夹角？",
+      "visual": "triangle",
+      "reveal": [
+        "PQ⃗+QR⃗=PR⃗，平方：PR²=PQ²+QR²+2F。",
+        "F = (PR² − PQ² − QR²) / 2这是对任意三点成立的恒等式。"
+      ],
+      "exit": "F = (PR² − PQ² − QR²) / 2这是对任意三点成立的恒等式。",
+      "teacher": "请学生独立展开模平方，检查负号。",
+      "dependencies": [
+        "s05"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "如何消去难控制的夹角？",
+      "successCriterion": "请学生独立展开模平方，检查负号。",
+      "evidence": [
+        "S02"
+      ]
+    },
+    {
+      "id": "s07",
+      "title": "公式一为什么擅长求下界？",
+      "goal": "怎样让一个正项减去两个负项尽量小？",
+      "entry": "公式一：从向量加法到距离",
+      "question": "怎样让一个正项减去两个负项尽量小？",
+      "visual": "terms",
+      "reveal": [
+        "PR²>0，而 PQ²≤D²、QR²≤D²。",
+        "F > (0−D²−D²)/2 = −D²注意这是普遍下界，是否能逼近还需构造。"
+      ],
+      "exit": "F > (0−D²−D²)/2 = −D²注意这是普遍下界，是否能逼近还需构造。",
+      "teacher": "追问：PR=0 会违反什么条件？",
+      "dependencies": [
+        "s06"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "怎样让一个正项减去两个负项尽量小？",
+      "successCriterion": "追问：PR=0 会违反什么条件？",
+      "evidence": [
+        "S02"
+      ]
+    },
+    {
+      "id": "s08",
+      "title": "实验：让负数逼近下界",
+      "goal": "当 R 不断靠近 P 时，三个距离如何联动？",
+      "entry": "公式一为什么擅长求下界？",
+      "question": "当 R 不断靠近 P 时，三个距离如何联动？",
+      "visual": "lower",
+      "reveal": [
+        "取 Q=0、P=1、R=t（0<t<1），则 F=−t。",
+        "t→1 时 F→−1，但 t=1 使 P=R，不合法。对其他几何体必须核查允许的逼近路径。"
+      ],
+      "exit": "t→1 时 F→−1，但 t=1 使 P=R，不合法。对其他几何体必须核查允许的逼近路径。",
+      "teacher": "先预测，再移动滑块；讨论下确界与最小值的区别。",
+      "dependencies": [
+        "s07"
+      ],
+      "role": "lesson",
+      "visualMode": "exact",
+      "misconception": "当 R 不断靠近 P 时，三个距离如何联动？",
+      "successCriterion": "先预测，再移动滑块；讨论下确界与最小值的区别。",
+      "evidence": [
+        "S02"
+      ]
+    },
+    {
+      "id": "s09",
+      "title": "公式一求上界：一个不够紧的估计",
+      "goal": "直接把两个负项都扔掉会发生什么？",
+      "entry": "实验：让负数逼近下界",
+      "question": "直接把两个负项都扔掉会发生什么？",
+      "visual": "triangle",
+      "reveal": [
+        "粗界 F≤D²/2；但若 PR=D>0，不可能同时有 PQ=QR=0。",
+        "三角不等式 PQ+QR≥PR，故 PQ²+QR²≥PR²/2；由此可以改进到 F≤D²/4。"
+      ],
+      "exit": "三角不等式 PQ+QR≥PR，故 PQ²+QR²≥PR²/2；由此可以改进到 F≤D²/4。",
+      "teacher": "让学生说出三个距离并不独立。",
+      "dependencies": [
+        "s08"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "直接把两个负项都扔掉会发生什么？",
+      "successCriterion": "让学生说出三个距离并不独立。",
+      "evidence": [
+        "S02"
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "公式二：为什么要构造中点？",
+      "goal": "有了中点 H，两个向量可以怎样写成和与差？",
+      "entry": "公式一求上界：一个不够紧的估计",
+      "question": "有了中点 H，两个向量可以怎样写成和与差？",
+      "visual": "triangle",
+      "reveal": [
+        "PQ⃗=w⃗+z⃗，QR⃗=w⃗−z⃗。",
+        "F = |w⃗|² − |z⃗|² = PR²/4 − QH²交叉项相互抵消。"
+      ],
+      "exit": "F = |w⃗|² − |z⃗|² = PR²/4 − QH²交叉项相互抵消。",
+      "teacher": "请学生检查 QR 的方向，为什么是减 z？",
+      "dependencies": [
+        "s09"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "有了中点 H，两个向量可以怎样写成和与差？",
+      "successCriterion": "请学生检查 QR 的方向，为什么是减 z？",
+      "evidence": [
+        "S02"
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "两式其实是同一个恒等式",
+      "goal": "能否不用向量配方，从公式一直接得到公式二？",
+      "entry": "公式二：为什么要构造中点？",
+      "question": "能否不用向量配方，从公式一直接得到公式二？",
+      "visual": "triangle",
+      "reveal": [
+        "PQ²+QR²=2QH²+PR²/2。",
+        "代入公式一：F=[PR²−(2QH²+PR²/2)]/2=PR²/4−QH²。"
+      ],
+      "exit": "代入公式一：F=[PR²−(2QH²+PR²/2)]/2=PR²/4−QH²。",
+      "teacher": "强调两个公式没有不同的成立条件。",
+      "dependencies": [
+        "s10"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "能否不用向量配方，从公式一直接得到公式二？",
+      "successCriterion": "强调两个公式没有不同的成立条件。",
+      "evidence": [
+        "S03"
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "固定 P、R：距离越小，数量积越大",
+      "goal": "当 PR 固定时，移动 Q 会怎样改变 F？",
+      "entry": "两式其实是同一个恒等式",
+      "question": "当 PR 固定时，移动 Q 会怎样改变 F？",
+      "visual": "midlab",
+      "reveal": [
+        "F=1−QH²，最大值在 Q=H（若可行）。",
+        "固定端点时，求最大就是找离 H 最近的可行 Q；求最小就是找最远的可行 Q。若最近点被排除，只能讨论上确界。"
+      ],
+      "exit": "固定端点时，求最大就是找离 H 最近的可行 Q；求最小就是找最远的可行 Q。若最近点被排除，只能讨论上确界。",
+      "teacher": "先猜图像的峰值位置；比较距离加倍后的损失。",
+      "dependencies": [
+        "s11"
+      ],
+      "role": "lesson",
+      "visualMode": "exact",
+      "misconception": "当 PR 固定时，移动 Q 会怎样改变 F？",
+      "successCriterion": "先猜图像的峰值位置；比较距离加倍后的损失。",
+      "evidence": [
+        "S03"
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "上界与取等条件必须分开",
+      "goal": "从 F≤PR²/4≤D²/4 得到的是什么？",
+      "entry": "固定 P、R：距离越小，数量积越大",
+      "question": "从 F≤PR²/4≤D²/4 得到的是什么？",
+      "visual": "gates",
+      "reveal": [
+        "要取到 D²/4，必须同时满足 PR=D 与 Q=H。",
+        "若最长线段中点不在 Q 的可行集合，不能直接写最大值；需继续优化，且一般还要区分上确界与最大值。"
+      ],
+      "exit": "若最长线段中点不在 Q 的可行集合，不能直接写最大值；需继续优化，且一般还要区分上确界与最大值。",
+      "teacher": "请学生用“同时”复述取等条件。",
+      "dependencies": [
+        "s12"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "从 F≤PR²/4≤D²/4 得到的是什么？",
+      "successCriterion": "请学生用“同时”复述取等条件。",
+      "evidence": [
+        "S03"
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "正四面体：先求严格下界",
+      "goal": "怎样构造可以逼近 −1 的点？",
+      "entry": "上界与取等条件必须分开",
+      "question": "怎样构造可以逼近 −1 的点？",
+      "visual": "tetra",
+      "reveal": [
+        "F>−1，因为 PR²>0，PQ²、QR²≤1。",
+        "取 Q=A，P=B，R 沿 AB 从 A 向 B 移动（不含端点），令 AR=t，则 F=−t，覆盖 (−1,0)。"
+      ],
+      "exit": "取 Q=A，P=B，R 沿 AB 从 A 向 B 移动（不含端点），令 AR=t，则 F=−t，覆盖 (−1,0)。",
+      "teacher": "问：R=B 时为什么不能纳入？",
+      "dependencies": [
+        "s13"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "怎样构造可以逼近 −1 的点？",
+      "successCriterion": "问：R=B 时为什么不能纳入？",
+      "evidence": [
+        "S04"
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "正四面体：上界是否可达？",
+      "goal": "最长线段的中点在不在棱上？",
+      "entry": "正四面体：先求严格下界",
+      "question": "最长线段的中点在不在棱上？",
+      "visual": "tetra",
+      "reveal": [
+        "F≤PR²/4≤1/4。",
+        "取 P=A、R=B、Q 为 AB 中点，PQ=QR=1/2 且同向，故 F=1/4。"
+      ],
+      "exit": "取 P=A、R=B、Q 为 AB 中点，PQ=QR=1/2 且同向，故 F=1/4。",
+      "teacher": "让学生先画可行的取等构型再揭晓。",
+      "dependencies": [
+        "s14"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "最长线段的中点在不在棱上？",
+      "successCriterion": "让学生先画可行的取等构型再揭晓。",
+      "evidence": [
+        "S04"
+      ]
+    },
+    {
+      "id": "s16",
+      "title": "正四面体：范围不能只写两个端点",
+      "goal": "负数、零、正数都可以取到吗？",
+      "entry": "正四面体：上界是否可达？",
+      "question": "负数、零、正数都可以取到吗？",
+      "visual": "range",
+      "reveal": [
+        "负数：上一页下界构造 F=−t。零：Q 为 AB 中点，P=A，R=C，CQ⊥AB。",
+        "正数：P=A、R=B、AQ=t∈(0,1)，F=t(1−t)∈(0,1/4]。",
+        "完整范围： (−1, 1/4]"
+      ],
+      "exit": "完整范围： (−1, 1/4]",
+      "teacher": "区间端点为什么一开一闭？",
+      "dependencies": [
+        "s15"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "负数、零、正数都可以取到吗？",
+      "successCriterion": "区间端点为什么一开一闭？",
+      "evidence": [
+        "S04"
+      ]
+    },
+    {
+      "id": "s17",
+      "title": "正方体：最长线段带来怎样的粗界？",
+      "goal": "把 D=√3 代入中点公式，能否直接写出最大值？",
+      "entry": "正四面体：范围不能只写两个端点",
+      "question": "把 D=√3 代入中点公式，能否直接写出最大值？",
+      "visual": "cube",
+      "reveal": [
+        "F≤3/4，但取等要求 Q 位于体对角线中点 H，即正方体中心。",
+        "H 不在棱上；3/4 不可取到。仅凭不可取到仍未证明真实最大值是多少。"
+      ],
+      "exit": "H 不在棱上；3/4 不可取到。仅凭不可取到仍未证明真实最大值是多少。",
+      "teacher": "请学生指出“中点不可行”与“上界错误”的区别。",
+      "dependencies": [
+        "s16"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "把 D=√3 代入中点公式，能否直接写出最大值？",
+      "successCriterion": "请学生指出“中点不可行”与“上界错误”的区别。",
+      "evidence": [
+        "S05"
+      ]
+    },
+    {
+      "id": "s18",
+      "title": "固定端点实验：棱、面对角线、体对角线",
+      "goal": "端点越远，固定端点下的最大值一定越大吗？",
+      "entry": "正方体：最长线段带来怎样的粗界？",
+      "question": "端点越远，固定端点下的最大值一定越大吗？",
+      "visual": "cubeCases",
+      "reveal": [
+        "三种情况 PR²/4 分别为 1/4、1/2、3/4；最近中点损失分别为 0、1/4、1/2。",
+        "三种固定端点构造的最优值都为 1/4；这只是候选构造，不能代替全局上界证明。"
+      ],
+      "exit": "三种固定端点构造的最优值都为 1/4；这只是候选构造，不能代替全局上界证明。",
+      "teacher": "切换端点，先让学生比较潜在收益与损失。",
+      "dependencies": [
+        "s17"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "端点越远，固定端点下的最大值一定越大吗？",
+      "successCriterion": "切换端点，先让学生比较潜在收益与损失。",
+      "evidence": [
+        "S05"
+      ]
+    },
+    {
+      "id": "s19",
+      "title": "固定体对角线：求最近棱点",
+      "goal": "如何准确计算正方体中心到棱的距离？",
+      "entry": "固定端点实验：棱、面对角线、体对角线",
+      "question": "如何准确计算正方体中心到棱的距离？",
+      "visual": "cube",
+      "reveal": [
+        "QH²=(t−1/2)²+1/4+1/4 ≥1/2。",
+        "F=3/4−QH²≤1/4；t=1/2 合法，取等。对所有棱由对称性同理。"
+      ],
+      "exit": "F=3/4−QH²≤1/4；t=1/2 合法，取等。对所有棱由对称性同理。",
+      "teacher": "用坐标勾股验证距离，不测量屏幕线段。",
+      "dependencies": [
+        "s18"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "如何准确计算正方体中心到棱的距离？",
+      "successCriterion": "用坐标勾股验证距离，不测量屏幕线段。",
+      "evidence": [
+        "S05"
+      ]
+    },
+    {
+      "id": "s20",
+      "title": "为什么三个构造还不能证明全局最大？",
+      "goal": "P、R 如果位于棱的内部，会不会产生更大的数量积？",
+      "entry": "固定体对角线：求最近棱点",
+      "question": "P、R 如果位于棱的内部，会不会产生更大的数量积？",
+      "visual": "cube",
+      "reveal": [
+        "特殊例子只能证明 1/4 可以达到，不能证明所有点都不超过 1/4。",
+        "需要对任意 P、Q、R 建立统一不等式。接下来固定 Q 所在棱，而不固定 P、R。"
+      ],
+      "exit": "需要对任意 P、Q、R 建立统一不等式。接下来固定 Q 所在棱，而不固定 P、R。",
+      "teacher": "追问：举例证明可达与证明上界，逻辑上差在哪里？",
+      "dependencies": [
+        "s19"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "P、R 如果位于棱的内部，会不会产生更大的数量积？",
+      "successCriterion": "追问：举例证明可达与证明上界，逻辑上差在哪里？",
+      "evidence": [
+        "S05"
+      ]
+    },
+    {
+      "id": "s21",
+      "title": "先降到二维：边界的方向效应",
+      "goal": "Q 在正方形底边时，两个向量的竖直分量方向如何？",
+      "entry": "为什么三个构造还不能证明全局最大？",
+      "question": "Q 在正方形底边时，两个向量的竖直分量方向如何？",
+      "visual": "projection",
+      "reveal": [
+        "PQ⃗ 的竖直分量向下，QR⃗ 的竖直分量向上（或为零）。",
+        "F=P′Q⃗·QR′⃗−PP′·RR′；沿边方向可能为正，垂直方向只能非正。"
+      ],
+      "exit": "F=P′Q⃗·QR′⃗−PP′·RR′；沿边方向可能为正，垂直方向只能非正。",
+      "teacher": "让学生分辨标量距离乘积与有向分量的符号。",
+      "dependencies": [
+        "s20"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "Q 在正方形底边时，两个向量的竖直分量方向如何？",
+      "successCriterion": "让学生分辨标量距离乘积与有向分量的符号。",
+      "evidence": [
+        "S06"
+      ]
+    },
+    {
+      "id": "s22",
+      "title": "正方体：选择与 Q 所在棱对齐的坐标系",
+      "goal": "怎样建系才能直接利用“Q 在棱上”？",
+      "entry": "先降到二维：边界的方向效应",
+      "question": "怎样建系才能直接利用“Q 在棱上”？",
+      "visual": "cube",
+      "reveal": [
+        "Q=(t,0,0)，0≤t≤1；P=(x₁,y₁,z₁)，R=(x₂,y₂,z₂)。",
+        "所有 P、R 坐标属于 [0,1]。证明甚至可允许它们在整个立方体内，因此覆盖原题棱上限制。"
+      ],
+      "exit": "所有 P、R 坐标属于 [0,1]。证明甚至可允许它们在整个立方体内，因此覆盖原题棱上限制。",
+      "teacher": "请学生解释为什么无需分类十二条棱。",
+      "dependencies": [
+        "s21"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "怎样建系才能直接利用“Q 在棱上”？",
+      "successCriterion": "请学生解释为什么无需分类十二条棱。",
+      "evidence": [
+        "S06"
+      ]
+    },
+    {
+      "id": "s23",
+      "title": "正交分解：三个方向分别记账",
+      "goal": "哪一项可能为正，哪两项一定不为正？",
+      "entry": "正方体：选择与 Q 所在棱对齐的坐标系",
+      "question": "哪一项可能为正，哪两项一定不为正？",
+      "visual": "axisTerms",
+      "reveal": [
+        "PQ⃗=(t−x₁,−y₁,−z₁)，QR⃗=(x₂−t,y₂,z₂)。",
+        "F=(t−x₁)(x₂−t)−y₁y₂−z₁z₂后两项 ≤0，因为各坐标非负。"
+      ],
+      "exit": "F=(t−x₁)(x₂−t)−y₁y₂−z₁z₂后两项 ≤0，因为各坐标非负。",
+      "teacher": "问：如果 Q 在内部，为什么后两项不再必然非正？",
+      "dependencies": [
+        "s22"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "哪一项可能为正，哪两项一定不为正？",
+      "successCriterion": "问：如果 Q 在内部，为什么后两项不再必然非正？",
+      "evidence": [
+        "S06"
+      ]
+    },
+    {
+      "id": "s24",
+      "title": "一维配方：沿棱的贡献至多 1/4",
+      "goal": "剩下的 (t−x₁)(x₂−t) 如何控制？",
+      "entry": "正交分解：三个方向分别记账",
+      "question": "剩下的 (t−x₁)(x₂−t) 如何控制？",
+      "visual": "onedim",
+      "reveal": [
+        "(t−x₁)(x₂−t)=(x₂−x₁)²/4−(t−m)²。",
+        "|x₂−x₁|≤1，因此该项≤1/4；其余两项非正，所以全局 F≤1/4。",
+        "取 P=(0,0,0)、R=(1,0,0)、Q=(1/2,0,0) 即取等。"
+      ],
+      "exit": "取 P=(0,0,0)、R=(1,0,0)、Q=(1/2,0,0) 即取等。",
+      "teacher": "实验固定 x₁=0.2、x₂=0.9；再讨论全局取等。",
+      "dependencies": [
+        "s23"
+      ],
+      "role": "lesson",
+      "visualMode": "exact",
+      "misconception": "剩下的 (t−x₁)(x₂−t) 如何控制？",
+      "successCriterion": "实验固定 x₁=0.2、x₂=0.9；再讨论全局取等。",
+      "evidence": [
+        "S06"
+      ]
+    },
+    {
+      "id": "s25",
+      "title": "同一中点公式：为什么分方向有效？",
+      "goal": "正交分解与中点配方是两种毫无联系的方法吗？",
+      "entry": "一维配方：沿棱的贡献至多 1/4",
+      "question": "正交分解与中点配方是两种毫无联系的方法吗？",
+      "visual": "decomp",
+      "reveal": [
+        "x 方向：(x₂−x₁)²/4−[t−(x₁+x₂)/2]²≤1/4。",
+        "y 方向：[(y₂−y₁)²−(y₂+y₁)²]/4=−y₁y₂≤0；z 同理。",
+        "所以正交分解把“潜在收益−损失”进一步拆开，得到可统一控制的上界。"
+      ],
+      "exit": "所以正交分解把“潜在收益−损失”进一步拆开，得到可统一控制的上界。",
+      "teacher": "让学生自己推导 y 项平方差。",
+      "dependencies": [
+        "s24"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "正交分解与中点配方是两种毫无联系的方法吗？",
+      "successCriterion": "让学生自己推导 y 项平方差。",
+      "evidence": [
+        "S06"
+      ]
+    },
+    {
+      "id": "s26",
+      "title": "正方体：严格下界与完整负数区间",
+      "goal": "怎样让数量积从接近 0 一直走到接近 −3？",
+      "entry": "同一中点公式：为什么分方向有效？",
+      "question": "怎样让数量积从接近 0 一直走到接近 −3？",
+      "visual": "cubePath",
+      "reveal": [
+        "公式一：F>(0−3−3)/2=−3。",
+        "沿路径 R=(u,0,0)、(1,u,0)、(1,1,u)，F=−(x_R+y_R+z_R)，连续覆盖 (−3,0)。"
+      ],
+      "exit": "沿路径 R=(u,0,0)、(1,u,0)、(1,1,u)，F=−(x_R+y_R+z_R)，连续覆盖 (−3,0)。",
+      "teacher": "移动 R，核对三个区段接头处的值。",
+      "dependencies": [
+        "s25"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "怎样让数量积从接近 0 一直走到接近 −3？",
+      "successCriterion": "移动 R，核对三个区段接头处的值。",
+      "evidence": [
+        "S07"
+      ]
+    },
+    {
+      "id": "s27",
+      "title": "正方体：合并所有可达值",
+      "goal": "为什么完整范围不是只知道上下界？",
+      "entry": "正方体：严格下界与完整负数区间",
+      "question": "为什么完整范围不是只知道上下界？",
+      "visual": "range",
+      "reveal": [
+        "零：Q 为顶点，P、R 位于两条互相垂直的邻棱。",
+        "正数：同一条棱上令 P、R 是端点、Q 在内部，F=t(1−t)，覆盖 (0,1/4]。",
+        "完整范围： (−3, 1/4]"
+      ],
+      "exit": "完整范围： (−3, 1/4]",
+      "teacher": "让学生不看答案复述三个构造。",
+      "dependencies": [
+        "s26"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "为什么完整范围不是只知道上下界？",
+      "successCriterion": "让学生不看答案复述三个构造。",
+      "evidence": [
+        "S07"
+      ]
+    },
+    {
+      "id": "s28",
+      "title": "自由度实验：边界、表面与内部",
+      "goal": "为什么每多一个自由坐标，上界增加 1/4？",
+      "entry": "正方体：合并所有可达值",
+      "question": "为什么每多一个自由坐标，上界增加 1/4？",
+      "visual": "freedom",
+      "reveal": [
+        "若 Q 在棱上，两个坐标固定为 0 或 1；若在表面，一个固定；在整个立方体内（含边界）三个都可变。",
+        "每自由坐标最多贡献 1/4（第 23–25 页证明可推广）。取各维数面对角线端点与中点，得到最大值 1/4、1/2、3/4。"
+      ],
+      "exit": "每自由坐标最多贡献 1/4（第 23–25 页证明可推广）。取各维数面对角线端点与中点，得到最大值 1/4、1/2、3/4。",
+      "teacher": "选择自由度，改变 t；强调这不是任意几何体的维数定理。",
+      "dependencies": [
+        "s27"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "为什么每多一个自由坐标，上界增加 1/4？",
+      "successCriterion": "选择自由度，改变 t；强调这不是任意几何体的维数定理。",
+      "evidence": [
+        "S08"
+      ]
+    },
+    {
+      "id": "s29",
+      "title": "方法选择：恒等式没有界限，取等有条件",
+      "goal": "面对一道新的三点数量积题，先选择哪种表达？",
+      "entry": "自由度实验：边界、表面与内部",
+      "question": "面对一道新的三点数量积题，先选择哪种表达？",
+      "visual": "decision",
+      "reveal": [
+        "求下界：优先三点距离式，检查直径及逼近路径。求上界：优先中点式，检查最长线段中点是否可行。",
+        "取等受阻：固定 P、R 求最近可行 Q，或利用边界方向正交分解证明全局界。",
+        "最后检查可达性、端点开闭和连续覆盖；两式都可用于上下界，不能机械套用。"
+      ],
+      "exit": "最后检查可达性、端点开闭和连续覆盖；两式都可用于上下界，不能机械套用。",
+      "teacher": "请学生解释“选择公式”不是“选择成立条件”。",
+      "dependencies": [
+        "s28"
+      ],
+      "role": "lesson",
+      "visualMode": "schematic",
+      "misconception": "面对一道新的三点数量积题，先选择哪种表达？",
+      "successCriterion": "请学生解释“选择公式”不是“选择成立条件”。",
+      "evidence": [
+        "S08"
+      ]
+    },
+    {
+      "id": "s30",
+      "title": "迁移练习：长方体棱上的三点",
+      "goal": "独立完成：先求界，再证明可达与覆盖。",
+      "entry": "方法选择：恒等式没有界限，取等有条件",
+      "question": "独立完成：先求界，再证明可达与覆盖。",
+      "visual": "practice",
+      "reveal": [
+        "提示：直径平方为 2²+3²+4²；根据 Q 所在棱方向分别控制正交分量。",
+        "推导：F>−29；沿 Q 所在棱的正贡献≤棱长²/4≤4，其他两项非正。最长棱的两个端点与中点可取等。",
+        "答案 (−29,4]。固定对顶 P、Q，R 沿三段棱连续走向 P，覆盖负数；垂直邻棱构造零；最长棱内移动 Q 覆盖 (0,4]。"
+      ],
+      "exit": "答案 (−29,4]。固定对顶 P、Q，R 沿三段棱连续走向 P，覆盖负数；垂直邻棱构造零；最长棱内移动 Q 覆盖 (0,4]。",
+      "teacher": "建议独立完成后再逐步揭晓；要求说明为什么 29/4 不是最大值。",
+      "dependencies": [
+        "s29"
+      ],
+      "role": "practice",
+      "visualMode": "schematic",
+      "misconception": "独立完成：先求界，再证明可达与覆盖。",
+      "successCriterion": "建议独立完成后再逐步揭晓；要求说明为什么 29/4 不是最大值。",
+      "evidence": [
+        "S09"
+      ]
+    }
+  ]
+}

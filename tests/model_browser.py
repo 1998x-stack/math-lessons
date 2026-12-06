@@ -60,4 +60,7 @@ def run():
    page.close()
   browser.close()
  print('10 model labs × 2 viewports, navigation, reset, boundary controls, practice disclosure, no runtime errors or network requests')
-if __name__=='__main__': run()
+if __name__=='__main__':
+ run()
+ from vector_lesson_browser import run as vector_lesson_run
+ vector_lesson_run()

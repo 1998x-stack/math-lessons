@@ -34,6 +34,13 @@ function inspect(story, html=null, options={}) {
       titles=d.slides.map(s=>s.title);if(d.slides.at(-1)?.visual!=="practice")issues.push("runtime practice manifest missing");
       }catch(e){issues.push("invalid dynamic manifest: "+e.message)}
     }
+    if(!titles.length&&story.renderer==="vector-extrema-v29"){
+      try{const match=html.match(/const slidesData=(\[.*?\]);\s*const richData=/s);const d=JSON.parse(match?.[1]||"null");
+        if(!Array.isArray(d)||!html.includes("sec.dataset.role=s.role")||!html.includes("sec.dataset.opening=String(i===0)")||!html.includes("vis.dataset.openingScene='true'")||d.at(-1)?.role!=="practice")throw Error("renderer contract");
+        const o=story.opening;if(!o||o.visualRequired!==true||o.answerHidden!==true||!o.objects?.length||!o.relations?.length||!o.target||!o.reason)throw Error("opening contract");
+        titles=d.map(s=>s.title);
+      }catch(e){issues.push("invalid vector dynamic manifest: "+e.message)}
+    }
     if(titles.length!==story.slides.length)issues.push("static HTML slide count differs: "+titles.length+" vs "+story.slides.length);
     else titles.forEach((t,i)=>{if(t!==story.slides[i]?.title)issues.push("static HTML title mismatch at slide "+(i+1))});
   }

@@ -1,5 +1,21 @@
 [
   {
+    "id": "CHAT-VECTOR-EXTREMA-Q11",
+    "title": "三点数量积与最值：正四面体、正方体与约束优化",
+    "domain": "vectors",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G11-S1-C08-003",
+      "SEN-G11-S1-C08-001"
+    ],
+    "lesson": "lessons/senior/CHAT-VECTOR-EXTREMA-Q11/lesson.html",
+    "exercise": "data/exercises/senior/CHAT-VECTOR-EXTREMA-Q11.json",
+    "status": "draft",
+    "source_page": 1,
+    "question_number": 11,
+    "slides": 30
+  },
+  {
     "id": "SH-SPRINT-P01-Q11",
     "title": "三角形整数正切",
     "domain": "trigonometry",
