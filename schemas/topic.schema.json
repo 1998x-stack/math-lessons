@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://1998x-stack.github.io/math-notes/schemas/topic.schema.json",
+  "title": "Math Notes topic v2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "title",
+    "title_en",
+    "stage",
+    "grade",
+    "grade_label",
+    "term",
+    "term_label",
+    "chapter",
+    "unit",
+    "kind",
+    "domain",
+    "classification_status",
+    "description",
+    "formulas",
+    "related_terms",
+    "aliases",
+    "related_topic_ids",
+    "prerequisite_ids",
+    "successor_ids",
+    "prerequisite_candidates",
+    "dependency_status",
+    "source",
+    "math_review_status",
+    "legacy_manim_elements",
+    "notes_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9-]{1,100}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title_en": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stage": {
+      "enum": [
+        "primary",
+        "junior",
+        "senior",
+        "cross-level"
+      ]
+    },
+    "grade": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 12
+    },
+    "grade_label": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "term": {
+      "enum": [
+        1,
+        2,
+        null
+      ]
+    },
+    "term_label": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "chapter": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "curriculum",
+        "olympiad",
+        "a_level",
+        "exploration",
+        "supplement"
+      ]
+    },
+    "domain": {
+      "type": "string"
+    },
+    "classification_status": {
+      "enum": [
+        "proposed",
+        "reviewed"
+      ]
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dependency_status": {
+      "enum": [
+        "unreviewed",
+        "editorial_proposal",
+        "reviewed"
+      ]
+    },
+    "math_review_status": {
+      "enum": [
+        "not_reviewed",
+        "reviewed"
+      ]
+    },
+    "notes_status": {
+      "const": "pending"
+    },
+    "prerequisite_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "term": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "repo",
+        "commit",
+        "path",
+        "url",
+        "kind",
+        "state"
+      ],
+      "properties": {
+        "repo": {
+          "type": "string"
+        },
+        "commit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "path": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "row": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "kind": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string"
+        },
+        "topic_directory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description_origin": {
+          "enum": [
+            "editorial_outline"
+          ]
+        },
+        "original_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "outline_status": {
+          "enum": [
+            "proposed",
+            "reviewed"
+          ]
+        }
+      }
+    },
+    "formulas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_terms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_topic_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "prerequisite_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "successor_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "legacy_manim_elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

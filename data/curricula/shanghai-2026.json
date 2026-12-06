@@ -1,0 +1,962 @@
+{
+  "schema_version": 1,
+  "scope": "Shanghai 5-4 current adoption research; all textbook mappings are candidate, not verified per lesson",
+  "checked_on": "2026-12-03",
+  "policy_sources": [
+    {
+      "url": "https://edu.sh.gov.cn/xxgk2_zdgz_jcjy_04/20260810/339e915d906842caaf98736d562df96a.html",
+      "kind": "official_notice",
+      "note": "2026 fall selection notice, not exact school or TOC confirmation"
+    },
+    {
+      "url": "https://edu.sh.gov.cn/cmsres/7a/7aed3909441a4c849d5d78b8d914f4fb/00e155989221056fb74efd6f967939f0.pdf",
+      "kind": "official_local_materials_attachment",
+      "note": "PDF physical pages 4 and 6 inspected; exercise and teacher books distinct from student texts, pending items not approved"
+    },
+    {
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202408/W020240805496325238752.pdf",
+      "kind": "official_national_catalog_index",
+      "note": "search-index evidence only; PDF original inaccessible in this session"
+    }
+  ],
+  "books": [
+    {
+      "id": "SH54-G01-S1",
+      "stage": "primary",
+      "grade": 1,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 1年级上册",
+      "publisher": "上海教育出版社",
+      "edition": "2024/2025 revision; secondary sources differ in dating",
+      "isbn": "9787572027574",
+      "source_urls": [
+        "https://keben.app/book/0387",
+        "https://prettylifetime.cn/syllabus/grade1-syllabus/index.html"
+      ],
+      "toc_status": "secondary_toc_candidate",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": [
+        {
+          "number": 1,
+          "topic": "入学数学准备"
+        },
+        {
+          "number": 2,
+          "topic": "图形认识"
+        },
+        {
+          "number": 3,
+          "topic": "10以内数"
+        },
+        {
+          "number": 4,
+          "topic": "10以内加减"
+        },
+        {
+          "number": 5,
+          "topic": "20以内数"
+        },
+        {
+          "number": 6,
+          "topic": "20以内加减（一）"
+        },
+        {
+          "number": 7,
+          "topic": "复习"
+        }
+      ]
+    },
+    {
+      "id": "SH54-G01-S2",
+      "stage": "primary",
+      "grade": 1,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 1年级下册",
+      "publisher": "上海教育出版社",
+      "edition": "2024/2025 revision; secondary sources differ in dating",
+      "isbn": "9787572032417",
+      "source_urls": [
+        "https://keben.app/book/0388",
+        "https://prettylifetime.cn/syllabus/grade1-syllabus/index.html"
+      ],
+      "toc_status": "secondary_toc_candidate",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": [
+        {
+          "number": 1,
+          "topic": "20以内加减（二）"
+        },
+        {
+          "number": 2,
+          "topic": "100以内数"
+        },
+        {
+          "number": 3,
+          "topic": "时间初步"
+        },
+        {
+          "number": 4,
+          "topic": "100以内加减（一）"
+        },
+        {
+          "number": 5,
+          "topic": "长度比较与测量"
+        },
+        {
+          "number": 6,
+          "topic": "身体测量实践"
+        },
+        {
+          "number": 7,
+          "topic": "数学广场"
+        },
+        {
+          "number": 8,
+          "topic": "复习"
+        }
+      ]
+    },
+    {
+      "id": "SH54-G02-S1",
+      "stage": "primary",
+      "grade": 2,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 2年级上册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G02-S2",
+      "stage": "primary",
+      "grade": 2,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 2年级下册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G03-S1",
+      "stage": "primary",
+      "grade": 3,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 3年级上册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G03-S2",
+      "stage": "primary",
+      "grade": 3,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 3年级下册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G04-S1",
+      "stage": "primary",
+      "grade": 4,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 4年级上册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G04-S2",
+      "stage": "primary",
+      "grade": 4,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 4年级下册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G05-S1",
+      "stage": "primary",
+      "grade": 5,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 5年级上册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G05-S2",
+      "stage": "primary",
+      "grade": 5,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 5年级下册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G06-S1",
+      "stage": "junior",
+      "grade": 6,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 6年级上册",
+      "publisher": "上海教育出版社",
+      "edition": "2024-07 (reported)",
+      "isbn": "9787572028250",
+      "source_urls": [
+        "https://www.zhihailib.com/book/259472",
+        "https://keben.app/book/0537"
+      ],
+      "toc_status": "secondary_toc_candidate",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": [
+        {
+          "number": 1,
+          "topic": "有理数"
+        },
+        {
+          "number": 2,
+          "topic": "简单代数式"
+        },
+        {
+          "number": 3,
+          "topic": "一元一次方程"
+        },
+        {
+          "number": 4,
+          "topic": "线段与角"
+        }
+      ]
+    },
+    {
+      "id": "SH54-G06-S2",
+      "stage": "junior",
+      "grade": 6,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 6年级下册",
+      "publisher": "上海教育出版社",
+      "edition": "2024-12 (reported)",
+      "isbn": "9787572032103",
+      "source_urls": [
+        "https://www.zhihailib.com/book/259075",
+        "https://keben.app/book/0538"
+      ],
+      "toc_status": "book_identified_toc_missing",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G07-S1",
+      "stage": "junior",
+      "grade": 7,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 7年级上册",
+      "publisher": "上海教育出版社",
+      "edition": "2022-standard revision; print date pending",
+      "isbn": "9787572028762",
+      "source_urls": [
+        "https://keben.app/book/0534"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": [
+        {
+          "number": 10,
+          "topic": "整式加减"
+        },
+        {
+          "number": 11,
+          "topic": "整式乘除"
+        },
+        {
+          "number": 12,
+          "topic": "因式分解"
+        }
+      ]
+    },
+    {
+      "id": "SH54-G07-S2",
+      "stage": "junior",
+      "grade": 7,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 7年级下册",
+      "publisher": "上海教育出版社",
+      "edition": "2022-standard revision; print date pending",
+      "isbn": "9787572032134",
+      "source_urls": [
+        "https://keben.app/book/0535"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": [
+        {
+          "number": 15,
+          "topic": "一元一次不等式"
+        },
+        {
+          "number": 16,
+          "topic": "相交线与平行线"
+        },
+        {
+          "number": 17,
+          "topic": "三角形"
+        }
+      ]
+    },
+    {
+      "id": "SH54-G08-S1",
+      "stage": "junior",
+      "grade": 8,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 8年级上册",
+      "publisher": "上海教育出版社",
+      "edition": "2022-standard revision; print date pending",
+      "isbn": null,
+      "source_urls": [
+        "https://keben.app/book/0536"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": [
+        {
+          "number": 19,
+          "topic": "实数"
+        },
+        {
+          "number": 20,
+          "topic": "二次根式"
+        },
+        {
+          "number": 21,
+          "topic": "一元二次方程"
+        }
+      ]
+    },
+    {
+      "id": "SH54-G08-S2",
+      "stage": "junior",
+      "grade": 8,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 8年级下册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G09-S1",
+      "stage": "junior",
+      "grade": 9,
+      "term": 1,
+      "title": "沪教版 五四学制 数学 9年级上册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH54-G09-S2",
+      "stage": "junior",
+      "grade": 9,
+      "term": 2,
+      "title": "沪教版 五四学制 数学 9年级下册",
+      "publisher": "上海教育出版社",
+      "edition": null,
+      "isbn": null,
+      "source_urls": [],
+      "toc_status": "missing_toc",
+      "adoption_status": "edition_and_school_selection_pending",
+      "chapters": []
+    },
+    {
+      "id": "SH-HS-REQ-1",
+      "stage": "senior",
+      "grade": null,
+      "term": null,
+      "title": "沪教版 普通高中数学 必修第1册",
+      "publisher": "上海教育出版社",
+      "edition": "2020",
+      "isbn": "9787572001833",
+      "source_urls": [
+        "https://keben.app/book/0134",
+        "https://www.jyeoo.com/resource/tb/20/93882"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "2026 school adoption and revised edition not verified",
+      "chapters": [
+        {
+          "number": 1,
+          "topic": "集合与逻辑"
+        },
+        {
+          "number": 2,
+          "topic": "等式与不等式"
+        },
+        {
+          "number": 3,
+          "topic": "幂和指数、对数"
+        },
+        {
+          "number": 4,
+          "topic": "幂、指数、对数函数"
+        },
+        {
+          "number": 5,
+          "topic": "函数概念、性质及应用"
+        }
+      ]
+    },
+    {
+      "id": "SH-HS-REQ-2",
+      "stage": "senior",
+      "grade": null,
+      "term": null,
+      "title": "沪教版 普通高中数学 必修第2册",
+      "publisher": "上海教育出版社",
+      "edition": "2020",
+      "isbn": "9787572001840",
+      "source_urls": [
+        "https://keben.app/book/0135"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "2026 school adoption and revised edition not verified",
+      "chapters": [
+        {
+          "number": 6,
+          "topic": "三角"
+        },
+        {
+          "number": 7,
+          "topic": "三角函数"
+        },
+        {
+          "number": 8,
+          "topic": "平面向量"
+        },
+        {
+          "number": 9,
+          "topic": "复数"
+        }
+      ]
+    },
+    {
+      "id": "SH-HS-REQ-3",
+      "stage": "senior",
+      "grade": null,
+      "term": null,
+      "title": "沪教版 普通高中数学 必修第3册",
+      "publisher": "上海教育出版社",
+      "edition": "2020",
+      "isbn": "9787572001857",
+      "source_urls": [
+        "https://keben.app/book/0136",
+        "https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202506/W020250625697282575780.pdf"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "2026 school adoption and revised edition not verified",
+      "chapters": [
+        {
+          "number": 10,
+          "topic": "空间直线与平面"
+        },
+        {
+          "number": 11,
+          "topic": "简单几何体"
+        },
+        {
+          "number": 12,
+          "topic": "概率初步"
+        },
+        {
+          "number": 13,
+          "topic": "统计"
+        }
+      ]
+    },
+    {
+      "id": "SH-HS-REQ-4",
+      "stage": "senior",
+      "grade": null,
+      "term": null,
+      "title": "沪教版 普通高中数学 必修第4册",
+      "publisher": "上海教育出版社",
+      "edition": "2020",
+      "isbn": "9787572002953",
+      "source_urls": [
+        "https://keben.app/book/0137"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "2026 school adoption and revised edition not verified",
+      "chapters": [
+        {
+          "number": 1,
+          "topic": "数学建模案例"
+        },
+        {
+          "number": 2,
+          "topic": "数学建模活动A"
+        },
+        {
+          "number": 3,
+          "topic": "数学建模活动B"
+        }
+      ]
+    },
+    {
+      "id": "SH-HS-OPT-1",
+      "stage": "senior",
+      "grade": null,
+      "term": null,
+      "title": "沪教版 普通高中数学 选择性必修第1册",
+      "publisher": "上海教育出版社",
+      "edition": "2020",
+      "isbn": "9787572001864",
+      "source_urls": [
+        "https://keben.app/book/0138"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "2026 school adoption and revised edition not verified",
+      "chapters": [
+        {
+          "number": 1,
+          "topic": "平面直角坐标系中的直线"
+        },
+        {
+          "number": 2,
+          "topic": "圆锥曲线"
+        },
+        {
+          "number": 3,
+          "topic": "空间向量及应用"
+        },
+        {
+          "number": 4,
+          "topic": "数列"
+        }
+      ]
+    },
+    {
+      "id": "SH-HS-OPT-2",
+      "stage": "senior",
+      "grade": null,
+      "term": null,
+      "title": "沪教版 普通高中数学 选择性必修第2册",
+      "publisher": "上海教育出版社",
+      "edition": "2020",
+      "isbn": "9787572001871",
+      "source_urls": [
+        "https://keben.app/book/0139"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "2026 school adoption and revised edition not verified",
+      "chapters": [
+        {
+          "number": 5,
+          "topic": "导数及应用"
+        },
+        {
+          "number": 6,
+          "topic": "计数原理"
+        },
+        {
+          "number": 7,
+          "topic": "概率续篇"
+        },
+        {
+          "number": 8,
+          "topic": "成对数据统计分析"
+        }
+      ]
+    },
+    {
+      "id": "SH-HS-OPT-3",
+      "stage": "senior",
+      "grade": null,
+      "term": null,
+      "title": "沪教版 普通高中数学 选择性必修第3册",
+      "publisher": "上海教育出版社",
+      "edition": "2020",
+      "isbn": "9787572002977",
+      "source_urls": [
+        "https://keben.app/book/0140"
+      ],
+      "toc_status": "secondary_toc_partial",
+      "adoption_status": "2026 school adoption and revised edition not verified",
+      "chapters": [
+        {
+          "number": 1,
+          "topic": "数学建模案例"
+        },
+        {
+          "number": 2,
+          "topic": "数学建模活动A"
+        },
+        {
+          "number": 3,
+          "topic": "数学建模活动B"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id_pattern": "^PRI-G01-S1-C01-00[2-5]$",
+      "book_id": "SH54-G01-S1",
+      "chapter": 3,
+      "reason": "按数的认识主题候选；逐课页待查",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^PRI-G01-S1-C02-",
+      "book_id": "SH54-G01-S1",
+      "chapter": 4,
+      "reason": "按10以内加减主题候选",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^PRI-G01-S1-C03-",
+      "book_id": "SH54-G01-S1",
+      "chapter": 2,
+      "reason": "按形体认识主题候选",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^PRI-G01-S1-C04-",
+      "book_id": "SH54-G01-S1",
+      "chapter": 5,
+      "reason": "按20以内数主题候选",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^PRI-G01-S1-C05-",
+      "book_id": "SH54-G01-S1",
+      "chapter": 6,
+      "reason": "按进位加法主题候选",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^PRI-G01-S2-C02-",
+      "book_id": "SH54-G01-S2",
+      "chapter": 2,
+      "reason": "按100以内数主题候选",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^PRI-G01-S2-C03-",
+      "book_id": "SH54-G01-S2",
+      "chapter": 3,
+      "reason": "按时间主题候选",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G06-S2-C05-",
+      "book_id": "SH54-G06-S1",
+      "chapter": 1,
+      "reason": "新旧册次不同：有理数从旧六下移动到新六上候选",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G06-S2-C06-00[1-3]$",
+      "book_id": "SH54-G06-S1",
+      "chapter": 3,
+      "reason": "等式与一元一次方程主题候选；不将不等式或方程组强行归入",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G06-S2-C07-",
+      "book_id": "SH54-G06-S1",
+      "chapter": 4,
+      "reason": "新旧册次不同：线段与角",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G07-S1-C09-00[1-3]$",
+      "book_id": "SH54-G07-S1",
+      "chapter": 10,
+      "reason": "整式概念与加减",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G07-S1-C09-(00[4-7]|012)$",
+      "book_id": "SH54-G07-S1",
+      "chapter": 11,
+      "reason": "幂运算、整式乘除、乘法公式",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G07-S1-C09-(00[8-9]|01[01])$",
+      "book_id": "SH54-G07-S1",
+      "chapter": 12,
+      "reason": "因式分解方法",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G07-S2-C12-00[1-5]$",
+      "book_id": "SH54-G08-S1",
+      "chapter": 19,
+      "reason": "新旧年级不同：实数及平方根",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G07-S2-C13-",
+      "book_id": "SH54-G07-S2",
+      "chapter": 16,
+      "reason": "相交线与平行线主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G07-S2-C14-",
+      "book_id": "SH54-G07-S2",
+      "chapter": 17,
+      "reason": "三角形主题；具体小节待核",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G06-S2-C06-00[45]$",
+      "book_id": "SH54-G07-S2",
+      "chapter": 15,
+      "reason": "一元一次不等式及其组",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G08-S1-C16-",
+      "book_id": "SH54-G08-S1",
+      "chapter": 20,
+      "reason": "二次根式主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^JUN-G08-S1-C17-",
+      "book_id": "SH54-G08-S1",
+      "chapter": 21,
+      "reason": "一元二次方程主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G10-S1-C01-",
+      "book_id": "SH-HS-REQ-1",
+      "chapter": 1,
+      "reason": "集合逻辑主题；课标要求待核",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G10-S1-C02-",
+      "book_id": "SH-HS-REQ-1",
+      "chapter": 2,
+      "reason": "不等式主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G10-S1-C03-",
+      "book_id": "SH-HS-REQ-1",
+      "chapter": 5,
+      "reason": "函数性质主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G10-S1-C04-002$",
+      "book_id": "SH-HS-REQ-1",
+      "chapter": 3,
+      "reason": "幂及指数运算",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G10-S2-C04-001$",
+      "book_id": "SH-HS-REQ-1",
+      "chapter": 3,
+      "reason": "对数定义与运算",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G10-S1-C04-00[13]$|^SEN-G10-S2-C04-003$",
+      "book_id": "SH-HS-REQ-1",
+      "chapter": 4,
+      "reason": "幂、指数及对数函数",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G10-S2-C05-",
+      "book_id": "SH-HS-REQ-2",
+      "chapter": 6,
+      "reason": "三角主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G10-S2-C06-00[1-3]$",
+      "book_id": "SH-HS-REQ-2",
+      "chapter": 7,
+      "reason": "三角函数图像性质；反三角函数等扩展暂不强行归入",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G11-S1-C07-00[1-4]$",
+      "book_id": "SH-HS-OPT-1",
+      "chapter": 4,
+      "reason": "数列主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G11-S1-C08-",
+      "book_id": "SH-HS-REQ-2",
+      "chapter": 8,
+      "reason": "平面向量",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G11-S2-C11-",
+      "book_id": "SH-HS-OPT-1",
+      "chapter": 1,
+      "reason": "平面直线主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G11-S2-C12-",
+      "book_id": "SH-HS-OPT-1",
+      "chapter": 2,
+      "reason": "圆锥曲线",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G11-S2-C13-00[1235]$",
+      "book_id": "SH-HS-REQ-2",
+      "chapter": 9,
+      "reason": "复数定义、运算及实系数二次方程",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G12-S1-C14-",
+      "book_id": "SH-HS-REQ-3",
+      "chapter": 10,
+      "reason": "空间线面主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G12-S1-C15-",
+      "book_id": "SH-HS-REQ-3",
+      "chapter": 11,
+      "reason": "几何体主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G12-S1-C16-",
+      "book_id": "SH-HS-OPT-2",
+      "chapter": 6,
+      "reason": "计数原理",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G12-S2-C17-00[1-4]$",
+      "book_id": "SH-HS-REQ-3",
+      "chapter": 12,
+      "reason": "概率初步",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G12-S2-C17-005$",
+      "book_id": "SH-HS-OPT-2",
+      "chapter": 7,
+      "reason": "条件概率部分；独立性另在必修第三册，待拆分映射",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SUP-SEN-00[1-9]$|^SUP-SEN-01[0-2]$",
+      "book_id": "SH-HS-OPT-2",
+      "chapter": 5,
+      "reason": "导数补充主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SUP-SEN-01[3-9]$|^SUP-SEN-020$",
+      "book_id": "SH-HS-OPT-1",
+      "chapter": 3,
+      "reason": "空间向量补充主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SUP-SEN-02[1-8]$",
+      "book_id": "SH-HS-OPT-2",
+      "chapter": 7,
+      "reason": "条件概率与随机变量主题",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SUP-SEN-029$|^SUP-SEN-030$|^SUP-SEN-058$",
+      "book_id": "SH-HS-OPT-2",
+      "chapter": 8,
+      "reason": "成对数据分析与相关拓展；独立性检验的具体课标范围待核",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G12-S2-C18-00[1-6]$",
+      "book_id": "SH-HS-REQ-3",
+      "chapter": 13,
+      "reason": "统计主题候选",
+      "confidence": "candidate_secondary_toc"
+    },
+    {
+      "id_pattern": "^SEN-G12-S2-C18-007$",
+      "book_id": "SH-HS-OPT-2",
+      "chapter": 8,
+      "reason": "线性回归主题",
+      "confidence": "candidate_secondary_toc"
+    }
+  ],
+  "known_conflicts": [
+    {
+      "scope": "primary/g06",
+      "note": "上海五四学制小学止于五年级；此轨保留为其他学制/历史记录，不映射为上海小学六年级"
+    },
+    {
+      "scope": "junior/g06",
+      "note": "新六上第一章有理数，旧六上数的整除不是新六上第一章；需独立映射"
+    },
+    {
+      "scope": "senior/g10-g12",
+      "note": "旧仓库章节编号不能当作2020沪教版编号；选必册次不等价于固定学期"
+    },
+    {
+      "scope": "2025 high school revision",
+      "note": "2020版目录不证明2026所用版次或2025日常修订的全面一致"
+    }
+  ]
+}
