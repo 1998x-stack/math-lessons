@@ -2,72 +2,95 @@
   "exercise_id": "CHAT-VECTOR-EXTREMA-Q11",
   "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
   "status": "draft",
+  "revision": "2.9-refactor",
+  "artifact_sha256": "d77d4782f340701982e6e8792bd0818e0ecc81224068192a104a25895dd9c831",
   "math": {
-    "status": "PASS",
-    "evidence": "解析证明、端点与中间值构造；精确整数格点 300696 个三点组合复核两个恒等式与正方体上下界；格点不是连续域证明。"
+    "status": "NOT_RUN",
+    "evidence": "Existing math ledger preserved; independent source/math review not performed."
   },
   "pedagogy": {
     "status": "PASS",
-    "evidence": "保留30页原分镜及六实验；首屏改为完整题面及三维合法构型；末页独立长方体练习；首屏和末页默认揭晓状态代码已核，实际截图未检。"
+    "scope": "opening and final practice declaration; source-specific author design"
   },
   "visual": {
     "status": "NOT_RUN",
-    "evidence": "新版组件及CSS已内联；尚未在新版浏览器中逐页截图检查。三维图为统一投影，不从屏幕度量。"
+    "evidence": "Screenshots captured; manual visual review not performed."
   },
   "engineering": {
-    "status": "NOT_RUN",
-    "evidence": "新版源结构检查及 MathML 明确公式跨度转换 93 处；共享 Ink 2.0 和单键盘路由直接内联。新浏览器测试随既有 CI 运行；未将旧版本 QA 计为新版结果。"
+    "status": "PASS",
+    "scope": "two-view Chromium smoke, page/reveal navigation, pen/pointer/undo/redo, final practice default, no JS/network errors"
   },
-  "opening": {
-    "visualRequired": true,
-    "mode": "schematic",
-    "objects": [
-      "单位正四面体及六条棱",
-      "棱上三点 P、Q、R",
-      "有向线段 PQ、QR"
-    ],
-    "relations": [
-      "六棱长度均为 1",
-      "三点两两不同",
-      "各点属于棱的并集"
-    ],
-    "target": "向量 PQ 与 QR 的数量积的完整取值范围",
-    "reason": "合法三维坐标统一投影，非最优示例；不凭屏幕角度或长度推断结论",
-    "answerHidden": true
-  },
-  "reflexion": [
-    {
-      "id": "V29-01",
-      "expected": "完整数学首屏",
-      "observed": "旧第1页仅为对比封面",
-      "root_cause": "专题导入先于原题情境",
-      "fix": "首屏替换为原题、合法棱上三点及方向；保留第2页读题",
-      "regression": "结构已核；真实截图待测",
-      "status": "pending_visual_review"
+  "historical_qa": {
+    "exercise_id": "CHAT-VECTOR-EXTREMA-Q11",
+    "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+    "status": "draft",
+    "math": {
+      "status": "PASS",
+      "evidence": "解析证明、端点与中间值构造；精确整数格点 300696 个三点组合复核两个恒等式与正方体上下界；格点不是连续域证明。"
     },
-    {
-      "id": "V26-01",
-      "expected": "原生结构公式",
-      "observed": "旧复杂公式为线性 Unicode",
-      "root_cause": "旧壳使用文本与CSS向量",
-      "fix": "按显式跨度生成 MathML AST，复杂分数明确分子分母；短SVG标签保留",
-      "regression": "新版浏览器 namespace/结构检查待跑",
-      "status": "pending_browser"
+    "pedagogy": {
+      "status": "PASS",
+      "evidence": "保留30页原分镜及六实验；首屏改为完整题面及三维合法构型；末页独立长方体练习；首屏和末页默认揭晓状态代码已核，实际截图未检。"
     },
-    {
-      "id": "REPO-01",
-      "expected": "canonical catalog and offline snapshot equal",
-      "observed": "CI 47615298715 build_catalog.py --check failed: stale exercise catalog snapshot",
-      "root_cause": "destination gained an embedded catalog snapshot in concurrent commit before publication",
-      "fix": "regenerate exercises.html embedded JSON from canonical index and taxonomy/model index",
-      "regression": "parsed embedded JSON exact equality in connector; CI rerun pending",
-      "status": "fixed_static_pending_ci"
-    }
-  ],
-  "limitations": [
-    "未做真实设备、全屏授权、读屏、打印、逐页新版人工截图审查",
-    "标准V2.8共享快捷键不包含旧自定义Home/End；可用目录和重启替代",
-    "未修改上游Skill",
-    "旧QA作为历史记录而非新版测试结果"
-  ]
+    "visual": {
+      "status": "NOT_RUN",
+      "evidence": "新版组件及CSS已内联；尚未在新版浏览器中逐页截图检查。三维图为统一投影，不从屏幕度量。"
+    },
+    "engineering": {
+      "status": "NOT_RUN",
+      "evidence": "新版源结构检查及 MathML 明确公式跨度转换 93 处；共享 Ink 2.0 和单键盘路由直接内联。新浏览器测试随既有 CI 运行；未将旧版本 QA 计为新版结果。"
+    },
+    "opening": {
+      "visualRequired": true,
+      "mode": "schematic",
+      "objects": [
+        "单位正四面体及六条棱",
+        "棱上三点 P、Q、R",
+        "有向线段 PQ、QR"
+      ],
+      "relations": [
+        "六棱长度均为 1",
+        "三点两两不同",
+        "各点属于棱的并集"
+      ],
+      "target": "向量 PQ 与 QR 的数量积的完整取值范围",
+      "reason": "合法三维坐标统一投影，非最优示例；不凭屏幕角度或长度推断结论",
+      "answerHidden": true
+    },
+    "reflexion": [
+      {
+        "id": "V29-01",
+        "expected": "完整数学首屏",
+        "observed": "旧第1页仅为对比封面",
+        "root_cause": "专题导入先于原题情境",
+        "fix": "首屏替换为原题、合法棱上三点及方向；保留第2页读题",
+        "regression": "结构已核；真实截图待测",
+        "status": "pending_visual_review"
+      },
+      {
+        "id": "V26-01",
+        "expected": "原生结构公式",
+        "observed": "旧复杂公式为线性 Unicode",
+        "root_cause": "旧壳使用文本与CSS向量",
+        "fix": "按显式跨度生成 MathML AST，复杂分数明确分子分母；短SVG标签保留",
+        "regression": "新版浏览器 namespace/结构检查待跑",
+        "status": "pending_browser"
+      },
+      {
+        "id": "REPO-01",
+        "expected": "canonical catalog and offline snapshot equal",
+        "observed": "CI 47615298715 build_catalog.py --check failed: stale exercise catalog snapshot",
+        "root_cause": "destination gained an embedded catalog snapshot in concurrent commit before publication",
+        "fix": "regenerate exercises.html embedded JSON from canonical index and taxonomy/model index",
+        "regression": "parsed embedded JSON exact equality in connector; CI rerun pending",
+        "status": "fixed_static_pending_ci"
+      }
+    ],
+    "limitations": [
+      "未做真实设备、全屏授权、读屏、打印、逐页新版人工截图审查",
+      "标准V2.8共享快捷键不包含旧自定义Home/End；可用目录和重启替代",
+      "未修改上游Skill",
+      "旧QA作为历史记录而非新版测试结果"
+    ]
+  }
 }
