@@ -1,0 +1,37 @@
+{
+  "exercise_id": "SH-SPRINT-P02-Q16",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "f90f89c56c8099f385422c641050da0a526bbcb84ccd19bfe6ff0a29e753190d",
+  "current_sha256": "f79c0b9ecf3b31b4a43d873cb4bdaf3ee2f8b5d7422774397bb739e1721a7df0",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 11,
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "正弦曲线0至π",
+      "整数采样点",
+      "集合A"
+    ],
+    "relations": [
+      "k=0,…,n",
+      "A恰有8个子集"
+    ],
+    "target": "满足条件的n有多少个",
+    "reason": "题设对象及关系先于结论；横轴位置为kπ/n，纵轴为正弦值。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 34,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}

@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "正弦值去重与子集计数",
   "exercise_id": "SH-SPRINT-P02-Q16",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "正弦曲线0至π；整数采样点；集合A",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -18,7 +18,7 @@
       "dependencies": [],
       "misconception": "把 n+1 个采样点当作 n+1 个不同的集合元素。",
       "successCriterion": "先说出约束及目标量；不急于代公式。",
-      "visualMode": "schematic",
+      "visualMode": "exact",
       "evidence": [],
       "role": "lesson"
     },
@@ -147,5 +147,21 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "正弦曲线0至π",
+      "整数采样点",
+      "集合A"
+    ],
+    "relations": [
+      "k=0,…,n",
+      "A恰有8个子集"
+    ],
+    "target": "满足条件的n有多少个",
+    "reason": "题设对象及关系先于结论；横轴位置为kπ/n，纵轴为正弦值。",
+    "answerHidden": true
+  }
 }
