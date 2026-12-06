@@ -2,28 +2,51 @@
   "exercise_id": "SH-TEACHER-SPRINT-P28-Q12",
   "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
   "status": "draft",
-  "revision": "2.9",
-  "artifact_fingerprint": {
-    "algorithm": "FNV-1a UTF-16",
-    "value": "5734ba1a"
-  },
+  "revision": "2.9-refactor",
+  "artifact_sha256": "4826e07ad73544c443a2b8edade86b76ddac0774a4b67ea020c280c0b21729e6",
   "math": {
     "status": "NOT_RUN",
-    "evidence": "本轮只核对原数学对象与首页示例；历史数学验算保留。"
+    "evidence": "Existing math ledger preserved; independent source/math review not performed."
   },
   "pedagogy": {
     "status": "PASS",
-    "scope": "首页作者审查",
-    "evidence": "题面+对象+约束+所求，原分镜与末页保留；非学生实验。"
+    "scope": "opening and final practice declaration; source-specific author design"
   },
   "visual": {
-    "status": "PASS",
-    "scope": "首页5视口与桌面截图",
-    "evidence": "8题×5视口共440项，单题55项，最终0失败；未全量复验后续页。"
+    "status": "NOT_RUN",
+    "evidence": "Screenshots captured; manual visual review not performed."
   },
   "engineering": {
     "status": "PASS",
-    "scope": "首页、初态、键盘、画笔模式、MathML与无外部请求",
-    "evidence": "Chromium内联加载；未验直接file://、真实Mac/Safari。脚本语法通过。"
+    "scope": "two-view Chromium smoke, page/reveal navigation, pen/pointer/undo/redo, final practice default, no JS/network errors"
+  },
+  "historical_qa": {
+    "exercise_id": "SH-TEACHER-SPRINT-P28-Q12",
+    "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+    "status": "draft",
+    "revision": "2.9",
+    "artifact_fingerprint": {
+      "algorithm": "FNV-1a UTF-16",
+      "value": "5734ba1a"
+    },
+    "math": {
+      "status": "NOT_RUN",
+      "evidence": "本轮只核对原数学对象与首页示例；历史数学验算保留。"
+    },
+    "pedagogy": {
+      "status": "PASS",
+      "scope": "首页作者审查",
+      "evidence": "题面+对象+约束+所求，原分镜与末页保留；非学生实验。"
+    },
+    "visual": {
+      "status": "PASS",
+      "scope": "首页5视口与桌面截图",
+      "evidence": "8题×5视口共440项，单题55项，最终0失败；未全量复验后续页。"
+    },
+    "engineering": {
+      "status": "PASS",
+      "scope": "首页、初态、键盘、画笔模式、MathML与无外部请求",
+      "evidence": "Chromium内联加载；未验直接file://、真实Mac/Safari。脚本语法通过。"
+    }
   }
 }
