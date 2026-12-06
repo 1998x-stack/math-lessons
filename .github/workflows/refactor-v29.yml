@@ -1,0 +1,58 @@
+name: V2.9 individual lesson refactor
+on:
+  push:
+    branches: [main]
+    paths:
+      - tools/refactor_v29.py
+      - .github/workflows/refactor-v29.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v29-refactor
+  cancel-in-progress: false
+jobs:
+  refactor:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: 1998x-stack/math-html-lesson
+          ref: 29c8e94e39f04544618faf95b5a2ccb79002c175
+          path: _upstream-skill
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install beautifulsoup4 playwright jsonschema
+      - run: python -m playwright install --with-deps chromium
+      - name: Author and verify one deck at a time
+        run: |
+          git config user.name "math-lessons migration"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python tools/refactor_v29.py --upstream _upstream-skill --evidence /tmp/v29-evidence
+      - name: Verify all original catalogs and model readers
+        run: |
+          python tools/build_catalog.py --check
+          python tools/validate.py
+          python tools/check_model_schema.py
+          python tools/build_models.py --check
+          python tests/model_browser.py
+          python tools/build_site.py
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v29-browser-evidence
+          path: /tmp/v29-evidence
+          if-no-files-found: ignore
+      - name: Publish individually audited commits (non-force)
+        run: git push origin HEAD:main

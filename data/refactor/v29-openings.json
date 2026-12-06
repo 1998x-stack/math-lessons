@@ -1,0 +1,448 @@
+{
+  "P01-Q11": {
+    "objects": [
+      "三角形ABC",
+      "三个内角A、B、C"
+    ],
+    "relations": [
+      "三个正切均为整数",
+      "内角和180°"
+    ],
+    "target": "tan A+tan B+tan C",
+    "mode": "schematic",
+    "cues": [
+      "读出三个内角及整数限制。",
+      "角度与边长均为示意，不能由图读出正切。",
+      "目标：三个正切的和。"
+    ],
+    "scene": "triangle",
+    "methods": [
+      "equivalence-elimination",
+      "construction-contradiction",
+      "extremal-boundary"
+    ],
+    "formula": [
+      [
+        "tan A+tan B+tan C",
+        "<mrow><mi>tan</mi><mi>A</mi><mo>+</mo><mi>tan</mi><mi>B</mi><mo>+</mo><mi>tan</mi><mi>C</mi></mrow>"
+      ],
+      [
+        "(2+3)/(1−6)",
+        "<mfrac><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow><mrow><mn>1</mn><mo>−</mo><mn>6</mn></mrow></mfrac>"
+      ],
+      [
+        "21/2",
+        "<mfrac><mn>21</mn><mn>2</mn></mfrac>"
+      ],
+      [
+        "1/2",
+        "<mfrac><mn>1</mn><mn>2</mn></mfrac>"
+      ],
+      [
+        "√3",
+        "<msqrt><mn>3</mn></msqrt>"
+      ]
+    ]
+  },
+  "P01-Q12": {
+    "objects": [
+      "m,n坐标轴",
+      "单位闭圆盘",
+      "一般可行点(m,n)"
+    ],
+    "relations": [
+      "m²+n²≤1",
+      "两个绝对值的和"
+    ],
+    "target": "目标式的全部取值",
+    "mode": "exact",
+    "cues": [
+      "阴影为全部可行点，边界属于圆盘。",
+      "图中点仅为可行例，不是最优点。",
+      "求目标式的范围，需证明上下界与中间值。"
+    ],
+    "scene": "disk",
+    "methods": [
+      "vector-unification",
+      "graph-feasible-region",
+      "construction-contradiction"
+    ],
+    "formula": [
+      [
+        "m²+n²≤1",
+        "<mrow><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><msup><mi>n</mi><mn>2</mn></msup><mo>≤</mo><mn>1</mn></mrow>"
+      ],
+      [
+        "√10",
+        "<msqrt><mn>10</mn></msqrt>"
+      ],
+      [
+        "√5",
+        "<msqrt><mn>5</mn></msqrt>"
+      ],
+      [
+        "-3/5",
+        "<mrow><mo>−</mo><mfrac><mn>3</mn><mn>5</mn></mfrac></mrow>"
+      ],
+      [
+        "-4/5",
+        "<mrow><mo>−</mo><mfrac><mn>4</mn><mn>5</mn></mfrac></mrow>"
+      ],
+      [
+        "3/5",
+        "<mfrac><mn>3</mn><mn>5</mn></mfrac>"
+      ],
+      [
+        "4/5",
+        "<mfrac><mn>4</mn><mn>5</mn></mfrac>"
+      ]
+    ]
+  },
+  "P02-Q11": {
+    "objects": [
+      "坐标轴",
+      "V形曲线两条射线",
+      "圆C₂",
+      "圆心(a,0)"
+    ],
+    "relations": [
+      "|y|=x+2",
+      "圆半径2，圆心水平移动"
+    ],
+    "target": "恰有两个公共点的a范围",
+    "mode": "exact",
+    "cues": [
+      "两支只从顶点向右延伸。",
+      "圆心横坐标a可变，图示a=1只是示例。",
+      "公共点数是待判断量。"
+    ],
+    "scene": "vcircle",
+    "methods": [
+      "parameter-critical",
+      "graph-feasible-region",
+      "symmetry-invariance"
+    ],
+    "formula": [
+      [
+        "(x−a)²+y²=4",
+        "<mrow><msup><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mi>a</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow>"
+      ],
+      [
+        "(a+2)/√2",
+        "<mfrac><mrow><mi>a</mi><mo>+</mo><mn>2</mn></mrow><msqrt><mn>2</mn></msqrt></mfrac>"
+      ],
+      [
+        "2√2",
+        "<mrow><mn>2</mn><msqrt><mn>2</mn></msqrt></mrow>"
+      ],
+      [
+        "√2",
+        "<msqrt><mn>2</mn></msqrt>"
+      ]
+    ]
+  },
+  "P02-Q12": {
+    "objects": [
+      "周期4的偶函数图像",
+      "坐标轴",
+      "递增采样点"
+    ],
+    "relations": [
+      "已知区间[−2,0]上的f(x)=2x+1",
+      "总绝对差2023",
+      "0≤x₁<…<xₙ"
+    ],
+    "target": "n+xₙ最小值",
+    "mode": "exact",
+    "cues": [
+      "实线为题面直接给出的区间。",
+      "虚线为由偶性和周期可作出的读题辅助图，未标注极值或最优采样。",
+      "采样点仅为示例，尚未满足总变化量。"
+    ],
+    "scene": "periodic",
+    "methods": [
+      "symmetry-invariance",
+      "discrete-recurrence",
+      "construction-contradiction",
+      "extremal-boundary"
+    ],
+    "formula": [
+      [
+        "3037/2",
+        "<mfrac><mn>3037</mn><mn>2</mn></mfrac>"
+      ],
+      [
+        "xₙ",
+        "<msub><mi>x</mi><mi>n</mi></msub>"
+      ],
+      [
+        "x₁",
+        "<msub><mi>x</mi><mn>1</mn></msub>"
+      ],
+      [
+        "x₂",
+        "<msub><mi>x</mi><mn>2</mn></msub>"
+      ]
+    ]
+  },
+  "P02-Q15": {
+    "objects": [
+      "偶函数的对称约束",
+      "含参数的绝对值表达式"
+    ],
+    "relations": [
+      "f(x)=ax²+|x+a+1|",
+      "f(x)=f(−x)"
+    ],
+    "target": "f(x)>0的解集",
+    "mode": "schematic",
+    "cues": [
+      "用成对输入x和−x表示偶性约束。",
+      "不预画求出a后的函数。",
+      "最后判断严格大于零的合法区间。"
+    ],
+    "scene": "even",
+    "methods": [
+      "symmetry-invariance",
+      "equivalence-elimination",
+      "parameter-critical"
+    ],
+    "formula": [
+      [
+        "ax²",
+        "<mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></mrow>"
+      ],
+      [
+        "(a+2)²=a²",
+        "<mrow><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup></mrow>"
+      ],
+      [
+        "−x²",
+        "<mrow><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow>"
+      ],
+      [
+        "1/2",
+        "<mfrac><mn>1</mn><mn>2</mn></mfrac>"
+      ]
+    ]
+  },
+  "P02-Q16": {
+    "objects": [
+      "正弦曲线0至π",
+      "整数采样点",
+      "集合A"
+    ],
+    "relations": [
+      "k=0,…,n",
+      "A恰有8个子集"
+    ],
+    "target": "满足条件的n有多少个",
+    "mode": "exact",
+    "cues": [
+      "n=7仅为说明采样规则的例子，不代表答案。",
+      "横轴位置为kπ/n，纵轴为正弦值。",
+      "不同采样位置可能产生相同值。"
+    ],
+    "scene": "sine",
+    "methods": [
+      "symmetry-invariance",
+      "construction-contradiction"
+    ],
+    "formula": [
+      [
+        "sin(kπ/n)",
+        "<mrow><mi>sin</mi><mo>(</mo><mfrac><mrow><mi>k</mi><mi>π</mi></mrow><mi>n</mi></mfrac><mo>)</mo></mrow>"
+      ],
+      [
+        "⌊n/2⌋",
+        "<mrow><mo>⌊</mo><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>⌋</mo></mrow>"
+      ],
+      [
+        "2ʳ",
+        "<msup><mn>2</mn><mi>r</mi></msup>"
+      ],
+      [
+        "√2/2",
+        "<mfrac><msqrt><mn>2</mn></msqrt><mn>2</mn></mfrac>"
+      ]
+    ]
+  },
+  "P04-Q11": {
+    "objects": [],
+    "relations": [],
+    "target": "判断三个命题的真伪",
+    "mode": "none",
+    "cues": [
+      "先保留原方程的真数条件。",
+      "直接画已化简解集会提前暴露范围与对称性的答案。",
+      "先阅读三个待证命题。"
+    ],
+    "scene": "none",
+    "methods": [
+      "equivalence-elimination",
+      "symmetry-invariance",
+      "parameter-critical"
+    ],
+    "formula": [
+      [
+        "log₂x+log₂y=log₂(x+y)",
+        "<mrow><msub><mi>log</mi><mn>2</mn></msub><mi>x</mi><mo>+</mo><msub><mi>log</mi><mn>2</mn></msub><mi>y</mi><mo>=</mo><msub><mi>log</mi><mn>2</mn></msub><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo>)</mo></mrow>"
+      ],
+      [
+        "1/(x−1)",
+        "<mfrac><mn>1</mn><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac>"
+      ],
+      [
+        "2/(x−1)",
+        "<mfrac><mn>2</mn><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac>"
+      ]
+    ]
+  },
+  "P04-Q12": {
+    "objects": [
+      "单位向量e₁,e₂",
+      "向量差e₁−e₂",
+      "c与te₁",
+      "连接向量"
+    ],
+    "relations": [
+      "|e₁|=|e₂|=|e₁−e₂|=1",
+      "原二次约束",
+      "t∈R"
+    ],
+    "target": "内部距离最小值M的最大值",
+    "mode": "exact",
+    "cues": [
+      "图中e₁、e₂、差向量满足三条单位长度。",
+      "c为满足原约束的一般示例；t取任意实数。",
+      "尚不显示圆轨迹或最远点。"
+    ],
+    "scene": "vectors",
+    "methods": [
+      "vector-unification",
+      "quadratic-unification",
+      "graph-feasible-region"
+    ],
+    "formula": [
+      [
+        "c²−(2e₁+e₂)·c+3/2=0",
+        "<mrow><msup><mi>c</mi><mn>2</mn></msup><mo>−</mo><mo>(</mo><mn>2</mn><msub><mi>e</mi><mn>1</mn></msub><mo>+</mo><msub><mi>e</mi><mn>2</mn></msub><mo>)</mo><mo>·</mo><mi>c</mi><mo>+</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mo>=</mo><mn>0</mn></mrow>"
+      ],
+      [
+        "(√3+2)/4",
+        "<mfrac><mrow><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>2</mn></mrow><mn>4</mn></mfrac>"
+      ],
+      [
+        "√3/4",
+        "<mfrac><msqrt><mn>3</mn></msqrt><mn>4</mn></mfrac>"
+      ],
+      [
+        "√3/2",
+        "<mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac>"
+      ],
+      [
+        "3√3/4",
+        "<mfrac><mrow><mn>3</mn><msqrt><mn>3</mn></msqrt></mrow><mn>4</mn></mfrac>"
+      ],
+      [
+        "3/2",
+        "<mfrac><mn>3</mn><mn>2</mn></mfrac>"
+      ],
+      [
+        "7/4",
+        "<mfrac><mn>7</mn><mn>4</mn></mfrac>"
+      ],
+      [
+        "1/4",
+        "<mfrac><mn>1</mn><mn>4</mn></mfrac>"
+      ],
+      [
+        "1/2",
+        "<mfrac><mn>1</mn><mn>2</mn></mfrac>"
+      ]
+    ]
+  },
+  "P04-Q15": {
+    "objects": [
+      "等差数列项a₁至a₇",
+      "累计范围S₄,S₇"
+    ],
+    "relations": [
+      "a₃=2",
+      "S₄=S₇"
+    ],
+    "target": "判断四个命题",
+    "mode": "schematic",
+    "cues": [
+      "框表示项的位置，不表示大小。",
+      "两段括号表示累计终点。",
+      "不可用未知通项或已求出的公差填图。"
+    ],
+    "scene": "ap",
+    "methods": [
+      "discrete-recurrence",
+      "quadratic-unification",
+      "extremal-boundary"
+    ],
+    "formula": [
+      [
+        "n(11−n)/3",
+        "<mfrac><mrow><mi>n</mi><mo>(</mo><mn>11</mn><mo>−</mo><mi>n</mi><mo>)</mo></mrow><mn>3</mn></mfrac>"
+      ],
+      [
+        "(12−2n)/3",
+        "<mfrac><mrow><mn>12</mn><mo>−</mo><mn>2</mn><mi>n</mi></mrow><mn>3</mn></mfrac>"
+      ],
+      [
+        "n(9−n)/2",
+        "<mfrac><mrow><mi>n</mi><mo>(</mo><mn>9</mn><mo>−</mo><mi>n</mi><mo>)</mo></mrow><mn>2</mn></mfrac>"
+      ],
+      [
+        "11/2",
+        "<mfrac><mn>11</mn><mn>2</mn></mfrac>"
+      ],
+      [
+        "−2/3",
+        "<mrow><mo>−</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow>"
+      ]
+    ]
+  },
+  "P06-Q15": {
+    "objects": [
+      "正整数项的位置",
+      "通项aₙ",
+      "累计Sₙ"
+    ],
+    "relations": [
+      "aₙ=n(8−n)",
+      "n为正整数"
+    ],
+    "target": "两种数列是否有最大项或最小项",
+    "mode": "schematic",
+    "cues": [
+      "小样本示例只说明单项与累计的区别。",
+      "后续项继续延伸，不标出最大值或位置。",
+      "分别研究通项和前n项和。"
+    ],
+    "scene": "sequence",
+    "methods": [
+      "discrete-recurrence",
+      "quadratic-unification",
+      "extremal-boundary"
+    ],
+    "formula": [
+      [
+        "n(n+1)(23−2n)/6",
+        "<mfrac><mrow><mi>n</mi><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>(</mo><mn>23</mn><mo>−</mo><mn>2</mn><mi>n</mi><mo>)</mo></mrow><mn>6</mn></mfrac>"
+      ],
+      [
+        "aₙ=n(8−n)",
+        "<mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mi>n</mi><mo>(</mo><mn>8</mn><mo>−</mo><mi>n</mi><mo>)</mo></mrow>"
+      ],
+      [
+        "Sₙ−Sₙ₋₁=aₙ",
+        "<mrow><msub><mi>S</mi><mi>n</mi></msub><mo>−</mo><msub><mi>S</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>a</mi><mi>n</mi></msub></mrow>"
+      ]
+    ]
+  }
+}
