@@ -1,0 +1,225 @@
+{
+  "version": "2.9",
+  "title": "离散差分与递推",
+  "exercise_id": "MODEL-discrete-recurrence",
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "等差数列项a₁至a₇",
+      "累计范围S₄,S₇"
+    ],
+    "relations": [
+      "a₃=2",
+      "S₄=S₇"
+    ],
+    "target": "判断四个命题",
+    "reason": "题设对象及关系先于结论；两段括号表示累计终点。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "m1",
+      "title": "先读一题",
+      "goal": "原题要求什么？哪些约束决定方法？",
+      "entry": "首屏情境",
+      "question": "原题要求什么？哪些约束决定方法？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "先用自己的话复述已知与所求。",
+        "寻找可保留的结构；不要先套结论。"
+      ],
+      "exit": "寻找可保留的结构；不要先套结论。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "m2",
+      "title": "抽取核心结构",
+      "goal": "怎样用一个数学对象统一题面？",
+      "entry": "前页的数学结论",
+      "question": "怎样用一个数学对象统一题面？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "用差分描述局部变化，用累加累乘恢复整体，初值与归纳负责唯一性。",
+        "Sₙ−Sₙ₋₁=aₙ；aₙ=a₁+ΣΔa_k（k=1,…,n−1）"
+      ],
+      "exit": "Sₙ−Sₙ₋₁=aₙ；aₙ=a₁+ΣΔa_k（k=1,…,n−1）",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m3",
+      "title": "差分符号与累计极值",
+      "goal": "何时可以使用 R1，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 R1，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "Sₙ−Sₙ₋₁=aₙ",
+        "aₙ正则累计上升，负则下降，零则相邻相等。",
+        "边界：n≥2；若定义 S₀=0 可用于 n=1。全局极值须完整符号分析。",
+        "反例：aₙ=n(8−n) 单项最大在4，累计最大在7、8。"
+      ],
+      "exit": "反例：aₙ=n(8−n) 单项最大在4，累计最大在7、8。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m4",
+      "title": "累加消去",
+      "goal": "何时可以使用 R2，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 R2，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "aₙ=a₁+Σ_{k=1}^{n−1}(a_{k+1}−a_k)",
+        "相邻项望远镜消去，初值确定常数。",
+        "边界：下标及空和正确；n=1符合初值。",
+        "反例：差分恒为2无法区分2n和2n+5。"
+      ],
+      "exit": "反例：差分恒为2无法区分2n和2n+5。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m5",
+      "title": "累乘与递推",
+      "goal": "何时可以使用 R3，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 R3，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "a_{n+1}=rₙaₙ ⇒ aₙ=a₁∏_{k=1}^{n−1}r_k",
+        "逐次代入或归纳；不变量可由初始状态确定。",
+        "边界：用比值推导前检查分母非零。",
+        "反例：a₁=0、a_{n+1}=2aₙ，全列0，不能除以 aₙ。"
+      ],
+      "exit": "反例：a₁=0、a_{n+1}=2aₙ，全列0，不能除以 aₙ。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m6",
+      "title": "解题决策链",
+      "goal": "在陌生题里怎样选择方法？",
+      "entry": "前页的数学结论",
+      "question": "在陌生题里怎样选择方法？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "锁定原题与定义域",
+        "识别结构并选择子模型",
+        "写出合法变换与推理",
+        "完整处理临界、退化和反例",
+        "构造或回代验证",
+        "迁移到新题"
+      ],
+      "exit": "迁移到新题",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m7",
+      "title": "迁移 · R1 · 等差数列前n项和的离散最值",
+      "goal": "本案例如何对应 R1 的条件？（SH-SPRINT-P04-Q15）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 R1 的条件？（SH-SPRINT-P04-Q15）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "S₇−S₄消去前4项，a₆=0产生平台。",
+        "保留条件：n为正整数。"
+      ],
+      "exit": "保留条件：n为正整数。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m8",
+      "title": "迁移 · R1 · 通项最值与前缀和最值",
+      "goal": "本案例如何对应 R1 的条件？（SH-SPRINT-P06-Q15）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 R1 的条件？（SH-SPRINT-P06-Q15）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "按 aₙ 符号确定 Sₙ 增减。",
+        "保留条件：通项顶点不等于累计顶点。"
+      ],
+      "exit": "保留条件：通项顶点不等于累计顶点。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m7"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m9",
+      "title": "迁移 · R2 · 周期偶函数的总变差",
+      "goal": "本案例如何对应 R2 的条件？（SH-SPRINT-P02-Q12）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 R2 的条件？（SH-SPRINT-P02-Q12）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：方法类比",
+        "相邻绝对变化求和，再用时间跨度估计。",
+        "保留条件：绝对差不是有符号望远镜和。"
+      ],
+      "exit": "保留条件：绝对差不是有符号望远镜和。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m8"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m10",
+      "title": "独立迁移练习",
+      "goal": "a₁=2，a_{n+1}−aₙ=2n，求通项。",
+      "entry": "前页的数学结论",
+      "question": "a₁=2，a_{n+1}−aₙ=2n，求通项。",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "累加 k=1,…,n−1 的2k。",
+        "保留初值2。",
+        "答案：aₙ=n(n−1)+2。",
+        "验算：a₁=2，差分=2n，递推唯一。"
+      ],
+      "exit": "验算：a₁=2，差分=2n，递推唯一。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m9"
+      ],
+      "role": "practice"
+    }
+  ]
+}
