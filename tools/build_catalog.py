@@ -37,7 +37,7 @@ def main():
     match=re.search(pattern,text,re.S); assert match,'missing exercise catalog snapshot'
     if a.check: assert json.loads(match.group(2))==snapshot,'stale exercise catalog snapshot'
     else:
-        payload=json.dumps(snapshot,ensure_ascii=False,separators=(',',':')).replace('<','\\\\u003c')
+        payload=json.dumps(snapshot,ensure_ascii=False,separators=(',',':')).replace('<',chr(92)+'u003c')
         page.write_text(re.sub(pattern,lambda m:m.group(1)+payload+m.group(3),text,count=1,flags=re.S),encoding='utf-8')
     print(f'{len(topics)} topics; {len(index)} lesson records')
 if __name__=='__main__': main()
