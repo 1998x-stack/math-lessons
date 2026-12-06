@@ -1,0 +1,183 @@
+{
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "items": [
+    {
+      "id": "CHAT-VECTOR-EXTREMA-Q11",
+      "kind": "exercise",
+      "commit": "706f8dd2a04fd3687d2d7944c274de60a933b476",
+      "steps": 186
+    },
+    {
+      "id": "SH-SPRINT-P01-Q11",
+      "kind": "exercise",
+      "commit": "8d74baf38e6d36e9d4df0f5f0e2698c5b7e0caac",
+      "steps": 34
+    },
+    {
+      "id": "SH-SPRINT-P01-Q12",
+      "kind": "exercise",
+      "commit": "d0c44bffc9b2685dde55af9d18ae79b8c5e69d6c",
+      "steps": 32
+    },
+    {
+      "id": "SH-SPRINT-P02-Q11",
+      "kind": "exercise",
+      "commit": "c2de9c0117c0546fa8a044540f4742b619be8272",
+      "steps": 32
+    },
+    {
+      "id": "SH-SPRINT-P02-Q12",
+      "kind": "exercise",
+      "commit": "01371005a1456a508bd5373558d7f4afd48b0e0a",
+      "steps": 34
+    },
+    {
+      "id": "SH-SPRINT-P02-Q15",
+      "kind": "exercise",
+      "commit": "bf3bf76b598701e75790e48c02e5c9611c62b795",
+      "steps": 32
+    },
+    {
+      "id": "SH-SPRINT-P02-Q16",
+      "kind": "exercise",
+      "commit": "d79444bacc003d99a97258e110424beae7e736d8",
+      "steps": 34
+    },
+    {
+      "id": "SH-SPRINT-P04-Q11",
+      "kind": "exercise",
+      "commit": "083c8ef771658c5b30135db88595570932a9d860",
+      "steps": 36
+    },
+    {
+      "id": "SH-SPRINT-P04-Q12",
+      "kind": "exercise",
+      "commit": "75aabb39547fd81e28cd6f9b6ccb037f67a0eb23",
+      "steps": 32
+    },
+    {
+      "id": "SH-SPRINT-P04-Q15",
+      "kind": "exercise",
+      "commit": "f6f34bd9058f371193af7048dc3ef01e2f4dbf56",
+      "steps": 34
+    },
+    {
+      "id": "SH-SPRINT-P06-Q15",
+      "kind": "exercise",
+      "commit": "94bec60b4e03c9afd16b55f3fece3196999a79dd",
+      "steps": 32
+    },
+    {
+      "id": "SH-TEACHER-SPRINT-P01-Q11",
+      "kind": "exercise",
+      "commit": "8148a3defdf5a4888504d98df38c0fd7389028de",
+      "steps": 54
+    },
+    {
+      "id": "SH-TEACHER-SPRINT-P01-Q12",
+      "kind": "exercise",
+      "commit": "feef59b6a97dc2865fc6bbc1f74579853db8ce3f",
+      "steps": 54
+    },
+    {
+      "id": "SH-TEACHER-SPRINT-P10-Q11",
+      "kind": "exercise",
+      "commit": "ad10897de403d0d06244ea08a2571201df4a0d27",
+      "steps": 58
+    },
+    {
+      "id": "SH-TEACHER-SPRINT-P11-Q12",
+      "kind": "exercise",
+      "commit": "824988246c223213dd12ea754e436d0d9efa486c",
+      "steps": 60
+    },
+    {
+      "id": "SH-TEACHER-SPRINT-P19-Q11",
+      "kind": "exercise",
+      "commit": "c0d7720760545f8fae38b8eaa629b6ef9c36ffbb",
+      "steps": 52
+    },
+    {
+      "id": "SH-TEACHER-SPRINT-P19-Q12",
+      "kind": "exercise",
+      "commit": "54ec32f7ef7a516c7b6542f7d5754e638c2cdb47",
+      "steps": 54
+    },
+    {
+      "id": "SH-TEACHER-SPRINT-P28-Q11",
+      "kind": "exercise",
+      "commit": "d3653884d5bcc1a4a2e88d7a4a3a80dbc0a3438d",
+      "steps": 46
+    },
+    {
+      "id": "SH-TEACHER-SPRINT-P28-Q12",
+      "kind": "exercise",
+      "commit": "27b399689e72a6f8bdd2c81b95b6cb6e08c0bf23",
+      "steps": 48
+    },
+    {
+      "id": "vector-unification",
+      "kind": "model",
+      "commit": "5a40bf89c5f533a2616260463c963a4c0eb6f038",
+      "steps": 86
+    },
+    {
+      "id": "quadratic-unification",
+      "kind": "model",
+      "commit": "922b80923d8af35fa87662b0f575e0bd99b12bb6",
+      "steps": 102
+    },
+    {
+      "id": "derivative-abstraction",
+      "kind": "model",
+      "commit": "6d1062b8e26b1f412fb64beb2101301b585cedd7",
+      "steps": 94
+    },
+    {
+      "id": "symmetry-invariance",
+      "kind": "model",
+      "commit": "feb93a5126857417b1db8a5eaaf5296b4b1886c7",
+      "steps": 94
+    },
+    {
+      "id": "equivalence-elimination",
+      "kind": "model",
+      "commit": "13c4766e30ece47fbb8f6ef5cbedb5e00fccd1f9",
+      "steps": 94
+    },
+    {
+      "id": "parameter-critical",
+      "kind": "model",
+      "commit": "c2e11455586602bfa61df44bf0347c9abbb9eb97",
+      "steps": 86
+    },
+    {
+      "id": "discrete-recurrence",
+      "kind": "model",
+      "commit": "454f2179abeabbb5f103fd8fddd2dfa9b232dbd3",
+      "steps": 86
+    },
+    {
+      "id": "construction-contradiction",
+      "kind": "model",
+      "commit": "ea86cb3d929aa0e962e58a3940a133d3872003f1",
+      "steps": 94
+    },
+    {
+      "id": "graph-feasible-region",
+      "kind": "model",
+      "commit": "3f87a94030de14b4cac22b9704ced62334d97309",
+      "steps": 94
+    },
+    {
+      "id": "extremal-boundary",
+      "kind": "model",
+      "commit": "9e909073f50703a6b32417f9f17301cdf5cf923b",
+      "steps": 102
+    }
+  ],
+  "count": 29,
+  "manual_math": "NOT_RUN",
+  "manual_visual": "NOT_RUN",
+  "source_pdf_review": "NOT_RUN"
+}
