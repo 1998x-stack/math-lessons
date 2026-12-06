@@ -1,0 +1,247 @@
+{
+  "version": "2.9",
+  "title": "数形结合与可行域",
+  "exercise_id": "MODEL-graph-feasible-region",
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "坐标轴",
+      "V形曲线两条射线",
+      "圆C₂",
+      "圆心(a,0)"
+    ],
+    "relations": [
+      "|y|=x+2",
+      "圆半径2，圆心水平移动"
+    ],
+    "target": "恰有两个公共点的a范围",
+    "reason": "题设对象及关系先于结论；圆心横坐标a可变，图示a=1只是示例。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "m1",
+      "title": "先读一题",
+      "goal": "原题要求什么？哪些约束决定方法？",
+      "entry": "首屏情境",
+      "question": "原题要求什么？哪些约束决定方法？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "先用自己的话复述已知与所求。",
+        "寻找可保留的结构；不要先套结论。"
+      ],
+      "exit": "寻找可保留的结构；不要先套结论。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "m2",
+      "title": "抽取核心结构",
+      "goal": "怎样用一个数学对象统一题面？",
+      "entry": "前页的数学结论",
+      "question": "怎样用一个数学对象统一题面？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "把条件变成点集，目标变成等值线或交点；图形辅助猜想，解析证明负责结论。",
+        "D=∩Dᵢ；求 max_{x∈D}F(x)；合法交点与方程组解对应。"
+      ],
+      "exit": "D=∩Dᵢ；求 max_{x∈D}F(x)；合法交点与方程组解对应。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m3",
+      "title": "约束交集",
+      "goal": "何时可以使用 G1，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 G1，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "D=D₁∩…∩Dₖ",
+        "每条条件定义一个点集，合法点须同时属于各集合。",
+        "边界：严格不等式边界不取；空集无最值。",
+        "反例：|y|=x+2要求x≥−2，不能画成两条完整直线。"
+      ],
+      "exit": "反例：|y|=x+2要求x≥−2，不能画成两条完整直线。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m4",
+      "title": "交点与相切",
+      "goal": "何时可以使用 G2，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 G2，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "x²+y²=r²，y=k ⇒ x²=r²−k²",
+        "|k|<r两点，等于r一点，大于r无点。",
+        "边界：r>0；额外线段、射线限制须再筛。",
+        "反例：圆与直线两交点不保证圆与线段也两交点。"
+      ],
+      "exit": "反例：圆与直线两交点不保证圆与线段也两交点。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m5",
+      "title": "等值线与支撑值",
+      "goal": "何时可以使用 G3，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 G3，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "max_{|x|≤r} a·x=r|a|",
+        "柯西给界，a≠0时 x=ra/|a| 达界；a=0为常值。",
+        "边界：额外约束可能排除切点。",
+        "反例：单位圆盘加 x≤0 后，横坐标最大0而非1。"
+      ],
+      "exit": "反例：单位圆盘加 x≤0 后，横坐标最大0而非1。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m6",
+      "title": "解题决策链",
+      "goal": "在陌生题里怎样选择方法？",
+      "entry": "前页的数学结论",
+      "question": "在陌生题里怎样选择方法？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "锁定原题与定义域",
+        "识别结构并选择子模型",
+        "写出合法变换与推理",
+        "完整处理临界、退化和反例",
+        "构造或回代验证",
+        "迁移到新题"
+      ],
+      "exit": "迁移到新题",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m7",
+      "title": "迁移 · G1 · V形曲线与动圆交点",
+      "goal": "本案例如何对应 G1 的条件？（SH-SPRINT-P02-Q11）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 G1 的条件？（SH-SPRINT-P02-Q11）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "V形两射线构成可行轨迹。",
+        "保留条件：顶点只计一次。"
+      ],
+      "exit": "保留条件：顶点只计一次。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m8",
+      "title": "迁移 · G2 · V形曲线与动圆交点",
+      "goal": "本案例如何对应 G2 的条件？（SH-SPRINT-P02-Q11）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 G2 的条件？（SH-SPRINT-P02-Q11）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "动圆相切时交点数改变。",
+        "保留条件：垂足必须在射线上。"
+      ],
+      "exit": "保留条件：垂足必须在射线上。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m7"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m9",
+      "title": "迁移 · G3 · 圆盘上的绝对值最值",
+      "goal": "本案例如何对应 G3 的条件？（SH-SPRINT-P01-Q12）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 G3 的条件？（SH-SPRINT-P01-Q12）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "线性目标在圆盘上由支撑值计算。",
+        "保留条件：等号点在原圆盘。"
+      ],
+      "exit": "保留条件：等号点在原圆盘。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m8"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m10",
+      "title": "迁移 · G3 · 向量圆轨迹与正交投影",
+      "goal": "本案例如何对应 G3 的条件？（SH-SPRINT-P04-Q12）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 G3 的条件？（SH-SPRINT-P04-Q12）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：方法类比",
+        "投影后在圆周上最大化纵坐标绝对值。",
+        "保留条件：圆周与圆盘不同，线性目标在此极值相同。"
+      ],
+      "exit": "保留条件：圆周与圆盘不同，线性目标在此极值相同。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m9"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m11",
+      "title": "独立迁移练习",
+      "goal": "单位圆与 y=3/5 的交点？加 x≥0 后剩几个？",
+      "entry": "前页的数学结论",
+      "question": "单位圆与 y=3/5 的交点？加 x≥0 后剩几个？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "x²=16/25。",
+        "附加条件筛去负根。",
+        "答案：(±4/5,3/5)；附加条件后仅(4/5,3/5)。",
+        "验算：平方和为1，正根满足额外约束。"
+      ],
+      "exit": "验算：平方和为1，正根满足额外约束。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m10"
+      ],
+      "role": "practice"
+    }
+  ]
+}

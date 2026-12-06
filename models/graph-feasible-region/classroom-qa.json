@@ -1,0 +1,25 @@
+{
+  "model_id": "graph-feasible-region",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "status": "draft",
+  "artifact_sha256": "103a942050b921e0f95a48b42b71a3f6e29d962b53a136318572f07c26a54fd8",
+  "mathml_explicit_replacements": 1,
+  "math": {
+    "status": "NOT_RUN",
+    "evidence": "Existing model and cases preserved; independent review pending."
+  },
+  "pedagogy": {
+    "status": "PASS",
+    "scope": "source-first, separate submodels and final practice structural contract"
+  },
+  "visual": {
+    "status": "NOT_RUN",
+    "evidence": "Screenshots captured but not manually reviewed."
+  },
+  "engineering": {
+    "status": "PASS",
+    "scope": "two viewport Chromium smoke",
+    "navigation_steps": 94
+  },
+  "reader": "index.html retains original interactive lab and full source links"
+}
