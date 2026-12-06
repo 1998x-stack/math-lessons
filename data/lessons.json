@@ -183,5 +183,28 @@
       "equivalence-elimination",
       "symmetry-invariance"
     ]
+  },
+  {
+    "id": "SH-TEACHER-SPRINT-P01-Q12",
+    "title": "逆序对：把复杂数列压缩成 1 和 2",
+    "domain": "combinatorics",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G12-S1-C16-001",
+      "SEN-G11-S1-C07-001"
+    ],
+    "lesson": "lessons/senior/SH-TEACHER-SPRINT-P01-Q12/lesson.html",
+    "exercise": "data/exercises/senior/SH-TEACHER-SPRINT-P01-Q12.json",
+    "status": "draft",
+    "source_page": 1,
+    "question_number": 12,
+    "slides": 9,
+    "collection_id": "shanghai-teacher-sprint-fill",
+    "source_document": "003_数学冲刺_教师版.pdf",
+    "exam": "七宝中学 · 第12题",
+    "method_ids": [
+      "extremal-boundary",
+      "quadratic-unification"
+    ]
   }
 ]

@@ -1,0 +1,195 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P01-Q12",
+  "title": "逆序对：把复杂数列压缩成 1 和 2",
+  "version": "2.9",
+  "renderer": "math-sprint-v29",
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "数列项值",
+      "四个位置",
+      "逆序定义"
+    ],
+    "relations": [
+      "i<j且aᵢ>aⱼ",
+      "S(Q)=100"
+    ],
+    "target": "T(Q)最大值",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "title": "逆序对是什么？",
+      "goal": "数列 3,1,2,1 中，哪些位置对计入 T？",
+      "entry": "原题条件",
+      "question": "数列 3,1,2,1 中，哪些位置对计入 T？",
+      "visual": "数列项值；四个位置；逆序定义",
+      "visualMode": "exact",
+      "reveal": [
+        "(1,2)、(1,3)、(1,4)、(3,4)，共4对。",
+        "相等的项不计；顺序必须 i<j。"
+      ],
+      "exit": "相等的项不计；顺序必须 i<j。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "s2",
+      "title": "排序为什么不会吃亏？",
+      "goal": "交换相邻的升序项 u<v，会影响哪些逆序对？",
+      "entry": "相等的项不计；顺序必须 i<j。",
+      "question": "交换相邻的升序项 u<v，会影响哪些逆序对？",
+      "visual": "swap",
+      "visualMode": "schematic",
+      "reveal": [
+        "其他位置与这两项的贡献总和不变。",
+        "这一对从0变1。因此降序排列可以达到最大。"
+      ],
+      "exit": "这一对从0变1。因此降序排列可以达到最大。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s3",
+      "title": "寻找更经济的数字",
+      "goal": "降序数列若有最大项 k≥3，如何保持总和而增加逆序？",
+      "entry": "这一对从0变1。因此降序排列可以达到最大。",
+      "question": "降序数列若有最大项 k≥3，如何保持总和而增加逆序？",
+      "visual": "split",
+      "visualMode": "schematic",
+      "reveal": [
+        "选择最后一个最大项 k，将它减为 k−1，并在末尾添一个1。",
+        "总和不变，仍为降序（下一项至多 k−1）。"
+      ],
+      "exit": "总和不变，仍为降序（下一项至多 k−1）。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s4",
+      "title": "证明拆分一定有利",
+      "goal": "减少最大项可能损失逆序，新增的1能补偿吗？",
+      "entry": "总和不变，仍为降序（下一项至多 k−1）。",
+      "question": "减少最大项可能损失逆序，新增的1能补偿吗？",
+      "visual": "splitproof",
+      "visualMode": "schematic",
+      "reveal": [
+        "设原数列大于1的项数为 r。减1仅可能损失后面等于 k−1 的对，至多 r−1。",
+        "新添的1产生 r 个逆序（k−1仍>1）。",
+        "故 T 至少增加1。最大值数列不可能含≥3的项。"
+      ],
+      "exit": "故 T 至少增加1。最大值数列不可能含≥3的项。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s5",
+      "title": "只剩两种数字",
+      "goal": "如果有 x 个2和 y 个1，T 怎样计算？",
+      "entry": "故 T 至少增加1。最大值数列不可能含≥3的项。",
+      "question": "如果有 x 个2和 y 个1，T 怎样计算？",
+      "visual": "grid",
+      "visualMode": "schematic",
+      "reveal": [
+        "2x+y=100。",
+        "每个2与后面每个1构成一对，因此 T=xy。"
+      ],
+      "exit": "每个2与后面每个1构成一对，因此 T=xy。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s6",
+      "title": "用配方寻找最值",
+      "goal": "把总和条件代入逆序对公式，最优 x 是多少？",
+      "entry": "每个2与后面每个1构成一对，因此 T=xy。",
+      "question": "把总和条件代入逆序对公式，最优 x 是多少？",
+      "visual": "parabola2",
+      "visualMode": "schematic",
+      "reveal": [
+        "T=x(100−2x)=1250−2(x−25)²。",
+        "x∈{0,…,50}，故 x=25 时最大。"
+      ],
+      "exit": "x∈{0,…,50}，故 x=25 时最大。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s7",
+      "title": "交互：预算如何分配",
+      "goal": "改变2的数量，观察逆序对数的变化。",
+      "entry": "x∈{0,…,50}，故 x=25 时最大。",
+      "question": "改变2的数量，观察逆序对数的变化。",
+      "visual": "invSim",
+      "visualMode": "schematic",
+      "reveal": [
+        "答案：1250；25个2在前，50个1在后。",
+        "验证总和 2×25+50=100，逆序数25×50=1250。"
+      ],
+      "exit": "验证总和 2×25+50=100，逆序数25×50=1250。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s8",
+      "title": "总结：局部改进到全局最优",
+      "goal": "为何只研究1与2不是猜测？",
+      "entry": "验证总和 2×25+50=100，逆序数25×50=1250。",
+      "question": "为何只研究1与2不是猜测？",
+      "visual": "flow",
+      "visualMode": "schematic",
+      "reveal": [
+        "交换确保顺序最优；拆分严格改善所有含≥3的方案。",
+        "最终在完整的候选族上做二次函数最值。"
+      ],
+      "exit": "最终在完整的候选族上做二次函数最值。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s7"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s9",
+      "title": "迁移练习",
+      "goal": "若 S(Q)=101，其余定义不变，求 T 的最大值。",
+      "entry": "最终在完整的候选族上做二次函数最值。",
+      "question": "若 S(Q)=101，其余定义不变，求 T 的最大值。",
+      "visual": "practice",
+      "visualMode": "schematic",
+      "reveal": [
+        "T=x(101−2x)，x 为0到50的整数。",
+        "连续顶点 x=101/4=25.25，比较25与26。",
+        "x=25 得25×51=1275；x=26 得26×49=1274。答案1275。"
+      ],
+      "exit": "x=25 得25×51=1275；x=26 得26×49=1274。答案1275。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s8"
+      ],
+      "role": "practice"
+    }
+  ]
+}

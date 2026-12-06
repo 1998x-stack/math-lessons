@@ -4,7 +4,8 @@
   "title": "上海高三数学冲刺 · 教师版填空题",
   "stage": "senior",
   "exercise_ids": [
-    "SH-TEACHER-SPRINT-P01-Q11"
+    "SH-TEACHER-SPRINT-P01-Q11",
+    "SH-TEACHER-SPRINT-P01-Q12"
   ],
   "sections": [
     {
@@ -12,6 +13,13 @@
       "title": "解析几何",
       "exercise_ids": [
         "SH-TEACHER-SPRINT-P01-Q11"
+      ]
+    },
+    {
+      "domain": "combinatorics",
+      "title": "组合与计数",
+      "exercise_ids": [
+        "SH-TEACHER-SPRINT-P01-Q12"
       ]
     }
   ]
