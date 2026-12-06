@@ -53,6 +53,15 @@
       "fix": "按显式跨度生成 MathML AST，复杂分数明确分子分母；短SVG标签保留",
       "regression": "新版浏览器 namespace/结构检查待跑",
       "status": "pending_browser"
+    },
+    {
+      "id": "REPO-01",
+      "expected": "canonical catalog and offline snapshot equal",
+      "observed": "CI 47615298715 build_catalog.py --check failed: stale exercise catalog snapshot",
+      "root_cause": "destination gained an embedded catalog snapshot in concurrent commit before publication",
+      "fix": "regenerate exercises.html embedded JSON from canonical index and taxonomy/model index",
+      "regression": "parsed embedded JSON exact equality in connector; CI rerun pending",
+      "status": "fixed_static_pending_ci"
     }
   ],
   "limitations": [
