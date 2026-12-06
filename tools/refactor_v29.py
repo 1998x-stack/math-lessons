@@ -88,11 +88,15 @@ def upgrade_shell(raw,identity):
  start=raw.index("document.addEventListener('keydown',e=>{")
  end=raw.index("let start=null;",start)
  raw=raw[:start]+raw[end:]
- raw=raw.replace("<script>\n(()=>{'use strict';",'<script>'+scripts+'</script><script>\n(()=>{\'use strict\';',1)
- if 'MathLessonShortcuts 1.0' not in raw:raise ValueError('runtime not injected')
- raw=raw.replace("})();\n</script></body>",'MathLessonShortcuts.bind({ink:MathLessonInk.mount({id:'+json.dumps(identity)+'}),next,prev,fullscreen});\n})();\n</script></body>',1)
- # End navigation must not reveal final practice. Old handler removed; toolbar directory remains.
- if 'MathLessonShortcuts.bind({ink:MathLessonInk.mount' not in raw:raise ValueError('bind missing')
+ marker=raw.index("const slides=$$('.slide')")
+ script_start=raw.rfind('<script',0,marker)
+ script_end=raw.index('</script>',marker)
+ tail=raw.rfind('})();',marker,script_end)
+ assert script_start>=0 and tail>marker
+ binding='MathLessonShortcuts.bind({ink:MathLessonInk.mount({id:'+json.dumps(identity)+'}),next,prev,fullscreen});\n'
+ raw=raw[:tail]+binding+raw[tail:]
+ raw=raw[:script_start]+'<script>'+scripts+'</script>'+raw[script_start:]
+ assert 'MathLessonShortcuts.bind({ink:MathLessonInk.mount' in raw
  return raw
 def static_upgrade(path,story,ex,s):
  raw=read(path); doc=BeautifulSoup(raw,'html.parser')
@@ -193,22 +197,29 @@ def main():
  a=argparse.ArgumentParser();a.add_argument('--upstream',required=True);a.add_argument('--evidence',required=True);args=a.parse_args()
  up=Path(args.upstream).resolve();evidence=Path(args.evidence).resolve();evidence.mkdir(parents=True,exist_ok=True)
  assert subprocess.check_output(['git','-C',str(up),'rev-parse','HEAD'],text=True).strip()==SHA
- assert not S.exists(),'skill already exists; migration is one-time; do not rerun blindly'
  S.parent.mkdir(parents=True,exist_ok=True)
- # Git tracked content only; exclude .git.
- files=subprocess.check_output(['git','-C',str(up),'ls-files','-z']).decode().split('\0')
- files=[x for x in files if x]
- for p in files:
-  target=S/p;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(up/p,target);assert sha(up/p)==sha(target)
- dump(S.parent/'skill-lock.json',dict(name='math-html-lesson',version='2.9',commit=SHA,repository='1998x-stack/math-html-lesson',file_count=len(files)))
- commit([S,S.parent/'skill-lock.json'],'chore(skill): vendor pinned math-html-lesson v2.9 verbatim')
+ files=[x for x in subprocess.check_output(['git','-C',str(up),'ls-files','-z']).decode().split('\0') if x]
+ if S.exists():
+  assert load(S.parent/'skill-lock.json')['commit']==SHA
+  for p in files:assert sha(up/p)==sha(S/p),p
+  print('RESUME: verified existing pinned skill',len(files),flush=True)
+ else:
+  for p in files:
+   target=S/p;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(up/p,target);assert sha(up/p)==sha(target)
+  dump(S.parent/'skill-lock.json',dict(name='math-html-lesson',version='2.9',commit=SHA,repository='1998x-stack/math-html-lesson',file_count=len(files)))
+  commit([S,S.parent/'skill-lock.json'],'chore(skill): vendor pinned math-html-lesson v2.9 verbatim')
  catalog={x['id']:x for x in load(R/'data/lessons.json')}
- seed=read(R/catalog['SH-SPRINT-P01-Q11']['lesson'])
+ seed=git('show','d50407270012cb9406512728c393c0f7b4eb395e:'+catalog['SH-SPRINT-P01-Q11']['lesson'])
  report=[]
  with sync_playwright() as pw:
   browser=pw.chromium.launch()
   for id,row in catalog.items():
    path=R/row['lesson'];folder=path.parent;sp=folder/'storyboard.json';qap=folder/'qa.json';story=load(sp);ex=load(R/row['exercise'])
+   rev=folder/'revision-v29.json'
+   if rev.exists():
+    old=load(rev);assert old['skill_commit']==SHA and old['current_sha256']==sha(path) and old['browser']['status']=='PASS'
+    report.append(dict(id=id,kind='exercise',commit=git('log','-1','--format=%H','--',str(rev.relative_to(R))),steps=old['browser']['navigation_steps']))
+    print('RESUME verified',id,flush=True);continue
    before=sha(path);previous=load(qap)
    if story.get('renderer') in ('math-sprint-v29','vector-extrema-v29'):
     # Already V2.9: keep the proven renderer/scene, add provenance metadata only.

@@ -12,3 +12,6 @@ Upstream: [math-html-lesson @ 29c8e94](https://github.com/1998x-stack/math-html-
 
 ## Reflexion 01
 Initial migration run discovered 19 lessons instead of 13 at execution (eight teacher decks and a 30-slide vector-extrema deck were concurrently added before initial pipeline commit). Explicitly route existing math-sprint-v29 and vector-extrema-v29 renderers; keep their content and source. Push the pin and each successful exercise commit incrementally, without force. Model reader/deck commits are still gated as a group. Corrected equal display scales in vector scene and periodic viewbox clipping. Initial run 47615410843 failed before writing any exercise; its local skill commit was not published. Current independent math and manual visual reviews remain pending.
+
+## Reflexion 02
+Run 47615540604 pinned upstream and verified the 30-slide vector-extrema deck; both commits published. The static runtime insertion failed because the serialized HTML did not match the assumed exact script wrapper. Locate the original navigation script via a stable code marker, insert before/inside its exact boundaries, and resume from immutable SHA-256 fingerprints. Preserve the unmodified static shell from the migration baseline for classroom generation.
