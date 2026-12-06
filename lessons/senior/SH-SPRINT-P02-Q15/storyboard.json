@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "偶函数与绝对值不等式",
   "exercise_id": "SH-SPRINT-P02-Q15",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "偶函数的对称约束；含参数的绝对值表达式",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -145,5 +145,20 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "偶函数的对称约束",
+      "含参数的绝对值表达式"
+    ],
+    "relations": [
+      "f(x)=ax²+|x+a+1|",
+      "f(x)=f(−x)"
+    ],
+    "target": "f(x)>0的解集",
+    "reason": "题设对象及关系先于结论；不预画求出a后的函数。",
+    "answerHidden": true
+  }
 }

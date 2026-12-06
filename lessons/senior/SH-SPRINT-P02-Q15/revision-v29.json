@@ -1,0 +1,36 @@
+{
+  "exercise_id": "SH-SPRINT-P02-Q15",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "7a4c854fb8b6429b7c6f33b15a511cebabe398e20b029270aff3016649b6e697",
+  "current_sha256": "2b1f486a7b27a037169e3428c7ffcf993eff8326f0f9f4b32b88595df3bfe790",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 10,
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "偶函数的对称约束",
+      "含参数的绝对值表达式"
+    ],
+    "relations": [
+      "f(x)=ax²+|x+a+1|",
+      "f(x)=f(−x)"
+    ],
+    "target": "f(x)>0的解集",
+    "reason": "题设对象及关系先于结论；不预画求出a后的函数。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 32,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}
