@@ -1,21 +1,44 @@
 {
   "exercise_id": "SH-SPRINT-P01-Q12",
-  "skill_commit": "48832ee9fcc6d0cac97c2a336075f82bbb86e866",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
   "status": "draft",
+  "revision": "2.9-refactor",
+  "artifact_sha256": "862b9062d686f9d4d27e7da870859bdc7af1d513c43e4c728182893cddd8d048",
   "math": {
     "status": "NOT_RUN",
-    "evidence": "manual solution and worked checks written; independent external reviewer not run"
+    "evidence": "Existing math ledger preserved; independent source/math review not performed."
   },
   "pedagogy": {
     "status": "PASS",
-    "evidence": "six slides, unique questions, final practice with answer hidden by template state; structural author check only"
+    "scope": "opening and final practice declaration; source-specific author design"
   },
   "visual": {
     "status": "NOT_RUN",
-    "evidence": "SVG and responsive template present, browser screenshots and actual layout not inspected"
+    "evidence": "Screenshots captured; manual visual review not performed."
   },
   "engineering": {
-    "status": "NOT_RUN",
-    "evidence": "author static assertions only; browser, accessibility and device testing not executed"
+    "status": "PASS",
+    "scope": "two-view Chromium smoke, page/reveal navigation, pen/pointer/undo/redo, final practice default, no JS/network errors"
+  },
+  "historical_qa": {
+    "exercise_id": "SH-SPRINT-P01-Q12",
+    "skill_commit": "48832ee9fcc6d0cac97c2a336075f82bbb86e866",
+    "status": "draft",
+    "math": {
+      "status": "NOT_RUN",
+      "evidence": "manual solution and worked checks written; independent external reviewer not run"
+    },
+    "pedagogy": {
+      "status": "PASS",
+      "evidence": "six slides, unique questions, final practice with answer hidden by template state; structural author check only"
+    },
+    "visual": {
+      "status": "NOT_RUN",
+      "evidence": "SVG and responsive template present, browser screenshots and actual layout not inspected"
+    },
+    "engineering": {
+      "status": "NOT_RUN",
+      "evidence": "author static assertions only; browser, accessibility and device testing not executed"
+    }
   }
 }

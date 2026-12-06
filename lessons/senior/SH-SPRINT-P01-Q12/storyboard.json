@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "圆盘上的绝对值最值",
   "exercise_id": "SH-SPRINT-P01-Q12",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "m,n坐标轴；单位闭圆盘；一般可行点(m,n)",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -18,7 +18,7 @@
       "dependencies": [],
       "misconception": "分别取两项最大值后相加；忽略同一点须同时满足条件。",
       "successCriterion": "先说出约束及目标量；不急于代公式。",
-      "visualMode": "schematic",
+      "visualMode": "exact",
       "evidence": [],
       "role": "lesson"
     },
@@ -146,5 +146,21 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "m,n坐标轴",
+      "单位闭圆盘",
+      "一般可行点(m,n)"
+    ],
+    "relations": [
+      "m²+n²≤1",
+      "两个绝对值的和"
+    ],
+    "target": "目标式的全部取值",
+    "reason": "题设对象及关系先于结论；图中点仅为可行例，不是最优点。",
+    "answerHidden": true
+  }
 }

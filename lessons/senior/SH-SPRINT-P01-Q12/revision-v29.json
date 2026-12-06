@@ -1,0 +1,37 @@
+{
+  "exercise_id": "SH-SPRINT-P01-Q12",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "1e0103e21cdbd0e9ed8ac0e6d86d1f037c8b57959982f5d93e275e569d2bb979",
+  "current_sha256": "862b9062d686f9d4d27e7da870859bdc7af1d513c43e4c728182893cddd8d048",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 8,
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "m,n坐标轴",
+      "单位闭圆盘",
+      "一般可行点(m,n)"
+    ],
+    "relations": [
+      "m²+n²≤1",
+      "两个绝对值的和"
+    ],
+    "target": "目标式的全部取值",
+    "reason": "题设对象及关系先于结论；图中点仅为可行例，不是最优点。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 32,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}
