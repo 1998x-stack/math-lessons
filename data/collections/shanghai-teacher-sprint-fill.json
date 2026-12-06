@@ -8,7 +8,8 @@
     "SH-TEACHER-SPRINT-P01-Q12",
     "SH-TEACHER-SPRINT-P10-Q11",
     "SH-TEACHER-SPRINT-P11-Q12",
-    "SH-TEACHER-SPRINT-P19-Q11"
+    "SH-TEACHER-SPRINT-P19-Q11",
+    "SH-TEACHER-SPRINT-P19-Q12"
   ],
   "sections": [
     {
@@ -29,7 +30,8 @@
       "domain": "functions",
       "title": "函数与数列",
       "exercise_ids": [
-        "SH-TEACHER-SPRINT-P10-Q11"
+        "SH-TEACHER-SPRINT-P10-Q11",
+        "SH-TEACHER-SPRINT-P19-Q12"
       ]
     },
     {

@@ -277,5 +277,29 @@
       "graph-feasible-region",
       "extremal-boundary"
     ]
+  },
+  {
+    "id": "SH-TEACHER-SPRINT-P19-Q12",
+    "title": "分段函数零点：两个计数器相加",
+    "domain": "functions",
+    "stage": "senior",
+    "topic_ids": [
+      "SUP-SEN-041",
+      "SUP-SEN-031",
+      "SEN-G10-S2-C06-001"
+    ],
+    "lesson": "lessons/senior/SH-TEACHER-SPRINT-P19-Q12/lesson.html",
+    "exercise": "data/exercises/senior/SH-TEACHER-SPRINT-P19-Q12.json",
+    "status": "draft",
+    "source_page": 19,
+    "question_number": 12,
+    "slides": 8,
+    "collection_id": "shanghai-teacher-sprint-fill",
+    "source_document": "003_数学冲刺_教师版.pdf",
+    "exam": "南洋模范 · 第12题",
+    "method_ids": [
+      "parameter-critical",
+      "graph-feasible-region"
+    ]
   }
 ]
