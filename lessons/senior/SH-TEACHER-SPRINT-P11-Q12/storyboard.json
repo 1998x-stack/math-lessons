@@ -1,0 +1,200 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P11-Q12",
+  "title": "三角零点：周期之外还有半周期",
+  "version": "2.9",
+  "renderer": "math-sprint-v29",
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "原三角函数曲线",
+      "x轴",
+      "0/π/2π标记",
+      "参数示例"
+    ],
+    "relations": [
+      "(0,nπ)开区间",
+      "零点数2022",
+      "a为实数、n正整数"
+    ],
+    "target": "可行n的个数",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "title": "先把三角式变成代数式",
+      "goal": "如何把 cos2x 与 sin x 化成同一个量？",
+      "entry": "原题条件",
+      "question": "如何把 cos2x 与 sin x 化成同一个量？",
+      "visual": "原三角函数曲线；x轴；0/π/2π标记；参数示例",
+      "visualMode": "exact",
+      "reveal": [
+        "cos2x=1−2sin²x。",
+        "令 t=sin x，零点对应 2t²+at−1=0，且 t∈[−1,1]。"
+      ],
+      "exit": "令 t=sin x，零点对应 2t²+at−1=0，且 t∈[−1,1]。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "s2",
+      "title": "两根一定异号",
+      "goal": "不求根式，能否确定根的符号？",
+      "entry": "令 t=sin x，零点对应 2t²+at−1=0，且 t∈[−1,1]。",
+      "question": "不求根式，能否确定根的符号？",
+      "visual": "roots",
+      "visualMode": "schematic",
+      "reveal": [
+        "Δ=a²+8>0，两根不同。",
+        "t₊t₋=−1/2<0，所以 t₊>0>t₋。"
+      ],
+      "exit": "t₊t₋=−1/2<0，所以 t₊>0>t₋。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s3",
+      "title": "参数临界值从哪里来？",
+      "goal": "根什么时候进入或离开 [−1,1]？",
+      "entry": "t₊t₋=−1/2<0，所以 t₊>0>t₋。",
+      "question": "根什么时候进入或离开 [−1,1]？",
+      "visual": "rootSim",
+      "visualMode": "schematic",
+      "reveal": [
+        "令 t=1 得 a=−1；令 t=−1 得 a=1。",
+        "利用 q(1)=1+a、q(−1)=1−a 与 q(0)=−1 判定两根位置。"
+      ],
+      "exit": "利用 q(1)=1+a、q(−1)=1−a 与 q(0)=−1 判定两根位置。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s4",
+      "title": "半周期的零点计数",
+      "goal": "水平线与正弦曲线在一个半周期内交几次？",
+      "entry": "利用 q(1)=1+a、q(−1)=1−a 与 q(0)=−1 判定两根位置。",
+      "question": "水平线与正弦曲线在一个半周期内交几次？",
+      "visual": "sinCross",
+      "visualMode": "schematic",
+      "reveal": [
+        "0<t<1：正半周期2次；t=1：1次；t>1：0次。",
+        "−1<t<0：负半周期2次；t=−1：1次；t<−1：0次。",
+        "sin x=0 不可能为本题根，故端点 kπ 无需计入。"
+      ],
+      "exit": "sin x=0 不可能为本题根，故端点 kπ 无需计入。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s5",
+      "title": "建立五种参数情形",
+      "goal": "每个正、负半周期的交点数分别是多少？",
+      "entry": "sin x=0 不可能为本题根，故端点 kπ 无需计入。",
+      "question": "每个正、负半周期的交点数分别是多少？",
+      "visual": "countTable",
+      "visualMode": "schematic",
+      "reveal": [
+        "a<−1：(0,2)；a=−1：(1,2)。",
+        "−1<a<1：(2,2)。",
+        "a=1：(2,1)；a>1：(2,0)。"
+      ],
+      "exit": "a=1：(2,1)；a>1：(2,0)。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s6",
+      "title": "奇偶决定额外半周期",
+      "goal": "n=2m 或 2m+1 时，如何写统一计数式？",
+      "entry": "a=1：(2,1)；a>1：(2,0)。",
+      "question": "n=2m 或 2m+1 时，如何写统一计数式？",
+      "visual": "periods",
+      "visualMode": "schematic",
+      "reveal": [
+        "设正半周期 p 个、负半周期 q 个零点。",
+        "n=2m：Z=m(p+q)。",
+        "n=2m+1：Z=m(p+q)+p。"
+      ],
+      "exit": "n=2m+1：Z=m(p+q)+p。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s7",
+      "title": "求出所有可行 n",
+      "goal": "将 Z=2022 分别代入五类 p,q。",
+      "entry": "n=2m+1：Z=m(p+q)+p。",
+      "question": "将 Z=2022 分别代入五类 p,q。",
+      "visual": "nTable",
+      "visualMode": "schematic",
+      "reveal": [
+        "a<−1：2022、2023；a=−1：1348。",
+        "−1<a<1：1011；a=1：1348。",
+        "a>1：2021、2022。合并去重得5个。"
+      ],
+      "exit": "a>1：2021、2022。合并去重得5个。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s8",
+      "title": "实验：验证半周期而非暴力数根",
+      "goal": "改变 a，观察正负半周期交点。",
+      "entry": "a>1：2021、2022。合并去重得5个。",
+      "question": "改变 a，观察正负半周期交点。",
+      "visual": "rootSim",
+      "visualMode": "schematic",
+      "reveal": [
+        "每类可选 a=−2,−1,0,1,2 作为存在性见证。",
+        "n∈{1011,1348,2021,2022,2023}。"
+      ],
+      "exit": "n∈{1011,1348,2021,2022,2023}。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s7"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s9",
+      "title": "迁移练习",
+      "goal": "若将2022个零点改为12个，其余不变，求所有可行 n。",
+      "entry": "n∈{1011,1348,2021,2022,2023}。",
+      "question": "若将2022个零点改为12个，其余不变，求所有可行 n。",
+      "visual": "practice",
+      "visualMode": "schematic",
+      "reveal": [
+        "分别使用五类 (p,q) 和奇偶公式。",
+        "(0,2)：12、13；(1,2)：8；(2,2)：6；(2,1)：8；(2,0)：11、12。",
+        "答案：{6,8,11,12,13}，共5个。"
+      ],
+      "exit": "答案：{6,8,11,12,13}，共5个。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s8"
+      ],
+      "role": "practice"
+    }
+  ]
+}

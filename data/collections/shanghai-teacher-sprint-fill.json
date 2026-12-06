@@ -6,7 +6,8 @@
   "exercise_ids": [
     "SH-TEACHER-SPRINT-P01-Q11",
     "SH-TEACHER-SPRINT-P01-Q12",
-    "SH-TEACHER-SPRINT-P10-Q11"
+    "SH-TEACHER-SPRINT-P10-Q11",
+    "SH-TEACHER-SPRINT-P11-Q12"
   ],
   "sections": [
     {
@@ -28,6 +29,13 @@
       "title": "函数与数列",
       "exercise_ids": [
         "SH-TEACHER-SPRINT-P10-Q11"
+      ]
+    },
+    {
+      "domain": "trigonometry",
+      "title": "三角学",
+      "exercise_ids": [
+        "SH-TEACHER-SPRINT-P11-Q12"
       ]
     }
   ]

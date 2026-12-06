@@ -230,5 +230,28 @@
       "graph-feasible-region",
       "extremal-boundary"
     ]
+  },
+  {
+    "id": "SH-TEACHER-SPRINT-P11-Q12",
+    "title": "三角零点：周期之外还有半周期",
+    "domain": "trigonometry",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G10-S2-C06-001",
+      "SUP-SEN-031"
+    ],
+    "lesson": "lessons/senior/SH-TEACHER-SPRINT-P11-Q12/lesson.html",
+    "exercise": "data/exercises/senior/SH-TEACHER-SPRINT-P11-Q12.json",
+    "status": "draft",
+    "source_page": 11,
+    "question_number": 12,
+    "slides": 9,
+    "collection_id": "shanghai-teacher-sprint-fill",
+    "source_document": "003_数学冲刺_教师版.pdf",
+    "exam": "华师大一附中 · 第12题",
+    "method_ids": [
+      "parameter-critical",
+      "discrete-recurrence"
+    ]
   }
 ]

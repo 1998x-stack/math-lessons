@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "id": "SH-TEACHER-SPRINT-P11-Q12",
+  "title": "三角零点：周期之外还有半周期",
+  "stage": "senior",
+  "grade": 12,
+  "domain": "trigonometry",
+  "topic_ids": [
+    "SEN-G10-S2-C06-001",
+    "SUP-SEN-031"
+  ],
+  "topic_link_status": "proposed",
+  "method_ids": [
+    "parameter-critical",
+    "discrete-recurrence"
+  ],
+  "method_link_status": "proposed",
+  "collection_id": "shanghai-teacher-sprint-fill",
+  "source": {
+    "document": "003_数学冲刺_教师版.pdf",
+    "page": 11,
+    "question_number": 12,
+    "exam": "华师大一附中 · 第12题",
+    "page_span": "11–12",
+    "transcription": "保留V2.8题面；本轮没有重新逐字校勘PDF。"
+  },
+  "problem": "若存在实数 a 及正整数 n，使 f(x)=cos2x−a sin x 在 (0,nπ) 内恰有2022个零点，则满足条件的正整数 n 共有多少个？",
+  "answer": "5",
+  "insight": "每类可选 a=−2,−1,0,1,2 作为存在性见证。 n∈{1011,1348,2021,2022,2023}。",
+  "misconception": "忽略半周期奇偶差异和参数边界。",
+  "solution": [
+    {
+      "id": "S1.1",
+      "operation": "先把三角式变成代数式",
+      "result": "cos2x=1−2sin²x。",
+      "reason": "如何把 cos2x 与 sin x 化成同一个量？"
+    },
+    {
+      "id": "S1.2",
+      "operation": "先把三角式变成代数式",
+      "result": "令 t=sin x，零点对应 2t²+at−1=0，且 t∈[−1,1]。",
+      "reason": "如何把 cos2x 与 sin x 化成同一个量？"
+    },
+    {
+      "id": "S2.1",
+      "operation": "两根一定异号",
+      "result": "Δ=a²+8>0，两根不同。",
+      "reason": "不求根式，能否确定根的符号？"
+    },
+    {
+      "id": "S2.2",
+      "operation": "两根一定异号",
+      "result": "t₊t₋=−1/2<0，所以 t₊>0>t₋。",
+      "reason": "不求根式，能否确定根的符号？"
+    },
+    {
+      "id": "S3.1",
+      "operation": "参数临界值从哪里来？",
+      "result": "令 t=1 得 a=−1；令 t=−1 得 a=1。",
+      "reason": "根什么时候进入或离开 [−1,1]？"
+    },
+    {
+      "id": "S3.2",
+      "operation": "参数临界值从哪里来？",
+      "result": "利用 q(1)=1+a、q(−1)=1−a 与 q(0)=−1 判定两根位置。",
+      "reason": "根什么时候进入或离开 [−1,1]？"
+    },
+    {
+      "id": "S4.1",
+      "operation": "半周期的零点计数",
+      "result": "0<t<1：正半周期2次；t=1：1次；t>1：0次。",
+      "reason": "水平线与正弦曲线在一个半周期内交几次？"
+    },
+    {
+      "id": "S4.2",
+      "operation": "半周期的零点计数",
+      "result": "−1<t<0：负半周期2次；t=−1：1次；t<−1：0次。",
+      "reason": "水平线与正弦曲线在一个半周期内交几次？"
+    },
+    {
+      "id": "S4.3",
+      "operation": "半周期的零点计数",
+      "result": "sin x=0 不可能为本题根，故端点 kπ 无需计入。",
+      "reason": "水平线与正弦曲线在一个半周期内交几次？"
+    },
+    {
+      "id": "S5.1",
+      "operation": "建立五种参数情形",
+      "result": "a<−1：(0,2)；a=−1：(1,2)。",
+      "reason": "每个正、负半周期的交点数分别是多少？"
+    },
+    {
+      "id": "S5.2",
+      "operation": "建立五种参数情形",
+      "result": "−1<a<1：(2,2)。",
+      "reason": "每个正、负半周期的交点数分别是多少？"
+    },
+    {
+      "id": "S5.3",
+      "operation": "建立五种参数情形",
+      "result": "a=1：(2,1)；a>1：(2,0)。",
+      "reason": "每个正、负半周期的交点数分别是多少？"
+    },
+    {
+      "id": "S6.1",
+      "operation": "奇偶决定额外半周期",
+      "result": "设正半周期 p 个、负半周期 q 个零点。",
+      "reason": "n=2m 或 2m+1 时，如何写统一计数式？"
+    },
+    {
+      "id": "S6.2",
+      "operation": "奇偶决定额外半周期",
+      "result": "n=2m：Z=m(p+q)。",
+      "reason": "n=2m 或 2m+1 时，如何写统一计数式？"
+    },
+    {
+      "id": "S6.3",
+      "operation": "奇偶决定额外半周期",
+      "result": "n=2m+1：Z=m(p+q)+p。",
+      "reason": "n=2m 或 2m+1 时，如何写统一计数式？"
+    },
+    {
+      "id": "S7.1",
+      "operation": "求出所有可行 n",
+      "result": "a<−1：2022、2023；a=−1：1348。",
+      "reason": "将 Z=2022 分别代入五类 p,q。"
+    },
+    {
+      "id": "S7.2",
+      "operation": "求出所有可行 n",
+      "result": "−1<a<1：1011；a=1：1348。",
+      "reason": "将 Z=2022 分别代入五类 p,q。"
+    },
+    {
+      "id": "S7.3",
+      "operation": "求出所有可行 n",
+      "result": "a>1：2021、2022。合并去重得5个。",
+      "reason": "将 Z=2022 分别代入五类 p,q。"
+    },
+    {
+      "id": "S8.1",
+      "operation": "实验：验证半周期而非暴力数根",
+      "result": "每类可选 a=−2,−1,0,1,2 作为存在性见证。",
+      "reason": "改变 a，观察正负半周期交点。"
+    },
+    {
+      "id": "S8.2",
+      "operation": "实验：验证半周期而非暴力数根",
+      "result": "n∈{1011,1348,2021,2022,2023}。",
+      "reason": "改变 a，观察正负半周期交点。"
+    }
+  ],
+  "verification": "教师版 5；沿用原课件独立验算与存在性记录，本轮首页图示修改未改变数学数据。",
+  "practice": {
+    "problem": "若将2022个零点改为12个，其余不变，求所有可行 n。",
+    "solution": [
+      "分别使用五类 (p,q) 和奇偶公式。",
+      "(0,2)：12、13；(1,2)：8；(2,2)：6；(2,1)：8；(2,0)：11、12。",
+      "答案：{6,8,11,12,13}，共5个。"
+    ],
+    "original": true
+  },
+  "review_status": "draft"
+}
