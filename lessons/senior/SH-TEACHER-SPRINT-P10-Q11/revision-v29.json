@@ -1,0 +1,39 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P10-Q11",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "eb52db72fe18e41c18a1d61857fe8d929fb9063f61aff9a8bf54228a009fc89e",
+  "current_sha256": "09ebbf3784720839ff4b49ae6afe0d08cee6eacdd9f478922b4aeb9e649506f5",
+  "author_change": "Retained V2.9 renderer and scene; provenance and full navigation smoke added.",
+  "mathml_explicit_replacements": null,
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "两段函数图像",
+      "坐标原点O",
+      "M/N",
+      "射线OM/ON",
+      "夹角"
+    ],
+    "relations": [
+      "M、N是不同图像点",
+      "左右分支定义域"
+    ],
+    "target": "tan∠MON取值范围",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 58,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}
