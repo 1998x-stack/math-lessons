@@ -1,0 +1,29 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P28-Q11",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "status": "draft",
+  "revision": "2.9",
+  "artifact_fingerprint": {
+    "algorithm": "FNV-1a UTF-16",
+    "value": "5d7091f5"
+  },
+  "math": {
+    "status": "NOT_RUN",
+    "evidence": "本轮只核对原数学对象与首页示例；历史数学验算保留。"
+  },
+  "pedagogy": {
+    "status": "PASS",
+    "scope": "首页作者审查",
+    "evidence": "题面+对象+约束+所求，原分镜与末页保留；非学生实验。"
+  },
+  "visual": {
+    "status": "PASS",
+    "scope": "首页5视口与桌面截图",
+    "evidence": "8题×5视口共440项，单题55项，最终0失败；未全量复验后续页。"
+  },
+  "engineering": {
+    "status": "PASS",
+    "scope": "首页、初态、键盘、画笔模式、MathML与无外部请求",
+    "evidence": "Chromium内联加载；未验直接file://、真实Mac/Safari。脚本语法通过。"
+  }
+}

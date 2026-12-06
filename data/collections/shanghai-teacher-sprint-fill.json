@@ -9,7 +9,8 @@
     "SH-TEACHER-SPRINT-P10-Q11",
     "SH-TEACHER-SPRINT-P11-Q12",
     "SH-TEACHER-SPRINT-P19-Q11",
-    "SH-TEACHER-SPRINT-P19-Q12"
+    "SH-TEACHER-SPRINT-P19-Q12",
+    "SH-TEACHER-SPRINT-P28-Q11"
   ],
   "sections": [
     {
@@ -45,7 +46,8 @@
       "domain": "vectors",
       "title": "向量",
       "exercise_ids": [
-        "SH-TEACHER-SPRINT-P19-Q11"
+        "SH-TEACHER-SPRINT-P19-Q11",
+        "SH-TEACHER-SPRINT-P28-Q11"
       ]
     }
   ]

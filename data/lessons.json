@@ -301,5 +301,29 @@
       "parameter-critical",
       "graph-feasible-region"
     ]
+  },
+  {
+    "id": "SH-TEACHER-SPRINT-P28-Q11",
+    "title": "空间向量：投影为何可能反向",
+    "domain": "vectors",
+    "stage": "senior",
+    "topic_ids": [
+      "SUP-SEN-014",
+      "SUP-SEN-015",
+      "SUP-SEN-047"
+    ],
+    "lesson": "lessons/senior/SH-TEACHER-SPRINT-P28-Q11/lesson.html",
+    "exercise": "data/exercises/senior/SH-TEACHER-SPRINT-P28-Q11.json",
+    "status": "draft",
+    "source_page": 28,
+    "question_number": 11,
+    "slides": 7,
+    "collection_id": "shanghai-teacher-sprint-fill",
+    "source_document": "003_数学冲刺_教师版.pdf",
+    "exam": "2022学年第一学期质量调研 · 第11题",
+    "method_ids": [
+      "vector-unification",
+      "equivalence-elimination"
+    ]
   }
 ]
