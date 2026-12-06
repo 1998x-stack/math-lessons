@@ -253,5 +253,29 @@
       "parameter-critical",
       "discrete-recurrence"
     ]
+  },
+  {
+    "id": "SH-TEACHER-SPRINT-P19-Q11",
+    "title": "向量双层最值：圆与切线",
+    "domain": "vectors",
+    "stage": "senior",
+    "topic_ids": [
+      "SEN-G11-S1-C08-003",
+      "SUP-SEN-047"
+    ],
+    "lesson": "lessons/senior/SH-TEACHER-SPRINT-P19-Q11/lesson.html",
+    "exercise": "data/exercises/senior/SH-TEACHER-SPRINT-P19-Q11.json",
+    "status": "draft",
+    "source_page": 19,
+    "question_number": 11,
+    "slides": 8,
+    "collection_id": "shanghai-teacher-sprint-fill",
+    "source_document": "003_数学冲刺_教师版.pdf",
+    "exam": "南洋模范 · 第11题",
+    "method_ids": [
+      "vector-unification",
+      "graph-feasible-region",
+      "extremal-boundary"
+    ]
   }
 ]

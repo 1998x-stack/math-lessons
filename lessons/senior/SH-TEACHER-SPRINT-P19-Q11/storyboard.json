@@ -1,0 +1,180 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P19-Q11",
+  "title": "向量双层最值：圆与切线",
+  "version": "2.9",
+  "renderer": "math-sprint-v29",
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "O/A/B/B′/E/C",
+      "圆轨迹",
+      "向量方向",
+      "C的可行直线"
+    ],
+    "relations": [
+      "|b|=2",
+      "|a+b|=1",
+      "c=λa+μb、λ+2μ=1"
+    ],
+    "target": "m的最大值",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "title": "识别两层最值",
+      "goal": "谁先固定？谁后变化？",
+      "entry": "原题条件",
+      "question": "谁先固定？谁后变化？",
+      "visual": "O/A/B/B′/E/C；圆轨迹；向量方向；C的可行直线",
+      "visualMode": "exact",
+      "reveal": [
+        "第一层固定 a（也固定 b 的方向作为坐标基准），改变 λ、μ，求 |c| 的最小值。",
+        "第二层改变 a，求上述最小值 m 的最大值。"
+      ],
+      "exit": "第二层改变 a，求上述最小值 m 的最大值。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "s2",
+      "title": "向量条件画成一个圆",
+      "goal": "令 a=OA，b=OB，为什么 A 的轨迹是圆？",
+      "entry": "第二层改变 a，求上述最小值 m 的最大值。",
+      "question": "令 a=OA，b=OB，为什么 A 的轨迹是圆？",
+      "visual": "circle",
+      "visualMode": "schematic",
+      "reveal": [
+        "取 B′ 使 OB′=−b。",
+        "|a+b|=|B′A|=1，所以 A 在以 B′ 为圆心、半径1的圆上。"
+      ],
+      "exit": "|a+b|=|B′A|=1，所以 A 在以 B′ 为圆心、半径1的圆上。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s3",
+      "title": "参数约束决定一条直线",
+      "goal": "λ+2μ=1 如何转成共线条件？",
+      "entry": "|a+b|=|B′A|=1，所以 A 在以 B′ 为圆心、半径1的圆上。",
+      "question": "λ+2μ=1 如何转成共线条件？",
+      "visual": "affine",
+      "visualMode": "schematic",
+      "reveal": [
+        "令 E 为 OB 中点，OE=b/2。",
+        "c=λa+(1−λ)OE。λ 取全体实数，C 的轨迹为整条直线 AE，而不是线段。"
+      ],
+      "exit": "c=λa+(1−λ)OE。λ 取全体实数，C 的轨迹为整条直线 AE，而不是线段。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s4",
+      "title": "内层最小：垂线最短",
+      "goal": "固定 A 后，如何求 |OC| 的最小值？",
+      "entry": "c=λa+(1−λ)OE。λ 取全体实数，C 的轨迹为整条直线 AE，而不是线段。",
+      "question": "固定 A 后，如何求 |OC| 的最小值？",
+      "visual": "foot",
+      "visualMode": "schematic",
+      "reveal": [
+        "令 H 为 O 到 AE 的垂足。",
+        "m=OH=OE·|sin∠OEA|。这里 OE=1。"
+      ],
+      "exit": "m=OH=OE·|sin∠OEA|。这里 OE=1。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s5",
+      "title": "外层最大：哪一条直线最倾斜？",
+      "goal": "从 E 向圆作割线，什么时候偏离 EB′ 的角度最大？",
+      "entry": "m=OH=OE·|sin∠OEA|。这里 OE=1。",
+      "question": "从 E 向圆作割线，什么时候偏离 EB′ 的角度最大？",
+      "visual": "circleSim",
+      "visualMode": "schematic",
+      "reveal": [
+        "E 到圆心 B′ 的距离是3。",
+        "所有经过 E 并与圆相交的直线，其到圆心的距离≤1。",
+        "极限方向为切线，且切点在圆上，故可以达到。"
+      ],
+      "exit": "极限方向为切线，且切点在圆上，故可以达到。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s6",
+      "title": "无需三角函数也能直接上界",
+      "goal": "O 与 B′ 在同一直线上，距离为何成比例？",
+      "entry": "极限方向为切线，且切点在圆上，故可以达到。",
+      "question": "O 与 B′ 在同一直线上，距离为何成比例？",
+      "visual": "ratioVector",
+      "visualMode": "schematic",
+      "reveal": [
+        "对任一过 E 的直线，点到直线的距离与该点到 E 的长度成正比。",
+        "EB′=3，EO=1，所以 d(B′,AE)=3m≤1。",
+        "m≤1/3，切线时等号成立。"
+      ],
+      "exit": "m≤1/3，切线时等号成立。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s7",
+      "title": "用切点验算",
+      "goal": "取 b=(2,0)，能否构造等号见证？",
+      "entry": "m≤1/3，切线时等号成立。",
+      "question": "取 b=(2,0)，能否构造等号见证？",
+      "visual": "tangentVector",
+      "visualMode": "schematic",
+      "reveal": [
+        "E=(1,0)，B′=(−2,0)。切点 A=(−5/3,2√2/3) 或其关于 x 轴对称点。",
+        "|A−B′|=1 且 (A−B′)·(A−E)=0。",
+        "答案 1/3。"
+      ],
+      "exit": "答案 1/3。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "s8",
+      "title": "迁移练习",
+      "goal": "将 |a+b|=1 改为 |a+b|=2，其余条件不变，求 m 的最大值。",
+      "entry": "答案 1/3。",
+      "question": "将 |a+b|=1 改为 |a+b|=2，其余条件不变，求 m 的最大值。",
+      "visual": "practice",
+      "visualMode": "schematic",
+      "reveal": [
+        "OE=1，EB′=3；圆的半径变为2。",
+        "同样有 d(B′,AE)=3m≤2，且 E 在圆外。",
+        "答案 2/3，切线可达。"
+      ],
+      "exit": "答案 2/3，切线可达。",
+      "teacher": "先让学生预测，再要求用题设解释。",
+      "dependencies": [
+        "s7"
+      ],
+      "role": "practice"
+    }
+  ]
+}
