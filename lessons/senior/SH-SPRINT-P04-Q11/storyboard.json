@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "对数方程的真实值域",
   "exercise_id": "SH-SPRINT-P04-Q11",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "结构化原方程与命题",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -149,5 +149,14 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": false,
+    "mode": "none",
+    "objects": [],
+    "relations": [],
+    "target": "判断三个命题的真伪",
+    "reason": "题设对象及关系先于结论；直接画已化简解集会提前暴露范围与对称性的答案。",
+    "answerHidden": true
+  }
 }

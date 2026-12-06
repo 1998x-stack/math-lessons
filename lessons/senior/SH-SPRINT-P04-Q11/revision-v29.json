@@ -1,0 +1,30 @@
+{
+  "exercise_id": "SH-SPRINT-P04-Q11",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "4365160648707e6c3166ae99a9d63b0fb72dcfda145671f7ab4200f19ef35e47",
+  "current_sha256": "4ed9abf3778a912223d1ed712aa0d6d79b75d87398fa03463231a53ed770ac23",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 4,
+  "opening": {
+    "visualRequired": false,
+    "mode": "none",
+    "objects": [],
+    "relations": [],
+    "target": "判断三个命题的真伪",
+    "reason": "题设对象及关系先于结论；直接画已化简解集会提前暴露范围与对称性的答案。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 36,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}
