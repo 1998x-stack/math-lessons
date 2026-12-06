@@ -1,0 +1,36 @@
+{
+  "exercise_id": "SH-SPRINT-P04-Q15",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "12db2c465d53f0c3ae6460bb2026318aed088ec69946424212f61e1373aecc49",
+  "current_sha256": "fbf5437e83bf6a4d8a3e7df5a0e3e151d13b378f1378f707910775b3dd0037eb",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 5,
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "等差数列项a₁至a₇",
+      "累计范围S₄,S₇"
+    ],
+    "relations": [
+      "a₃=2",
+      "S₄=S₇"
+    ],
+    "target": "判断四个命题",
+    "reason": "题设对象及关系先于结论；两段括号表示累计终点。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 34,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}

@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "等差数列前n项和的离散最值",
   "exercise_id": "SH-SPRINT-P04-Q15",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "等差数列项a₁至a₇；累计范围S₄,S₇",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -147,5 +147,20 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "等差数列项a₁至a₇",
+      "累计范围S₄,S₇"
+    ],
+    "relations": [
+      "a₃=2",
+      "S₄=S₇"
+    ],
+    "target": "判断四个命题",
+    "reason": "题设对象及关系先于结论；两段括号表示累计终点。",
+    "answerHidden": true
+  }
 }
