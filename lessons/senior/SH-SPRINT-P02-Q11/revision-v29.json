@@ -1,0 +1,38 @@
+{
+  "exercise_id": "SH-SPRINT-P02-Q11",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "33525dd23fa557a0c876baf74ae06c8025549c3f9568e6d64601b960ee315ccc",
+  "current_sha256": "7b995e9cf8f72ce3a5c43a649fe8bd8cd98d5c50882032105ff28b5530650917",
+  "author_change": "Source-specific default scene, explicit MathML spans, shared Ink 2.0 and keyboard router, delayed summary strips.",
+  "mathml_explicit_replacements": 8,
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "坐标轴",
+      "V形曲线两条射线",
+      "圆C₂",
+      "圆心(a,0)"
+    ],
+    "relations": [
+      "|y|=x+2",
+      "圆半径2，圆心水平移动"
+    ],
+    "target": "恰有两个公共点的a范围",
+    "reason": "题设对象及关系先于结论；圆心横坐标a可变，图示a=1只是示例。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 32,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}

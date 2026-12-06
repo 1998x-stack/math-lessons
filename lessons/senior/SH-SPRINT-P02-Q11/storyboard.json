@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.9",
   "title": "V形曲线与动圆交点",
   "exercise_id": "SH-SPRINT-P02-Q11",
   "slides": [
@@ -9,7 +9,7 @@
       "goal": "准确复述题意",
       "entry": "原始题面",
       "question": "先独立读题，找出已知条件和所求。",
-      "visual": "文字题面，不预示答案",
+      "visual": "坐标轴；V形曲线两条射线；圆C₂；圆心(a,0)",
       "reveal": [
         "先说出约束及目标量；不急于代公式。"
       ],
@@ -18,7 +18,7 @@
       "dependencies": [],
       "misconception": "把两条射线当完整直线，或在顶点重复计数。",
       "successCriterion": "先说出约束及目标量；不急于代公式。",
-      "visualMode": "schematic",
+      "visualMode": "exact",
       "evidence": [],
       "role": "lesson"
     },
@@ -145,5 +145,22 @@
       "evidence": [],
       "role": "practice"
     }
-  ]
+  ],
+  "opening": {
+    "visualRequired": true,
+    "mode": "exact",
+    "objects": [
+      "坐标轴",
+      "V形曲线两条射线",
+      "圆C₂",
+      "圆心(a,0)"
+    ],
+    "relations": [
+      "|y|=x+2",
+      "圆半径2，圆心水平移动"
+    ],
+    "target": "恰有两个公共点的a范围",
+    "reason": "题设对象及关系先于结论；圆心横坐标a可变，图示a=1只是示例。",
+    "answerHidden": true
+  }
 }
