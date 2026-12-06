@@ -1,0 +1,39 @@
+{
+  "exercise_id": "SH-TEACHER-SPRINT-P28-Q11",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "prior_sha256": "427e58a23d32531d7d8c9b0586d172cf6efda6f55d1994d29ad8ae86dfdecf11",
+  "current_sha256": "15060eb72b05122d33f84a7a9d444008e5876ac084df2f2696900338c38407bd",
+  "author_change": "Retained V2.9 renderer and scene; provenance and full navigation smoke added.",
+  "mathml_explicit_replacements": null,
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "三维坐标轴",
+      "A/B/C坐标",
+      "AB方向",
+      "CA方向"
+    ],
+    "relations": [
+      "AB从A到B",
+      "CA从C到A",
+      "按真实坐标统一投影"
+    ],
+    "target": "AB在CA方向上的投影向量",
+    "reason": "原题完整示例；已知与所求并列，不标最终答案。三维坐标真实，屏幕投影不能用于度量。",
+    "answerHidden": true
+  },
+  "browser": {
+    "status": "PASS",
+    "viewports": [
+      "1280x720",
+      "390x844"
+    ],
+    "navigation_steps": 46,
+    "screenshots": "workflow artifact"
+  },
+  "manual_math_review": "NOT_RUN",
+  "manual_visual_review": "NOT_RUN",
+  "remaining_mathml_review": "NOT_RUN",
+  "source": "existing repository exercise record; source PDF not reopened"
+}
