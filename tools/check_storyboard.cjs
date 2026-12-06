@@ -29,7 +29,7 @@ function inspect(story, html=null, options={}) {
     let titles=[...html.matchAll(/<section\b[^>]*\bdata-title=["']([^"']+)["']/gi)].map(m=>m[1]);
     // Math Sprint dynamic decks contain a frozen JSON lesson object and known renderer.
     if(!titles.length&&story.renderer==="math-sprint-v29"){
-      const match=html.match(/^const lesson=(\{.*\});$/m);
+      const match=html.match(/(?:^|<script>)const lesson=(\{.*\});$/m);
       try{const d=JSON.parse(match?.[1]||"null");if(!d||!Array.isArray(d.slides)||!html.includes("section.dataset.role=i===lesson.slides.length-1?'practice':'lesson'")||!html.includes("section.dataset.opening=i===0"))throw Error("renderer contract");
       titles=d.slides.map(s=>s.title);if(d.slides.at(-1)?.visual!=="practice")issues.push("runtime practice manifest missing");
       }catch(e){issues.push("invalid dynamic manifest: "+e.message)}
