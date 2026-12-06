@@ -1,0 +1,245 @@
+{
+  "version": "2.9",
+  "title": "构造法与反证法",
+  "exercise_id": "MODEL-construction-contradiction",
+  "opening": {
+    "visualRequired": true,
+    "mode": "schematic",
+    "objects": [
+      "三角形ABC",
+      "三个内角A、B、C"
+    ],
+    "relations": [
+      "三个正切均为整数",
+      "内角和180°"
+    ],
+    "target": "tan A+tan B+tan C",
+    "reason": "题设对象及关系先于结论；角度与边长均为示意，不能由图读出正切。",
+    "answerHidden": true
+  },
+  "slides": [
+    {
+      "id": "m1",
+      "title": "先读一题",
+      "goal": "原题要求什么？哪些约束决定方法？",
+      "entry": "首屏情境",
+      "question": "原题要求什么？哪些约束决定方法？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "先用自己的话复述已知与所求。",
+        "寻找可保留的结构；不要先套结论。"
+      ],
+      "exit": "寻找可保留的结构；不要先套结论。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [],
+      "role": "lesson"
+    },
+    {
+      "id": "m2",
+      "title": "抽取核心结构",
+      "goal": "怎样用一个数学对象统一题面？",
+      "entry": "前页的数学结论",
+      "question": "怎样用一个数学对象统一题面？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "排除不可能与展示可能是不同任务；界、存在性和分类都须有逻辑证据。",
+        "¬P⇒矛盾，则 P；存在性用满足全部条件的见证证明。"
+      ],
+      "exit": "¬P⇒矛盾，则 P；存在性用满足全部条件的见证证明。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m1"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m3",
+      "title": "反证与矛盾",
+      "goal": "何时可以使用 C1，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 C1，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "¬P ⇒ (Q∧¬Q) ⇒ P",
+        "假设否定命题，从已知推出明确冲突。",
+        "边界：正确否定量词，不可循环论证。",
+        "反例：否定‘所有 x 满足’是‘存在 x 不满足’。"
+      ],
+      "exit": "反例：否定‘所有 x 满足’是‘存在 x 不满足’。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m2"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m4",
+      "title": "整数有限化",
+      "goal": "何时可以使用 C2，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 C2，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "uv=N，u,v∈N* ⇒ u|N，v=N/u",
+        "先证明候选为正因数，再穷尽因数并回代。",
+        "边界：N>0且整数性与正性已证。",
+        "反例：试 u=1,…,100 不能证明无限域无其他解。"
+      ],
+      "exit": "反例：试 u=1,…,100 不能证明无限域无其他解。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m3"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m5",
+      "title": "可达性构造",
+      "goal": "何时可以使用 C3，又何时失效？",
+      "entry": "前页的数学结论",
+      "question": "何时可以使用 C3，又何时失效？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "g(x)≤M 且存在合法 x₀:g(x₀)=M ⇒ max g=M",
+        "全局上界与等号见证缺一不可。",
+        "边界：多个等号条件须同时满足。",
+        "反例：x<1 且 x≤1 不代表最大值1。"
+      ],
+      "exit": "反例：x<1 且 x≤1 不代表最大值1。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m4"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m6",
+      "title": "解题决策链",
+      "goal": "在陌生题里怎样选择方法？",
+      "entry": "前页的数学结论",
+      "question": "在陌生题里怎样选择方法？",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "锁定原题与定义域",
+        "识别结构并选择子模型",
+        "写出合法变换与推理",
+        "完整处理临界、退化和反例",
+        "构造或回代验证",
+        "迁移到新题"
+      ],
+      "exit": "迁移到新题",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m5"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m7",
+      "title": "迁移 · C1 · 三角形整数正切",
+      "goal": "本案例如何对应 C1 的条件？（SH-SPRINT-P01-Q11）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 C1 的条件？（SH-SPRINT-P01-Q11）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "钝角假设导致两锐角至少45°，角和矛盾。",
+        "保留条件：先排除直角。"
+      ],
+      "exit": "保留条件：先排除直角。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m6"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m8",
+      "title": "迁移 · C2 · 三角形整数正切",
+      "goal": "本案例如何对应 C2 的条件？（SH-SPRINT-P01-Q11）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 C2 的条件？（SH-SPRINT-P01-Q11）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "(b−1)(c−1)=2，穷尽正因数对。",
+        "保留条件：必须验证角和充分性。"
+      ],
+      "exit": "保留条件：必须验证角和充分性。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m7"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m9",
+      "title": "迁移 · C3 · 周期偶函数的总变差",
+      "goal": "本案例如何对应 C3 的条件？（SH-SPRINT-P02-Q12）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 C3 的条件？（SH-SPRINT-P02-Q12）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "构造同一组点实现 n 与 xₙ 下界。",
+        "保留条件：两个下界须同时达到。"
+      ],
+      "exit": "保留条件：两个下界须同时达到。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m8"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m10",
+      "title": "迁移 · C3 · 圆盘上的绝对值最值",
+      "goal": "本案例如何对应 C3 的条件？（SH-SPRINT-P01-Q12）",
+      "entry": "前页的数学结论",
+      "question": "本案例如何对应 C3 的条件？（SH-SPRINT-P01-Q12）",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "关系：直接应用",
+        "柯西上界与圆盘内见证。",
+        "保留条件：两项不能独立取最优。"
+      ],
+      "exit": "保留条件：两项不能独立取最优。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m9"
+      ],
+      "role": "lesson"
+    },
+    {
+      "id": "m11",
+      "title": "独立迁移练习",
+      "goal": "求 uv=12 且 u<v 的正整数有序对。",
+      "entry": "前页的数学结论",
+      "question": "求 uv=12 且 u<v 的正整数有序对。",
+      "visual": "文字与结构化数学关系",
+      "visualMode": "schematic",
+      "reveal": [
+        "u整除12，且u²<12。",
+        "检查1、2、3。",
+        "答案：(1,12)、(2,6)、(3,4)。",
+        "验算：三组回代，u≥4违反u²<12。"
+      ],
+      "exit": "验算：三组回代，u≥4违反u²<12。",
+      "teacher": "先预测，再揭晓；要求说出适用条件。",
+      "dependencies": [
+        "m10"
+      ],
+      "role": "practice"
+    }
+  ]
+}
