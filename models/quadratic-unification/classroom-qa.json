@@ -1,0 +1,25 @@
+{
+  "model_id": "quadratic-unification",
+  "skill_commit": "29c8e94e39f04544618faf95b5a2ccb79002c175",
+  "status": "draft",
+  "artifact_sha256": "815d6513f207c35fb1811d45727c1c35cfe10bec007e6f90d48eb72c44f21190",
+  "mathml_explicit_replacements": 1,
+  "math": {
+    "status": "NOT_RUN",
+    "evidence": "Existing model and cases preserved; independent review pending."
+  },
+  "pedagogy": {
+    "status": "PASS",
+    "scope": "source-first, separate submodels and final practice structural contract"
+  },
+  "visual": {
+    "status": "NOT_RUN",
+    "evidence": "Screenshots captured but not manually reviewed."
+  },
+  "engineering": {
+    "status": "PASS",
+    "scope": "two viewport Chromium smoke",
+    "navigation_steps": 102
+  },
+  "reader": "index.html retains original interactive lab and full source links"
+}
