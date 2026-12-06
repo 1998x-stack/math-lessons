@@ -16,7 +16,7 @@
 
 ## GitHub Pages
 
-目标地址：https://1998x-stack.github.io/math-lessons/ （尚待仓库启用并验证）。在 [Settings → Pages](https://github.com/1998x-stack/math-lessons/settings/pages) 选择 GitHub Actions；首次启用后运行 Pages workflow。部署状态须以实际 Actions 及 HTTP 结果为准。
+目标地址：https://1998x-stack.github.io/math-lessons/ （尚待仓库启用并验证）。在 [Settings → Pages](https://github.com/1998x-stack/math-lessons/settings/pages) 选择 GitHub Actions；首次启用后运行 [Pages workflow](https://github.com/1998x-stack/math-lessons/actions/workflows/pages.yml)。[部署与验收说明](docs/pages-setup.md)。部署状态须以实际 Actions 及 HTTP 结果为准。
 
 ## 首批交付
 
@@ -70,6 +70,7 @@ math-lessons/
 ```bash
 python tools/build_catalog.py --check
 python tools/build_models.py --check
+python tools/build_site.py
 python tools/validate.py
 node tools/check_storyboard.cjs lessons/senior/SH-SPRINT-P01-Q11/storyboard.json lessons/senior/SH-SPRINT-P01-Q11/lesson.html --new-deck
 python -m http.server 8000
