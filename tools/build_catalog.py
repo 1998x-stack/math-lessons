@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Rebuild derived indexes from canonical topic shards and exercise/lesson files."""
-import argparse,json
+import argparse,json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def load(p): return json.loads(p.read_text(encoding='utf-8'))
@@ -29,5 +29,15 @@ def main():
     assert len({x['id'] for x in index})==len(index)
     output(ROOT/'data/lessons.json',index,a.check)
     output(ROOT/'data/topic-shards.json',[s.relative_to(ROOT).as_posix() for s in shards],a.check)
+    # Keep offline and hosted exercise directories consistent with canonical catalog.
+    tax=load(ROOT/'data/taxonomy.json'); models=load(ROOT/'data/model-index.json')
+    snapshot=dict(items=index,domains=tax['domains'],stages=tax['stages'],models=[dict(id=m['id'],title=m['title']) for m in models])
+    page=ROOT/'exercises.html'; text=page.read_text(encoding='utf-8')
+    pattern=r'(<script type="application/json" id="catalog-snapshot">)(.*?)(</script>)'
+    match=re.search(pattern,text,re.S); assert match,'missing exercise catalog snapshot'
+    if a.check: assert json.loads(match.group(2))==snapshot,'stale exercise catalog snapshot'
+    else:
+        payload=json.dumps(snapshot,ensure_ascii=False,separators=(',',':')).replace('<','\\\\u003c')
+        page.write_text(re.sub(pattern,lambda m:m.group(1)+payload+m.group(3),text,count=1,flags=re.S),encoding='utf-8')
     print(f'{len(topics)} topics; {len(index)} lesson records')
 if __name__=='__main__': main()

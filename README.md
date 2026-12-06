@@ -4,6 +4,23 @@
 
 [网站首页](index.html) · [数学思想与模型](models/index.html) · [知识点浏览](topics.html) · [题库](data/exercises/) · [知识目录](data/topics/) · [专项](data/collections/) · [开发规范](AGENTS.md)
 
+## V0.4 · 首屏数学情境与课件分类
+
+新增教师版 PDF 8 道填空题 / 67 页，总计18份习题课件。每题均为独立离线 HTML，首页呈现完整原题对象与约束、已知与所求，不提前泄露答案，保留 MathML、逐页 Ink 批注、统一快捷键与最后一页迁移练习。 [课件库](exercises.html) · [教师版专项数据](data/collections/shanghai-teacher-sprint-fill.json) · [分类体系](docs/lesson-classification-v04.md) · [本轮 QA](docs/v0.4-opening-qa.md)。
+
+| 专题 | 来源（教师版 PDF） | 页数 |
+|---|---|---:|
+| [双曲线的中点与对称轴](lessons/senior/SH-TEACHER-SPRINT-P01-Q11/lesson.html) | 七宝中学 · 第11题 · p1 Q11 | 9 |
+| [逆序对：把复杂数列压缩成 1 和 2](lessons/senior/SH-TEACHER-SPRINT-P01-Q12/lesson.html) | 七宝中学 · 第12题 · p1 Q12 | 9 |
+| [分段函数：射线倾角与取值范围](lessons/senior/SH-TEACHER-SPRINT-P10-Q11/lesson.html) | 华师大一附中 · 第11题 · p10 Q11 | 9 |
+| [三角零点：周期之外还有半周期](lessons/senior/SH-TEACHER-SPRINT-P11-Q12/lesson.html) | 华师大一附中 · 第12题 · p11 Q12 | 9 |
+| [向量双层最值：圆与切线](lessons/senior/SH-TEACHER-SPRINT-P19-Q11/lesson.html) | 南洋模范 · 第11题 · p19 Q11 | 8 |
+| [分段函数零点：两个计数器相加](lessons/senior/SH-TEACHER-SPRINT-P19-Q12/lesson.html) | 南洋模范 · 第12题 · p19 Q12 | 8 |
+| [空间向量：投影为何可能反向](lessons/senior/SH-TEACHER-SPRINT-P28-Q11/lesson.html) | 2022学年第一学期质量调研 · 第11题 · p28 Q11 | 7 |
+| [相关变化率：从匀速到变速](lessons/senior/SH-TEACHER-SPRINT-P28-Q12/lesson.html) | 2022学年第一学期质量调研 · 第12题 · p28 Q12 | 8 |
+
+分类采用学段、原 taxonomy 领域、知识点 ID、数学思想 ID（建议映射）、试卷来源与题号五维检索，避免重复存放课件。18份包含历史10份，全部仍为草稿待完整独立验收。
+
 ## V0.3 数学思想与解题模型
 
 **10 个专题 · 30 个子模型 · 39 条模型—案例关联 · 10 个交互实验 · 10 道原创迁移练习。**
@@ -72,7 +89,7 @@ math-lessons/
 
 原始来源 [math-notes @ 69c60d2](https://github.com/1998x-stack/math-notes/tree/69c60d2ce406d56aac4946983912cec02ac977e2)；全部 22 个 topic JSONL 分片，共 1,138 条。保留原始字段与 ID，不复制历史 PNG、笔记成品或独立公式库。上游知识状态不代表课件状态。习题可关联多知识点，专项仅按 ID 引用，不重复复制题目。来源页与题号不可改写，题干有歧义则阻塞。
 
-课件遵循 [math-html-lesson 固定版本](https://github.com/1998x-stack/math-html-lesson/tree/48832ee9fcc6d0cac97c2a336075f82bbb86e866) 的静态模板与分镜契约；末页 practice 为硬约束。未完成完整 QA 的作品不标记 published。直接打开 HTML 文件无需 CDN。首页可用于 GitHub Pages；仓库设置是否启用 Pages 须另行核实。
+课件遵循 [math-html-lesson 固定版本](https://github.com/1998x-stack/math-html-lesson/tree/48832ee9fcc6d0cac97c2a336075f82bbb86e866) 的历史静态模板与分镜契约；新教师版课件采用 [V2.9](https://github.com/1998x-stack/math-html-lesson/tree/29c8e94e39f04544618faf95b5a2ccb79002c175) 首屏规范；末页 practice 为硬约束。未完成完整 QA 的作品不标记 published。直接打开 HTML 文件无需 CDN。首页可用于 GitHub Pages；仓库设置是否启用 Pages 须另行核实。
 
 ## 本地开发
 
